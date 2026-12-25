@@ -1,0 +1,22 @@
+{
+  "id": "TableS6",
+  "sira": 106,
+  "sayfa": "Table S6",
+  "konu": "supplementary",
+  "baslik": "Household income rank groups: number of couples, weighted share, rank limits, and equivalized income limits.",
+  "ust_baslik": [],
+  "alt_baslik": ["Group", "Couples, n", "Weighted share of couples, %", "Lowest rank", "Highest rank", "Lowest equivalized income", "Highest equivalized income"],
+  "genislikler": [3070, 992, 1172, 992, 992, 1624, 1624],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Groups are quintiles and deciles of the weighted household income rank (0, lowest; 1, highest) in each survey's analysis sample. Equivalized income is annual (TL, 2024) in SILC 2025 and monthly (TL) in Health Survey 2022 and Older Persons Survey 2023.",
+    "In Health Survey 2022 household income is reported in bands, and in Older Persons Survey 2023 reported amounts are often rounded; tied couples share the mean rank, so the weighted shares of the groups are not equal.",
+    "–, not applicable or not estimable."
+  ],
+  "csv": "Results/Supplementary/formatted/gelir_gruplari.csv",
+  "yatay": false,
+  "yazi_boyutu": 16,
+  "ust_cizgi": true
+}

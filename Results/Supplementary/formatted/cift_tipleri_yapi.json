@@ -1,0 +1,32 @@
+{
+  "id": "TableS10",
+  "sira": 110,
+  "sayfa": "Table S10",
+  "konu": "supplementary",
+  "baslik": "Couple types by obesity status of the spouses under shifted scenarios, overall and by household income quintile and meal-affordability deprivation, in SILC 2025, Health Survey 2022, and Older Persons Survey 2023.",
+  "ust_baslik": [
+    {
+      "metin": "",
+      "span": 2
+    },
+    {
+      "metin": "Constant shift added to wives' BMI",
+      "span": 6
+    }
+  ],
+  "alt_baslik": ["Group", "Couples, n", "No shift", "+0.40 kg/m²", "+0.75 kg/m²", "+1.00 kg/m²", "+1.50 kg/m²", "+2.00 kg/m²"],
+  "genislikler": [4404, 1682, 1552, 1552, 1552, 1552, 1552, 1552],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Weighted percentages of couples; in each scenario the four types add to 100%. Income groups are quintiles of the household income rank; meal-affordability deprivation is available in SILC 2025 only. The share of wives among discordant couples under the same scenarios is given in Table S11.",
+    "Columns give the scenario: a constant (kg/m²) added to every wife's BMI before obesity is defined.",
+    "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².",
+    "Meal-affordability deprivation: a single household-level marker; the household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day."
+  ],
+  "csv": "Results/Supplementary/formatted/cift_tipleri.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

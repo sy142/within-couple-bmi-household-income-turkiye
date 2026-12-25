@@ -1,0 +1,22 @@
+{
+  "id": "TableS1",
+  "sira": 101,
+  "sayfa": "Table S1",
+  "konu": "supplementary",
+  "baslik": "Sample flow from the survey files to the analysis samples of couples in SILC 2025, Health Survey 2022, and Older Persons Survey 2023, and to the sister–brother pairs in SILC 2025, Health Survey 2022, and Child Survey 2022.",
+  "ust_baslik": [],
+  "alt_baslik": ["Step", "N", "Unit"],
+  "genislikler": [7327, 1465, 1674],
+  "hiza": ["left", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "dipnotlar": [
+    "SILC 2025, Income and Living Conditions Survey 2025; Health Survey 2022, Türkiye Health Survey 2022; Older Persons Survey 2023, Türkiye Older Persons Profile Survey 2023; Child Survey 2022, Türkiye Child Survey 2022. Couples are cohabiting wife–husband pairs with a mutual spouse link. Sister–brother pairs aged 18–34 years are never-married siblings with the same mother (otherwise the same father); in Child Survey 2022 the pairs are aged 2–17 years with the same biological mother. Steps are counted in the unit shown; steps from which a count below 20 could be read as the difference between two shown numbers are not shown.",
+    "<20, fewer than 20 unweighted observations.",
+    "BMI, body mass index."
+  ],
+  "csv": "Results/Supplementary/formatted/akis.csv",
+  "yatay": false,
+  "yazi_boyutu": 16,
+  "ust_cizgi": true
+}

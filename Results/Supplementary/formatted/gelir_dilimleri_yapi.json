@@ -1,0 +1,25 @@
+{
+  "id": "TableS7",
+  "sira": 107,
+  "sayfa": "Table S7",
+  "konu": "supplementary",
+  "baslik": "Body mass index and obesity of wives and husbands and the within-couple difference by household income quintile and decile, and predicted values at selected household income ranks, in SILC 2025.",
+  "ust_baslik": [],
+  "alt_baslik": ["Group", "Couples, n", "Upper limit of equivalized income, TL per year", "Wives, BMI (kg/m²)", "Husbands, BMI (kg/m²)", "Within-couple difference (kg/m²)", "Wives with obesity, %", "Husbands with obesity, %"],
+  "genislikler": [2701, 1011, 1461, 2135, 2135, 2135, 1910, 1910],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "dipnotlar": [
+    "Groups are defined by the weighted household income rank (0, lowest; 1, highest). BMI is the weighted mean and obesity the weighted percentage; the interval is the 95% CI, household-clustered. Within-couple difference: wife minus husband.",
+    "Predicted values are from the model with a natural cubic spline of household income rank, adjusted for the age splines of both spouses, evaluated at the household income rank shown.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².",
+    "Households, n (the clustering units) is not shown because in some rows it would reveal, by subtraction from the number of couples, a number below 20.",
+    "–, not applicable or not estimable."
+  ],
+  "csv": "Results/Supplementary/formatted/gelir_dilimleri.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

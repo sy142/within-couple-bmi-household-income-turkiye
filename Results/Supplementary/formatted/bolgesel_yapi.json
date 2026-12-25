@@ -1,0 +1,24 @@
+{
+  "id": "TableS30",
+  "sira": 130,
+  "sayfa": "Table S30",
+  "konu": "supplementary",
+  "baslik": "Regional shares of self-reported obesity among adults aged 15 years or older in SILC 2025 beside regional shares of measured obesity in 2017, and correlations across the regions.",
+  "ust_baslik": [],
+  "alt_baslik": ["Region", "Men: self-reported obesity, % (95% CI)", "Women: self-reported obesity, % (95% CI)", "Difference, women minus men, percentage points", "Men: measured obesity, %", "Women: measured obesity, %", "Measured difference, percentage points", "Men, n", "Women, n"],
+  "genislikler": [3736, 2216, 2216, 1283, 1283, 1283, 1283, 1049, 1049],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Self-reported obesity: BMI ≥ 30 kg/m² from self-reported height and weight among persons aged 15 years or older in SILC 2025. Measured obesity: BMI ≥ 30 kg/m² from measured height and weight among persons aged 15 years or older in the Turkey Nutrition and Health Survey 2017 (summary findings; no interval available). Years and samples differ.",
+    "Pearson and Spearman correlations across the regions. The bootstrap interval resamples only the SILC 2025 regional shares; the measured values are held fixed.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+    "BMI, body mass index."
+  ],
+  "csv": "Results/Supplementary/formatted/bolgesel.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

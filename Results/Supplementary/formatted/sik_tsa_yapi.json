@@ -1,0 +1,29 @@
+{
+  "id": "TableS18",
+  "sira": 118,
+  "sayfa": "Table S18",
+  "konu": "supplementary",
+  "baslik": "Reported food consumption frequency of wives and husbands in Health Survey 2022: differences between spouses, association with household income rank, marginal distributions, cross-tabulation of the spouses' responses, agreement between spouses, and portion levels, including sugar-sweetened soft drinks and juice.",
+  "ust_baslik": [],
+  "alt_baslik": ["Measure", "Estimate (95% CI)", "95% bootstrap interval", "Minimum detectable difference", "Design effect that would overturn the result", "Magnitude excluded by the interval", "Couples, n", "Households, n"],
+  "genislikler": [4759, 2151, 2151, 1358, 1585, 1358, 1018, 1018],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "grup", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "bolum", "grup", "kolon", "veri", "veri", "veri", "veri", "veri", "grup", "kolon", "veri", "veri", "veri", "veri", "veri", "grup", "kolon", "veri", "veri", "veri", "veri", "veri", "grup", "kolon", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri"],
+  "girintiler": [0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 0, 0, 1, 1],
+  "dipnotlar": [
+    "Fruit and vegetables or salad: every day; 100% fruit or vegetable juice and sugar-sweetened soft drinks: once a day or more; the soft drink score is the frequency category (0–4). Differences are wife minus husband, in the unit shown. Associations are per full range of household income rank (highest versus lowest), with age splines of both spouses.",
+    "Cross-tabulation: weighted percentage of all couples in which both spouses answered the item, with the unweighted number of couples; adjacent categories are combined, the same for both spouses, so that every cell has at least 20 couples.",
+    "Weighted kappa is given with the 95% bootstrap interval, region-stratified household bootstrap; the other intervals are 95% CIs, household-clustered. Lower: a lower response category.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+    "Minimum detectable difference: 2.8 × standard error (80% power, two-sided 5% level).",
+    "Design effect that would overturn the result: (|estimate| / (1.96 × standard error))², the factor by which the variance of the estimate would have to be multiplied for the 95% CI to reach zero.",
+    "Excluded magnitude: when the 95% CI includes zero, the larger absolute limit of the interval.",
+    "Meal-affordability deprivation: a single household-level marker; the household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day.",
+    "–, not applicable or not estimable; the excluded magnitude is given only when the 95% CI includes zero."
+  ],
+  "csv": "Results/Supplementary/formatted/sik_tsa.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

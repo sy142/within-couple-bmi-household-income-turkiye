@@ -1,0 +1,21 @@
+{
+  "id": "TableS3",
+  "sira": 103,
+  "sayfa": "Table S3",
+  "konu": "supplementary",
+  "baslik": "Definitions of the derived variables and the coding of the source variables in SILC 2025, Health Survey 2022, and Older Persons Survey 2023.",
+  "ust_baslik": [],
+  "alt_baslik": ["Variable", "Definition", "SILC 2025", "Health Survey 2022", "Older Persons Survey 2023"],
+  "genislikler": [1989, 3725, 3228, 3228, 3228],
+  "hiza": ["left", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "dipnotlar": [
+    "Variable names are those of the microdata files. Modified OECD scale: 1 for the first member aged 14 years or older, 0.5 for other members aged 14 years or older, and 0.3 for members younger than 14 years. Meal-affordability deprivation and labor income are available in SILC 2025 only.",
+    "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m²."
+  ],
+  "csv": "Results/Supplementary/formatted/tanimlar.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

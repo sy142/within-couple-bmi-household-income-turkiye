@@ -1,0 +1,21 @@
+{
+  "id": "TableS5",
+  "sira": 105,
+  "sayfa": "Table S5",
+  "konu": "supplementary",
+  "baslik": "Software and packages used for the analyses and the tables.",
+  "ust_baslik": [],
+  "alt_baslik": ["Software or package", "Version", "Used for"],
+  "genislikler": [2722, 1465, 6279],
+  "hiza": ["left", "center", "center"],
+  "satir_turleri": ["veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Versions are those of the analysis session; citations of the packages are given in the Methods.",
+    "BMI, body mass index."
+  ],
+  "csv": "Results/Supplementary/formatted/yazilim.csv",
+  "yatay": false,
+  "yazi_boyutu": 16,
+  "ust_cizgi": true
+}

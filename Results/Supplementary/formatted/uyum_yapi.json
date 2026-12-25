@@ -1,0 +1,22 @@
+{
+  "id": "TableS2",
+  "sira": 102,
+  "sayfa": "Table S2",
+  "konu": "supplementary",
+  "baslik": "Harmonization of the surveys: coverage, definition of couples, height and weight items, household income measure, weights, and region variables.",
+  "ust_baslik": [],
+  "alt_baslik": ["Characteristic", "SILC 2025", "Health Survey 2022", "Older Persons Survey 2023", "Child Survey 2022"],
+  "genislikler": [2386, 3253, 3253, 3253, 3253],
+  "hiza": ["left", "center", "center", "center", "center"],
+  "satir_turleri": ["veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "dipnotlar": [
+    "Item names are those of the microdata files; item texts are translated from the questionnaires and the microdata documentation. In SILC 2025 the item text is the description in the data set structure. Modified OECD scale: 1 for the first member aged 14 years or older, 0.5 for other members aged 14 years or older, and 0.3 for members younger than 14 years. Child Survey 2022 is used only for the sister–brother comparison in children.",
+    "Weights: household weight in SILC 2025 and Older Persons Survey 2023; mean of the two spouses' person weights in Health Survey 2022.",
+    "–, not applicable or not estimable."
+  ],
+  "csv": "Results/Supplementary/formatted/uyum.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

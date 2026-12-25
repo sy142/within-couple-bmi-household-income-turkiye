@@ -1,0 +1,38 @@
+{
+  "id": "TableS12",
+  "sira": 112,
+  "sayfa": "Table S12",
+  "konu": "supplementary",
+  "baslik": "Household income rank at which the within-couple difference changes sign, share of couples in which the wife's BMI is higher, and related slopes under shifted scenarios.",
+  "ust_baslik": [
+    {
+      "metin": "",
+      "span": 1
+    },
+    {
+      "metin": "Constant shift added to wives' BMI",
+      "span": 6
+    }
+  ],
+  "alt_baslik": ["Sample", "No shift", "+0.40 kg/m²", "+0.75 kg/m²", "+1.00 kg/m²", "+1.50 kg/m²", "+2.00 kg/m²"],
+  "genislikler": [3854, 1924, 1924, 1924, 1924, 1924, 1924],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "bolum", "veri", "bolum", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "kolon", "veri", "veri"],
+  "girintiler": [0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 1, 0, 1, 1, 1, 1, 0, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1],
+  "dipnotlar": [
+    "The sign change is the household income rank at which the fitted within-couple difference (wife minus husband) changes sign. It equals the rank at which the curves of wives' and husbands' mean BMI, not adjusted for age, intersect, because the difference curve is the wives' curve minus the husbands' curve. An upper limit of >1 means that in part of the bootstrap replicates the difference did not change sign within the observed range of the rank.",
+    "Columns give the scenario: a constant (kg/m²) added to every wife's BMI.",
+    "In Health Survey 2022 household income is reported in 20 bands; the rows show the estimate and the limits of the bootstrap interval as equivalized income and as the band that contains it. Equivalized income is the band midpoint divided by the household's equivalence scale, so within the top band couples are ordered by household composition alone. The bootstrap interval resamples households and does not include the uncertainty from income being reported in bands.",
+    "The age-standardized curves are those of Figure 2(a): natural cubic splines of household income rank with both spouses' age splines held at their weighted means. A shift moves the wives' curve up by the constant. The rank is the first point at which the difference between the curves changes from positive to non-positive; the interval is the percentile interval of the region-stratified household bootstrap, and an upper limit of >1 means that in part of the bootstrap replicates the curves did not intersect within the observed range of the rank.",
+    "Weighted mean of the within-couple difference with 95% CI, household-clustered, in each household income band; a band with fewer than 20 couples is combined with the next band and shown as a range of bands. A constant shift added to wives' BMI moves every band mean by the same amount.",
+    "In Health Survey 2022, the quintile 5 rows are largely the couples of the top household income band: 88.7% of the weighted couples in quintile 5 are in that band, which holds 21.1% of the weighted analysis couples.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+    "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².",
+    "<20, fewer than 20 unweighted observations."
+  ],
+  "csv": "Results/Supplementary/formatted/donus_yeri.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

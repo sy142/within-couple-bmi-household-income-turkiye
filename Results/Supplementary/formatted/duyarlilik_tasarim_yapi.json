@@ -1,0 +1,27 @@
+{
+  "id": "TableS33",
+  "sira": 133,
+  "sayfa": "Table S33",
+  "konu": "supplementary",
+  "baslik": "Sensitivity analyses of the interval: household-clustered and bootstrap intervals, and intervals with standard errors multiplied by √1.5 and √2.",
+  "ust_baslik": [],
+  "alt_baslik": ["Measure", "Estimate (95% CI, household-clustered)", "95% bootstrap interval", "Ratio of bootstrap to clustered standard error", "95% CI, standard error × √1.5", "95% CI, standard error × √2", "Minimum detectable difference, household-clustered", "Minimum detectable difference, bootstrap", "Design effect that would overturn the result, household-clustered", "Design effect that would overturn the result, bootstrap", "Couples, n", "Households, n"],
+  "genislikler": [4095, 1691, 1424, 712, 1424, 1424, 801, 801, 801, 801, 712, 712],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "grup", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1],
+  "dipnotlar": [
+    "Multiplying the standard error by √1.5 and √2 corresponds to inflating the variance by factors of 1.5 and 2. Bootstrap: region-stratified household bootstrap with 2000 resamples.",
+    "The slope of the share of wives among discordant couples is given under six shift scenarios in Tables S11, S12, and S28.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+    "Minimum detectable difference: 2.8 × standard error (80% power, two-sided 5% level).",
+    "Design effect that would overturn the result: (|estimate| / (1.96 × standard error))², the factor by which the variance of the estimate would have to be multiplied for the 95% CI to reach zero.",
+    "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².",
+    "Meal-affordability deprivation: a single household-level marker; the household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day."
+  ],
+  "csv": "Results/Supplementary/formatted/duyarlilik_tasarim.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

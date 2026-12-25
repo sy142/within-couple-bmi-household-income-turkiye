@@ -1,0 +1,25 @@
+{
+  "id": "TableS20",
+  "sira": 120,
+  "sayfa": "Table S20",
+  "konu": "supplementary",
+  "baslik": "Association of own and spouse's labor income and of the remaining household income with body mass index of wives and husbands in SILC 2025, and construction of the ranks.",
+  "ust_baslik": [],
+  "alt_baslik": ["Term", "Step 1: estimate (95% CI)", "Minimum detectable difference", "Step 2: estimate (95% CI)", "Minimum detectable difference", "Couples, n", "Households, n"],
+  "genislikler": [6162, 2250, 1302, 2250, 1302, 1066, 1066],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "grup", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "bolum", "grup", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 1, 1, 1, 0, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Step 1: both spouses' labor-income terms, the remaining household income rank, and age splines; step 2 adds both spouses' schooling (four levels). Estimates for the rank terms are differences in mean BMI (kg/m²) per one unit of the rank on its 0–1 scale, that is, between the highest and the lowest rank; estimates for the presence terms are differences between present and absent labor income; 95% CI, household-clustered. Couples with zero labor income share one mean rank: 0.362 for wives' labor income and 0.134 for husbands' labor income.",
+    "Ranks are weighted fractional ranks within couples; zero values and ties share the mean rank. Labor income is the sum of wages, salary, daily earnings, and self-employment income; remaining household income is household income minus both spouses' labor income.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "Minimum detectable difference: 2.8 × standard error (80% power, two-sided 5% level).",
+    "<20, fewer than 20 unweighted observations.",
+    "BMI, body mass index."
+  ],
+  "csv": "Results/Supplementary/formatted/kazanc.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

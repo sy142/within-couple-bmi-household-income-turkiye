@@ -1,0 +1,43 @@
+{
+  "id": "TableS24",
+  "sira": 124,
+  "sayfa": "Table S24",
+  "konu": "supplementary",
+  "baslik": "Slopes of body mass index of all adults on household income rank and on meal-affordability deprivation, by marital status and spouse presence, in SILC 2025, Health Survey 2022, and Older Persons Survey 2023.",
+  "ust_baslik": [
+    {
+      "metin": "",
+      "span": 4
+    },
+    {
+      "metin": "Minimum detectable difference",
+      "span": 3
+    },
+    {
+      "metin": "",
+      "span": 1
+    }
+  ],
+  "alt_baslik": ["Group", "Women", "Men", "Difference (women minus men)", "Women", "Men", "Difference", "Adults, n"],
+  "genislikler": [3368, 2458, 2458, 2458, 1164, 1164, 1164, 1164],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Entries are differences in mean BMI (kg/m²) between the highest and the lowest household income rank, or between deprived and not deprived households for the marker, from weighted regression adjusted for age splines; the difference is women minus men. Older Persons Survey 2023 covers adults aged 50 years or older.",
+    "Exploratory rows for adults aged 18–34 years: adults whose spouse is in the household and adults who never married. The knots of the age spline are taken from this age range and kept fixed in both groups. The difference between slopes (never married minus spouse in household) comes from one model with all terms interacted with group and sex; its interval allows for adults of both groups in the same household. In SILC 2025, 89.4% of never-married women and 87.4% of never-married men aged 18–34 years live with their own mother or father in the household, against 0.8% of women and 15.0% of men whose spouse is in the household; the spouse's mother or father is not counted.",
+    "Further exploratory rows use the same models: with own schooling (four levels) and, in a second step, own schooling and working status, each interacted with group and sex; for adults aged 25–34 years, with the knots of the age spline taken from this age range; and with the spouse-in-household group restricted to households without members younger than 18 years, with the knots of the 18–34 rows. Household income rank keeps its value among all adults. Slopes by presence of household members younger than 18 years in couples are given in Table S23.",
+    "Last section: weighted characteristics of the adults in the rows for adults aged 18–34 years, with person weights. Own mother or father in household: in SILC 2025 the person's own mother or father is listed in the household; in Health Survey 2022 the line number of the person's own mother or father in the household is recorded; the spouse's mother or father is not counted. Higher education: schooling level 4. Also in the sister–brother pairs: share of never-married adults who are a sister or a brother in the analysis sample of Table S25.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "Minimum detectable difference: 2.8 × standard error (80% power, two-sided 5% level).",
+    "<20, fewer than 20 unweighted observations.",
+    "Households, n (the clustering units) is not shown because in some rows it would reveal, by subtraction from the number of adults, a number below 20.",
+    "Women, n, and men, n, are not shown because in some rows they differ from each other by fewer than 20; adults, n, is the sum of the two.",
+    "–, not applicable or not estimable.",
+    "BMI, body mass index."
+  ],
+  "csv": "Results/Supplementary/formatted/yetiskinler.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

@@ -1,0 +1,24 @@
+{
+  "id": "TableS21",
+  "sira": 121,
+  "sayfa": "Table S21",
+  "konu": "supplementary",
+  "baslik": "Sequential adjustment of the household income rank slope and the meal-affordability deprivation contrast of the within-couple difference (wife minus husband) in SILC 2025.",
+  "ust_baslik": [],
+  "alt_baslik": ["Adjustment step", "Income rank slope, all couples (95% CI)", "Income rank slope, common sample (95% CI)", "Deprivation contrast, all couples (95% CI)", "Deprivation contrast, common sample (95% CI)", "Couples, all couples, n", "Couples, common sample, n"],
+  "genislikler": [5206, 2080, 2080, 2080, 2080, 936, 936],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 1, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Slopes are differences in mean within-couple difference between the highest and the lowest household income rank; contrasts compare deprived with not deprived couples. Both are in kg/m² and adjusted for the variables of the step.",
+    "All couples: couples with data on the variables of the step. Common sample: couples with data on all variables added in the steps.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "Meal-affordability deprivation: a single household-level marker; the household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day.",
+    "–, not applicable or not estimable; for example, the excluded magnitude is given only when the 95% CI includes zero, and a term is shown only for the steps whose model contains it."
+  ],
+  "csv": "Results/Supplementary/formatted/ardisik.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

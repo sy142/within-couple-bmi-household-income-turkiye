@@ -1,0 +1,29 @@
+{
+  "id": "TableS13",
+  "sira": 113,
+  "sayfa": "Table S13",
+  "konu": "supplementary",
+  "baslik": "Spousal similarity in body mass index and obesity by household income quintile, and interaction models of similarity by household income rank.",
+  "ust_baslik": [],
+  "alt_baslik": ["Group", "Couples, n", "Correlation of BMI (95% CI)", "Correlation of BMI (95% bootstrap interval)", "Odds ratio (95% CI)", "Odds ratio (95% bootstrap interval)"],
+  "genislikler": [4807, 2184, 2293, 1856, 2293, 1965],
+  "hiza": ["left", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Correlation: weighted Pearson correlation between the wife's and the husband's BMI; a constant added to every wife's BMI does not change the correlation. Odds ratio: odds of obesity in the husband by obesity in the wife.",
+    "Standardized BMI (linear): slope of the husband's standardized BMI on the wife's. Obesity (logistic): log odds ratio of the husband's obesity by the wife's obesity. Estimates are on the slope or log odds ratio scale; the odds ratio column gives the exponentiated value.",
+    "The interaction models use all couples of each survey; their number is given in the All couples row of the same survey.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+    "Minimum detectable difference: 2.8 × standard error (80% power, two-sided 5% level).",
+    "Design effect that would overturn the result: (|estimate| / (1.96 × standard error))², the factor by which the variance of the estimate would have to be multiplied for the 95% CI to reach zero.",
+    "Excluded magnitude: when the 95% CI includes zero, the larger absolute limit of the interval.",
+    "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².",
+    "–, not applicable or not estimable."
+  ],
+  "csv": "Results/Supplementary/formatted/benzerlik.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

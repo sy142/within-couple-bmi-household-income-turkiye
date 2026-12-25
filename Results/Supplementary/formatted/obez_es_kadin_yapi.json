@@ -1,0 +1,37 @@
+{
+  "id": "TableS11",
+  "sira": 111,
+  "sayfa": "Table S11",
+  "konu": "supplementary",
+  "baslik": "Share of wives among discordant couples (only one spouse with obesity or overweight) by household income quintile and meal-affordability deprivation under shifted scenarios, with the slope on household income rank and conditional logistic odds ratios.",
+  "ust_baslik": [
+    {
+      "metin": "",
+      "span": 2
+    },
+    {
+      "metin": "Constant shift added to wives' BMI",
+      "span": 6
+    }
+  ],
+  "alt_baslik": ["Group", "Discordant couples, n (no shift)", "No shift", "+0.40 kg/m²", "+0.75 kg/m²", "+1.00 kg/m²", "+1.50 kg/m²", "+2.00 kg/m²"],
+  "genislikler": [4095, 1157, 1691, 1691, 1691, 1691, 1691, 1691],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Discordant couples are couples in which only one spouse has the condition; the share is the weighted percentage of those couples in which the spouse with the condition is the wife.",
+    "Columns give the scenario: a constant (kg/m²) added to every wife's BMI before the condition is defined. Discordant couples, n, refers to the scenario without shift.",
+    "The expected share is p_w(1 − p_h) / [p_w(1 − p_h) + p_h(1 − p_w)], where p_w and p_h are the weighted shares of wives and of husbands with obesity among all couples of the group in the scenario; it is the share that would follow from these two shares alone if the obesity of the two spouses were unrelated. The observed shares are those of the first section.",
+    "In Health Survey 2022 household income is reported in bands, and the quintile 5 rows are largely the couples of the top household income band: 88.7% of the weighted couples in quintile 5 are in that band, which holds 21.1% of the weighted analysis couples (Table S12).",
+    "Slopes are differences in the probability between the highest and the lowest household income rank (rank scaled from 0 to 1), in percentage points, from a linear probability model; odds ratios are for the wife indicator multiplied by household income rank.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+    "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².",
+    "–, not applicable or not estimable."
+  ],
+  "csv": "Results/Supplementary/formatted/obez_es_kadin.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

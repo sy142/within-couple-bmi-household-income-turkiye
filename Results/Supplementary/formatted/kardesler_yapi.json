@@ -1,0 +1,31 @@
+{
+  "id": "TableS25",
+  "sira": 125,
+  "sayfa": "Table S25",
+  "konu": "supplementary",
+  "baslik": "Exploratory comparison of sister–brother pairs with couples: slopes and contrasts in sister–brother pairs aged 18–34 years in SILC 2025 and Health Survey 2022, separate slopes of sisters and brothers and of couples with both spouses aged 18–34 years, and the BMI-for-age z-score in children aged 2–17 years in Child Survey 2022.",
+  "ust_baslik": [],
+  "alt_baslik": ["Measure", "Sister–brother pairs: estimate (95% CI)", "Couples: estimate (95% CI)", "Difference, pairs minus couples (95% CI)", "Difference (95% bootstrap interval)", "Minimum detectable difference", "Pairs, n", "Households, n"],
+  "genislikler": [5103, 1937, 1937, 1937, 1529, 1121, 917, 917],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "kolon", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Exploratory comparison. Sister–brother pairs are never-married siblings with the same mother (otherwise the same father); the within-pair difference is sister minus brother, and the household income rank of the pair's household is used. Siblings who share a parent in the household live with that parent: in SILC 2025, 89.4% of never-married women and 87.4% of never-married men aged 18–34 years live with their own mother or father in the household (Table S24). Of the never-married adults aged 18–34 years in Table S24, 36.2% of women and 26.0% of men in SILC 2025 are also in the sister–brother pairs (Health Survey 2022 in Table S24). In Child Survey 2022 the pairs are children with the same biological mother.",
+    "Couple estimates: the Primary model (SILC 2025, all couples), the same model in Health Survey 2022, and the meal-affordability deprivation contrast in SILC 2025, as in Table 2. For the difference, the 95% CI treats the two samples as independent; the bootstrap interval resamples households in both samples; the minimum detectable difference of the difference uses the independent-samples standard error. Pairs, n, and households, n, refer to the sister–brother pairs.",
+    "Separate slopes: the slopes of sisters and of brothers come from separate models of each sibling's BMI with the same age adjustment as the within-pair model (age difference, sister minus brother, and mean age of the pair). The slopes of wives, of husbands, and of the within-couple difference in couples with both spouses aged 18–34 years come from the Primary model specification in that sample, with age-spline knots taken from the sample and household income rank kept from all couples.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+    "Minimum detectable difference: 2.8 × standard error (80% power, two-sided 5% level).",
+    "Design effect that would overturn the result: (|estimate| / (1.96 × standard error))², the factor by which the variance of the estimate would have to be multiplied for the 95% CI to reach zero.",
+    "Excluded magnitude: when the 95% CI includes zero, the larger absolute limit of the interval.",
+    "Meal-affordability deprivation: a single household-level marker; the household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day.",
+    "–, not applicable or not estimable.",
+    "Not shown: the count is withheld because it would reveal, by subtraction from another count in this or another table, a number below 20.",
+    "BMI, body mass index."
+  ],
+  "csv": "Results/Supplementary/formatted/kardesler.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}

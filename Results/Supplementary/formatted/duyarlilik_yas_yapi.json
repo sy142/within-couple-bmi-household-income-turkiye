@@ -1,0 +1,31 @@
+{
+  "id": "TableS35",
+  "sira": 135,
+  "sayfa": "Table S35",
+  "konu": "supplementary",
+  "baslik": "Sensitivity analyses by age group of the spouses, and the interaction of the wife's age group with household income rank.",
+  "ust_baslik": [],
+  "alt_baslik": ["Measure", "Estimate (95% CI)", "95% bootstrap interval", "Minimum detectable difference", "Design effect that would overturn the result", "Magnitude excluded by the interval", "Couples, n"],
+  "genislikler": [5836, 2216, 1983, 1399, 1516, 1399, 1049],
+  "hiza": ["left", "center", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "veri"],
+  "girintiler": [0, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+  "dipnotlar": [
+    "Slopes are differences in the outcome between the highest and the lowest household income rank; the within-couple difference is wife minus husband. Units are given in the block heading or after the row label.",
+    "Intervals are 95% CIs, household-clustered.",
+    "The slope of the share of wives among discordant couples is given under six shift scenarios in Tables S11, S12, and S28.",
+    "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+    "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+    "Minimum detectable difference: 2.8 × standard error (80% power, two-sided 5% level).",
+    "Design effect that would overturn the result: (|estimate| / (1.96 × standard error))², the factor by which the variance of the estimate would have to be multiplied for the 95% CI to reach zero.",
+    "Excluded magnitude: when the 95% CI includes zero, the larger absolute limit of the interval.",
+    "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².",
+    "Meal-affordability deprivation: a single household-level marker; the household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day.",
+    "Households, n (the clustering units) is not shown because in some rows it would reveal, by subtraction from the number of couples, a number below 20.",
+    "–, not applicable or not estimable; the excluded magnitude is given only when the 95% CI includes zero."
+  ],
+  "csv": "Results/Supplementary/formatted/duyarlilik_yas.csv",
+  "yatay": true,
+  "yazi_boyutu": 14,
+  "ust_cizgi": true
+}
