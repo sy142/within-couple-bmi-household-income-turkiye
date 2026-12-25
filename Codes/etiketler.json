@@ -1,0 +1,2005 @@
+{
+  "ortak": {
+    "anketler": {
+      "gyka": "SILC 2025",
+      "tsa": "Health Survey 2022",
+      "typa": "Older Persons Survey 2023",
+      "tca": "Child Survey 2022",
+      "typa_cift": "Older Persons Survey 2023 (both spouses aged 50+)",
+      "gyka_50": "SILC 2025, both spouses aged 50+"
+    },
+    "anket_adlari": {
+      "gyka": "Income and Living Conditions Survey 2025",
+      "tsa": "Türkiye Health Survey 2022",
+      "typa": "Türkiye Older Persons Profile Survey 2023",
+      "tca": "Türkiye Child Survey 2022"
+    },
+    "es": {
+      "wives": "Wives",
+      "husbands": "Husbands",
+      "wives_kucuk": "wives",
+      "husbands_kucuk": "husbands",
+      "wife": "Wife",
+      "husband": "Husband",
+      "couples": "Couples",
+      "couple": "Couple",
+      "fark": "Within-couple difference (wife minus husband)",
+      "fark_kisa": "Within-couple difference",
+      "kiz_kardes_cifti": "Sister–brother pairs"
+    },
+    "birimler": {
+      "bki": "kg/m²",
+      "kg": "kg",
+      "cm": "cm",
+      "yil": "years",
+      "yuzde": "%",
+      "yuzde_puan": "percentage points",
+      "cift": "couples",
+      "hane": "households",
+      "oran": "ratio",
+      "z_puani": "SD units"
+    },
+    "araliklar": {
+      "ci_hane": "95% CI, household-clustered",
+      "bootstrap": "95% bootstrap interval, region-stratified household bootstrap",
+      "ci_kisa": "95% CI",
+      "bootstrap_kisa": "95% bootstrap interval",
+      "bootstrap_tekrar": "2000 resamples"
+    },
+    "terimler": {
+      "gelir_sirasi": "Household income rank",
+      "gelir_sirasi_aciklama": "Household income rank (0, lowest; 1, highest)",
+      "ogun_yoksunlugu": "Meal-affordability deprivation",
+      "ogun_yoksunlugu_isaret": "Meal-affordability deprivation (marker)",
+      "ogun_yoksun": "Deprived",
+      "ogun_yoksun_degil": "Not deprived",
+      "ogun_maddesi": "Inability to afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day",
+      "besin_sikligi": "Reported food consumption frequency",
+      "boy_kilo": "Self-reported height and weight",
+      "boy": "Self-reported height",
+      "kilo": "Self-reported weight",
+      "bki": "Body mass index",
+      "bki_kisa": "BMI",
+      "obezite": "Obesity (BMI ≥ 30 kg/m²)",
+      "fazla_kilo": "Overweight (BMI ≥ 25 kg/m²)",
+      "uyumsuz_cift": "Discordant couples (only one spouse with obesity)",
+      "uyumsuz_cift_kisa": "Discordant couples",
+      "cift_tipi_yok": "Neither spouse with obesity",
+      "cift_tipi_kadin": "Only the wife with obesity",
+      "cift_tipi_koca": "Only the husband with obesity",
+      "cift_tipi_ikisi": "Both spouses with obesity",
+      "obez_es_kadin": "Spouse with obesity is the wife",
+      "kadin_bki_buyuk": "Wife's BMI higher than husband's BMI",
+      "egim": "Slope",
+      "egim_aciklama": "Difference in mean BMI between the highest and the lowest household income rank",
+      "karsitlik": "Contrast",
+      "kaydirma": "Constant shift added to wives' BMI",
+      "donus_yeri": "Income rank at which the within-couple difference changes sign",
+      "benzerlik": "Spousal similarity",
+      "birincil_model": "Primary model",
+      "model_2": "Model 2 (within region)",
+      "model_3": "Model 3 (with both spouses' schooling)",
+      "iki_es_50": "both spouses aged 50+"
+    },
+    "gelir": {
+      "beslik": {
+        "q1": "Quintile 1 (0.00–0.20)",
+        "q2": "Quintile 2 (0.20–0.40)",
+        "q3": "Quintile 3 (0.40–0.60)",
+        "q4": "Quintile 4 (0.60–0.80)",
+        "q5": "Quintile 5 (0.80–1.00)"
+      },
+      "beslik_kisa": {
+        "q1": "1",
+        "q2": "2",
+        "q3": "3",
+        "q4": "4",
+        "q5": "5"
+      },
+      "ondalik": {
+        "d1": "Decile 1 (0.0–0.1)",
+        "d2": "Decile 2 (0.1–0.2)",
+        "d3": "Decile 3 (0.2–0.3)",
+        "d4": "Decile 4 (0.3–0.4)",
+        "d5": "Decile 5 (0.4–0.5)",
+        "d6": "Decile 6 (0.5–0.6)",
+        "d7": "Decile 7 (0.6–0.7)",
+        "d8": "Decile 8 (0.7–0.8)",
+        "d9": "Decile 9 (0.8–0.9)",
+        "d10": "Decile 10 (0.9–1.0)"
+      },
+      "ondalik_kisa": {
+        "d1": "D1",
+        "d2": "D2",
+        "d3": "D3",
+        "d4": "D4",
+        "d5": "D5",
+        "d6": "D6",
+        "d7": "D7",
+        "d8": "D8",
+        "d9": "D9",
+        "d10": "D10"
+      },
+      "ucte_bir": {
+        "t1": "Lowest income third",
+        "t2": "Middle income third",
+        "t3": "Highest income third"
+      },
+      "yoksul_60": {
+        "yoksul": "Income-poor",
+        "yoksul_degil": "Not income-poor"
+      },
+      "dort_grup": {
+        "g1": "Not income-poor, not deprived",
+        "g2": "Not income-poor, deprived",
+        "g3": "Income-poor, not deprived",
+        "g4": "Income-poor, deprived"
+      },
+      "eksen": "Household income rank (0, lowest; 1, highest)",
+      "eksen_kisa": "Household income rank"
+    },
+    "yas_gruplari": {
+      "g18_34": "18–34 years",
+      "g35_49": "35–49 years",
+      "g50_64": "50–64 years",
+      "g65_ustu": "65 years or older",
+      "kadin_g18_34": "Wife aged 18–34",
+      "kadin_g35_49": "Wife aged 35–49",
+      "kadin_g50_64": "Wife aged 50–64",
+      "kadin_g65_ustu": "Wife aged 65 or older",
+      "iki_es_50_ustu": "Both spouses aged 50 or older",
+      "iki_es_50_alti": "Both spouses younger than 50"
+    },
+    "egitim": {
+      "e1": "Primary school or less",
+      "e2": "Lower secondary",
+      "e3": "Upper secondary",
+      "e4": "Higher education"
+    },
+    "kaydirma": {
+      "shift_0_00": "No shift",
+      "shift_0_40": "+0.40 kg/m²",
+      "shift_0_75": "+0.75 kg/m²",
+      "shift_1_00": "+1.00 kg/m²",
+      "shift_1_50": "+1.50 kg/m²",
+      "shift_2_00": "+2.00 kg/m²"
+    },
+    "kaydirma_deger": {
+      "shift_0_00": 0.0,
+      "shift_0_40": 0.4,
+      "shift_0_75": 0.75,
+      "shift_1_00": 1.0,
+      "shift_1_50": 1.5,
+      "shift_2_00": 2.0
+    },
+    "bicim": {
+      "eksi": "−",
+      "aralik_ayraci": "–",
+      "aralik_negatif": " to ",
+      "ondalik": ".",
+      "binlik_ayraci": ",",
+      "binlik_en_az_basamak": 5,
+      "arti": "+",
+      "carpi": "×",
+      "arti_eksi": "±",
+      "yok": "–",
+      "kucuk_n": "<20"
+    }
+  },
+  "tablolar": {
+    "ortak": {
+      "ozellik": "Characteristic",
+      "yok_dipnot": "–, not measured in the survey.",
+      "ci_dipnot": "95% CI, household-clustered: confidence interval from weighted regression with standard errors clustered at the household level.",
+      "bootstrap_dipnot": "95% bootstrap interval, region-stratified household bootstrap: percentile interval from 2000 resamples of households within regions.",
+      "mdd_dipnot": "Minimum detectable difference: 2.8 × standard error (80% power, two-sided 5% level).",
+      "deff_dipnot": "Design effect that would overturn the result: (|estimate| / (1.96 × standard error))², the factor by which the variance of the estimate would have to be multiplied for the 95% CI to reach zero.",
+      "ogun_dipnot": "Meal-affordability deprivation: a single household-level marker; the household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day.",
+      "boy_kilo_dipnot": "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².",
+      "gyka_yanitlayan_dipnot": "In SILC 2025 the person who answered the height, weight, and reported food consumption frequency items for each spouse is not recorded.",
+      "agirlik_dipnot": "Weights: household weight in SILC 2025 and Older Persons Survey 2023; mean of the two spouses' person weights in Health Survey 2022.",
+      "n_kucuk_dipnot": "<20, fewer than 20 unweighted observations."
+    },
+    "T1": {
+      "baslik": "Characteristics of couples in SILC 2025 (all couples and by meal-affordability deprivation), Health Survey 2022, and Older Persons Survey 2023.",
+      "ust_baslik": {
+        "bos": "",
+        "gyka": "SILC 2025",
+        "tsa": "Health Survey 2022",
+        "typa": "Older Persons Survey 2023"
+      },
+      "sutunlar": {
+        "ozellik": "Characteristic",
+        "gyka_tum": "All couples",
+        "gyka_yoksun_degil": "Not deprived",
+        "gyka_yoksun": "Deprived",
+        "tsa_tum": "All couples",
+        "typa_tum": "All couples, both aged 50+"
+      },
+      "bolumler": {
+        "cift_sayisi": "Couples, n",
+        "kadin": "Wives",
+        "koca": "Husbands"
+      },
+      "satirlar": {
+        "yas": "Age, years",
+        "egitim": "Schooling, %",
+        "egitim_e1": "Primary school or less",
+        "egitim_e2": "Lower secondary",
+        "egitim_e3": "Upper secondary",
+        "egitim_e4": "Higher education",
+        "calisiyor": "Currently working, %",
+        "emek_geliri": "Labor income present, %",
+        "boy": "Self-reported height, cm",
+        "kilo": "Self-reported weight, kg",
+        "bki": "Body mass index, kg/m²",
+        "obezite": "Obesity (BMI ≥ 30 kg/m²), %",
+        "zayif": "Underweight (BMI < 18.5 kg/m²), %",
+        "besin_sikligi": "Reported food consumption frequency, %",
+        "et_seyrek": "Meat, chicken, or fish less than once a week",
+        "meyve_hergun": "Fruit every day",
+        "sebze_hergun": "Vegetables or salad every day",
+        "kendisi_yanitladi": "Interview answered by the person themselves, %"
+      },
+      "dipnotlar": {
+        "ornek": "SILC 2025, Income and Living Conditions Survey 2025; Health Survey 2022, Türkiye Health Survey 2022; Older Persons Survey 2023, Türkiye Older Persons Profile Survey 2023, which covers persons aged 50 years or older. Couples are cohabiting wife–husband pairs, both aged 18 years or older, with plausible self-reported height and weight and a household income value.",
+        "deger": "Continuous variables are weighted mean ± weighted standard deviation; categorical variables are weighted percentages of non-missing responses; couples, n, is unweighted.",
+        "deger_eksiksiz": "Continuous variables are weighted mean ± weighted standard deviation; categorical variables are weighted percentages; no value of the variables shown is missing in the couples of the table; couples, n, is unweighted.",
+        "nikah": "In SILC 2025, both spouses reported a civil marriage in {{V:T1.gyka.formal_marriage_share}}% of the weighted couples.",
+        "yas": "Age in SILC 2025 is age at the end of the income reference year; in Health Survey 2022 and Older Persons Survey 2023 it is age at the time of the survey.",
+        "karsilastirilamaz": "Working status, labor income, and the response scales of the reported food consumption frequency items come from survey-specific questions and are not directly comparable across surveys. Labor income (wages, salary, daily earnings, or self-employment income) was collected in SILC 2025 only.",
+        "besin": "Meat, chicken, or fish less than once a week was asked in SILC 2025 only; vegetarian or vegan answers are excluded from its denominator. Fruit and vegetable or salad every day were asked in SILC 2025 and Health Survey 2022. Interview answered by the person themselves is recorded in Older Persons Survey 2023 only."
+      }
+    },
+    "T2": {
+      "baslik": "Association of household income rank and the meal-affordability deprivation marker with the body mass index of wives and husbands and with the within-couple difference (wife minus husband).",
+      "sutunlar": {
+        "model": "Model and sample",
+        "cift": "Couples, n",
+        "hane": "Households, n",
+        "tahmin_ust": "Estimate (95% CI, household-clustered), kg/m²",
+        "kadin": "Wives",
+        "koca": "Husbands",
+        "fark": "Within-couple difference (wife minus husband)"
+      },
+      "satirlar": {
+        "birincil": "Primary model (SILC 2025, all couples)",
+        "model2": "Model 2 (within region)",
+        "model3": "Model 3 (with both spouses' schooling)",
+        "tsa": "Health Survey 2022",
+        "typa": "Older Persons Survey 2023 (both spouses aged 50+)",
+        "gyka50": "SILC 2025, both spouses aged\u00a050+",
+        "ogun": "SILC 2025, all couples",
+        "grup_gelir": "Household income rank (highest vs lowest)",
+        "grup_ogun": "Meal-affordability deprivation marker (deprived vs not deprived)"
+      },
+      "dipnotlar": {
+        "model": "Primary model, Model 2, and Model 3: SILC 2025, all couples. For household income rank, each entry is the difference in mean BMI between the highest and the lowest household income rank (rank scaled from 0, lowest, to 1, highest), estimated with weighted linear regression adjusted for natural cubic splines (4 degrees of freedom) of the wife's and the husband's age; the within-couple difference equals the wife's slope minus the husband's slope. Model 2 adds region indicators; Model 3 adds region indicators and both spouses' schooling (four levels). Health Survey 2022 and Older Persons Survey 2023 use the same model in their own samples; the SILC 2025 row restricts the Primary model to couples with both spouses aged 50 years or older, with household income rank taken from all couples.",
+        "ogun": "The meal-affordability deprivation row is the difference in mean BMI between couples in households with and without meal-affordability deprivation (deprived minus not deprived), adjusted for the age splines of both spouses. The row is not adjusted for household income rank, and the share of deprived households varies with household income rank; the estimate of the marker adjusted for household income rank in the same model is given in the Supplementary Materials.",
+        "kisaltma": "BMI, body mass index; CI, confidence interval.",
+        "aralik": "All intervals are 95% CIs, household-clustered. The 95% bootstrap interval (region-stratified household bootstrap), the minimum detectable difference, and the design effect that would overturn the result of every row are given in the Supplementary Materials."
+      }
+    },
+    "TS": {
+      "t22": {
+        "baslik": "Respondent sensitivity in Older Persons Survey 2023: household income rank slopes in all couples and in couples in which both spouses answered the questionnaire themselves.",
+        "bolumler": {
+          "tahmin": "Slopes of body mass index on household income rank, by sample",
+          "beslik": "Mean within-couple difference by household income quintile"
+        },
+        "dipnotlar": {
+          "yanitlayan": "Older Persons Survey 2023 records whether the person or a proxy answered the questionnaire; the second sample contains couples in which both spouses answered themselves. In all couples, the slopes are those of the Primary model fitted in Older Persons Survey 2023 (row Older Persons Survey 2023 of Table 2). Slopes are differences in the mean outcome between the highest and the lowest household income rank, adjusted for the age splines of both spouses.",
+          "donus": "The share of wives among discordant couples, its slope, and the household income rank at which the within-couple difference changes sign are given for all couples under six shift scenarios in Tables {{N:obez_es_kadin}}, {{N:donus_yeri}}, and {{N:kaydirma}}."
+        }
+      },
+      "t23": {
+        "baslik": "Decomposition of the BMI contrasts into height and weight components, and slopes of weight, height, and BMI on household income rank and on meal-affordability deprivation in SILC 2025.",
+        "sutun": {
+          "nicelik": "Quantity",
+          "tahmin": "Estimate"
+        },
+        "bolumler": {
+          "ayrisma": "Decomposition of the BMI contrasts (95% bootstrap interval)",
+          "egimler": "Slopes on household income rank and contrasts for meal-affordability deprivation"
+        },
+        "dipnotlar": {
+          "ayrisma": "The BMI contrast is split arithmetically into a height component, from the difference in mean height, and a weight component, from the difference in mean weight (average over the two orderings of the substitution); the remainder is the contrast in mean BMI minus the BMI computed from the mean weight and the mean height.",
+          "egim": "Slopes are differences between the highest and the lowest household income rank; the marker contrast is deprived minus not deprived. Log units refer to natural logarithms. Estimates are adjusted for the age splines of both spouses."
+        }
+      },
+      "t24": {
+        "baslik": "Sensitivity of the main results to constant and income-dependent shifts in the wives' reported weight or height, with the values of the shift at which the estimates reach zero.",
+        "sutun": {
+          "parametre": "Shift parameter, kg or cm",
+          "senaryo": "Scenario and coefficient",
+          "kaydirmasiz": "Estimate without shift",
+          "kok_tahmin": "Shift at which the estimate reaches zero",
+          "kok_sinir": "Shift at which the nearest CI limit reaches zero",
+          "arama_alt": "Search range, lower",
+          "arama_ust": "Search range, upper",
+          "tahmin_bulundu": "Estimate: value found",
+          "sinir_bulundu": "CI limit: value found"
+        },
+        "satirlar": {
+          "a0": "Primary model: slope of the within-couple difference on household income rank (kg/m²)",
+          "j1_pay": "Share of wives among discordant couples, %",
+          "j1_egim": "Slope of the probability that the spouse with obesity is the wife, percentage points",
+          "j2_pay": "Share of couples in which the wife's BMI exceeds the husband's BMI, %",
+          "j2_egim": "Slope of the probability that the wife's BMI exceeds the husband's BMI, percentage points",
+          "j2_donus": "Household income rank at which the within-couple difference changes sign"
+        },
+        "hucre": {
+          "donussuz": "No sign change"
+        },
+        "bolumler": {
+          "sabit": "Constant shift added to wives' BMI: estimate (95% CI, household-clustered)",
+          "gelire_bagli": "Income-dependent shift in the wives' reported weight or height: estimate (95% CI, household-clustered) for each value of the shift parameter",
+          "esik": "Values of the shift parameter at which the estimate, or the limit of its 95% CI nearest to zero, equals zero"
+        },
+        "dipnotlar": {
+          "sabit": "Columns give the constant (kg/m²) added to every wife's BMI. The household income rank at which the within-couple difference changes sign is a point estimate; no sign change means that the difference did not change sign within the observed range of the rank. Couples, n, refers to no shift.",
+          "gelire_bagli": "The scenario gives the adjustment: kg added to the wife's reported weight, or cm subtracted from the wife's reported height, in proportion to one minus the household income rank R. Positive and negative values of the parameter are both shown; a negative value reverses the direction of the adjustment.",
+          "esik": "The search ranges are those in which the value was sought; the last two columns show whether a value was found in the range."
+        }
+      },
+      "t25": {
+        "baslik": "Digit preference in reported height and weight by household income quintile, and household income rank slopes without couples with a reported weight ending in 0 or 5 and in indirect checks.",
+        "sutun": {
+          "n": "Persons, n"
+        },
+        "bolumler": {
+          "basamak": "Reported values ending in 0 or 5, % (95% CI, household-clustered), by household income quintile",
+          "yigilmasiz": "Slopes on household income rank in couples in which neither spouse's reported weight ends in 0 or 5",
+          "dolayli": "Slopes on household income rank in indirect checks"
+        },
+        "dipnotlar": {
+          "basamak": "Persons, n, is the number of persons with a reported value in the sample and sex shown, across all household income quintiles.",
+          "dolayli": "Slopes are differences in mean BMI (kg/m²) between the highest and the lowest household income rank, adjusted for the age splines of both spouses; the within-couple difference is wife minus husband.",
+          "yas_bilesimi": "In couples in which the husband is not working, the weighted mean age is {{V:M5.husband_not_working.mean_age_wife}} years for wives and {{V:M5.husband_not_working.mean_age_husband}} years for husbands, and both spouses are aged 50+ in {{V:M5.husband_not_working.share_both_50_plus}}% of the weighted couples; the models adjust for age, and the slope differs between age groups of the spouses ({{S:duyarlilik_yas}})."
+        }
+      },
+      "t26": {
+        "baslik": "Regional shares of self-reported obesity among adults aged 15 years or older in SILC 2025 beside regional shares of measured obesity in 2017, and correlations across the regions.",
+        "sutun": {
+          "bolge": "Region",
+          "erkek": "Men: self-reported obesity, % (95% CI)",
+          "kadin": "Women: self-reported obesity, % (95% CI)",
+          "fark": "Difference, women minus men, percentage points",
+          "olc_erkek": "Men: measured obesity, %",
+          "olc_kadin": "Women: measured obesity, %",
+          "olc_fark": "Measured difference, percentage points",
+          "n_erkek": "Men, n",
+          "n_kadin": "Women, n",
+          "karsilastirma": "Comparison and method",
+          "korelasyon": "Correlation",
+          "aralik": "95% bootstrap interval",
+          "bolge_n": "Regions, n",
+          "yetiskin_n": "Adults, n"
+        },
+        "bolumler": {
+          "bolge": "Regional shares (NUTS-1)",
+          "korelasyon": "Correlations across the regions"
+        },
+        "dipnotlar": {
+          "bolge": "Self-reported obesity: BMI ≥ 30 kg/m² from self-reported height and weight among persons aged 15 years or older in SILC 2025. Measured obesity: BMI ≥ 30 kg/m² from measured height and weight among persons aged 15 years or older in the Turkey Nutrition and Health Survey 2017 (summary findings; no interval available). Years and samples differ.",
+          "korelasyon": "Pearson and Spearman correlations across the regions. The bootstrap interval resamples only the SILC 2025 regional shares; the measured values are held fixed."
+        }
+      },
+      "t27": {
+        "baslik": "Couples excluded for missing or implausible height and weight compared with retained couples, and the share of persons with missing or implausible values by household income quintile.",
+        "sutun": {
+          "ozellik": "Characteristic",
+          "dislanan": "Excluded couples (95% CI)",
+          "alinan": "Retained couples (95% CI)",
+          "fark": "Excluded minus retained (95% CI)",
+          "n_dislanan": "Couples, excluded, n",
+          "n_alinan": "Couples, retained, n",
+          "n_toplam": "Couples, total, n",
+          "gelir": "Household income quintile",
+          "degerlendirilen": "Persons assessed, n",
+          "vaka": "Cases, n",
+          "pay": "Share, % (95% CI)"
+        },
+        "bolumler": {
+          "karsilastirma": "Characteristics of excluded and retained couples",
+          "eksik": "Missing or implausible height or weight, by household income quintile"
+        },
+        "dipnotlar": {
+          "karsilastirma": "Eligible couples are mutually linked wife–husband couples that meet all conditions other than plausibility of height and weight; excluded couples have missing or implausible height or weight in either spouse. Household income rank is the rank among eligible couples; units are percent or years as indicated.",
+          "eksik": "Shares are among the persons assessed in the sample and sex shown; cells with fewer than 20 observations are shown as <20."
+        }
+      },
+      "t28": {
+        "baslik": "Sensitivity analyses: the primary definition and the alternative definitions, samples, and estimation methods.",
+        "dipnotlar": {
+          "tanim": "Each block is one alternative definition, sample, or estimation method. Slopes are differences in the mean outcome between the highest and the lowest household income rank; contrasts compare deprived with not deprived couples; the within-couple difference is wife minus husband. Units are given in the block heading or after the row label.",
+          "aralik": "Intervals are 95% CIs, household-clustered, except for estimates with a bootstrap interval, which are given in the bootstrap column."
+        }
+      },
+      "t29": {
+        "baslik": "Sensitivity analyses of the outcome definition and the estimation method: binary outcomes, BMI standardized within sex, median regression, and unweighted estimation.",
+        "dipnotlar": {
+          "tanim": "Slopes are differences in the outcome between the highest and the lowest household income rank; contrasts compare deprived with not deprived couples; the within-couple difference is wife minus husband. Units are given in the block heading or after the row label.",
+          "aralik": "Intervals are 95% CIs, household-clustered, except for estimates with a bootstrap interval, which are given in the bootstrap column."
+        }
+      },
+      "t30": {
+        "baslik": "Sensitivity analyses of the interval: household-clustered and bootstrap intervals, and intervals with standard errors multiplied by √1.5 and √2.",
+        "sutun": {
+          "ci": "Estimate (95% CI, household-clustered)",
+          "boot": "95% bootstrap interval",
+          "se_orani": "Ratio of bootstrap to clustered standard error",
+          "ci_15": "95% CI, standard error × √1.5",
+          "ci_2": "95% CI, standard error × √2",
+          "mdd_ci": "Minimum detectable difference, household-clustered",
+          "mdd_boot": "Minimum detectable difference, bootstrap",
+          "deff_ci": "Design effect that would overturn the result, household-clustered",
+          "deff_boot": "Design effect that would overturn the result, bootstrap"
+        },
+        "bolumler": {
+          "senaryo": "Primary model: alternative intervals for the main estimates"
+        },
+        "dipnotlar": {
+          "tanim": "Multiplying the standard error by √1.5 and √2 corresponds to inflating the variance by factors of 1.5 and 2. Bootstrap: region-stratified household bootstrap with 2000 resamples."
+        }
+      },
+      "t31": {
+        "baslik": "Sensitivity analyses of the sample and the definitions: region indicators and nuclear households, households with infants excluded, plausibility limits for BMI of 15–50 kg/m², and denominators of the meat item.",
+        "dipnotlar": {
+          "tanim": "Slopes are differences in the outcome between the highest and the lowest household income rank; the within-couple difference is wife minus husband. Units are given in the block heading or after the row label.",
+          "aralik": "Intervals are 95% CIs, household-clustered."
+        }
+      },
+      "t32": {
+        "baslik": "Sensitivity analyses by age group of the spouses, and the interaction of the wife's age group with household income rank.",
+        "dipnotlar": {
+          "tanim": "Slopes are differences in the outcome between the highest and the lowest household income rank; the within-couple difference is wife minus husband. Units are given in the block heading or after the row label.",
+          "aralik": "Intervals are 95% CIs, household-clustered."
+        }
+      },
+      "t33": {
+        "baslik": "Sensitivity analyses of the income measure and of the top of the income distribution: non-equivalized income and piecewise slopes of household income rank.",
+        "dipnotlar": {
+          "tanim": "Slopes are differences in the outcome between the highest and the lowest household income rank, or per unit of income rank within the segment as indicated; the within-couple difference is wife minus husband. Units are given in the block heading or after the row label.",
+          "aralik": "Intervals are 95% CIs, household-clustered."
+        }
+      },
+      "t34": {
+        "baslik": "Exploratory comparison of sister–brother pairs with couples: slopes and contrasts in sister–brother pairs aged 18–34 years in SILC 2025 and Health Survey 2022, separate slopes of sisters and brothers and of couples with both spouses aged 18–34 years, and the BMI-for-age z-score in children aged 2–17 years in Child Survey 2022.",
+        "sutun": {
+          "kardes": "Sister–brother pairs: estimate (95% CI)",
+          "cift": "Couples: estimate (95% CI)",
+          "fark": "Difference, pairs minus couples (95% CI)",
+          "fark_boot": "Difference (95% bootstrap interval)",
+          "cift_n": "Pairs, n",
+          "cift_hane_n": "Households, n",
+          "ayri_n": "Pairs or couples, n",
+          "tahmin_1": "Sister–brother pairs: estimate (95% CI)",
+          "tahmin_2": "Couples: estimate (95% CI)",
+          "tahmin_3": "Difference, pairs minus couples (95% CI)",
+          "tahmin_4": "Difference (95% bootstrap interval)"
+        },
+        "yas": {
+          "ages_2_17": "children aged 2–17 years",
+          "ages_5_17": "children aged 5–17 years",
+          "sister_brother_18_34": "sister–brother pairs aged 18–34 years",
+          "couples_18_34": "couples with both spouses aged 18–34 years"
+        },
+        "bolumler": {
+          "karsilastirma": "Comparison of sister–brother pairs with couples",
+          "kardes_cift": "Sister–brother pairs aged 18–34 years",
+          "ayri": "Separate slopes of sisters and brothers aged 18–34 years, and of wives and husbands in couples with both spouses aged 18–34 years (exploratory)",
+          "cocuk": "Sister–brother pairs aged 2–17 years (Child Survey 2022), BMI-for-age z-score"
+        },
+        "dipnotlar": {
+          "kesif": "Exploratory comparison. Sister–brother pairs are never-married siblings with the same mother (otherwise the same father); the within-pair difference is sister minus brother, and the household income rank of the pair's household is used. Siblings who share a parent in the household live with that parent: in SILC 2025, {{V:A4.descriptive_18_34.gyka.never_married.women.parent_in_household}}% of never-married women and {{V:A4.descriptive_18_34.gyka.never_married.men.parent_in_household}}% of never-married men aged 18–34 years live with their own mother or father in the household ({{S:yetiskinler}}). Of the never-married adults aged 18–34 years in {{S:yetiskinler}}, {{V:A4.descriptive_18_34.gyka.never_married.women.in_sibling_pairs}}% of women and {{V:A4.descriptive_18_34.gyka.never_married.men.in_sibling_pairs}}% of men in SILC 2025 are also in the sister–brother pairs (Health Survey 2022 in {{S:yetiskinler}}). In Child Survey 2022 the pairs are children with the same biological mother.",
+          "karsilastirma": "Couple estimates: the Primary model (SILC 2025, all couples), the same model in Health Survey 2022, and the meal-affordability deprivation contrast in SILC 2025, as in Table 2. For the difference, the 95% CI treats the two samples as independent; the bootstrap interval resamples households in both samples; the minimum detectable difference of the difference uses the independent-samples standard error. Pairs, n, and households, n, refer to the sister–brother pairs.",
+          "ayri": "Separate slopes: the slopes of sisters and of brothers come from separate models of each sibling's BMI with the same age adjustment as the within-pair model (age difference, sister minus brother, and mean age of the pair). The slopes of wives, of husbands, and of the within-couple difference in couples with both spouses aged 18–34 years come from the Primary model specification in that sample, with age-spline knots taken from the sample and household income rank kept from all couples."
+        }
+      },
+      "t35": {
+        "baslik": "Software and packages used for the analyses and the tables.",
+        "sutun": {
+          "yazilim": "Software or package",
+          "surum": "Version",
+          "rol": "Used for"
+        },
+        "rol_r": "Statistical computing",
+        "roller": {
+          "data.table": "Data handling",
+          "arrow": "Reading and writing data files",
+          "survey": "Weighted estimation and household-clustered linearization",
+          "sandwich": "Household-clustered covariance estimation",
+          "lmtest": "Coefficient tests with clustered covariance",
+          "survival": "Conditional logistic regression",
+          "quantreg": "Weighted median regression",
+          "anthro": "BMI-for-age z-scores of children (WHO growth standards)",
+          "anthroplus": "BMI-for-age z-scores of children and adolescents (WHO growth reference)",
+          "jsonlite": "Reading and writing label files"
+        },
+        "python": {
+          "Python": {
+            "rol": "Figures"
+          }
+        },
+        "python_paketleri": {
+          "matplotlib": "Drawing the figures",
+          "NumPy": "Numerical arrays for the figures"
+        },
+        "dipnotlar": {
+          "kaynak": "Versions are those of the analysis session; citations of the packages are given in the Methods."
+        }
+      },
+      "t14": {
+        "baslik": "Body mass index and obesity by income poverty and meal-affordability deprivation (four groups): levels, contrasts with the reference group, and share of wives among discordant couples under shifted scenarios, in SILC 2025.",
+        "bolumler": {
+          "duzeyler": "Levels by group",
+          "kontrast": "Contrasts with the group that is not income-poor and not deprived (kg/m²)",
+          "pay": "Share of wives among discordant couples, % (95% CI, household-clustered), by shift scenario"
+        },
+        "dipnotlar": {
+          "grup": "Income-poor: equivalized household income below 60% of the weighted median. The four groups combine income poverty with meal-affordability deprivation. Contrasts are adjusted for the age splines of both spouses.",
+          "kayd": "Columns give the scenario: a constant (kg/m²) added to every wife's BMI before obesity is defined. Discordant couples are couples in which only one spouse has obesity; their number refers to no shift."
+        }
+      },
+      "t15": {
+        "baslik": "Reported food consumption frequency of wives and husbands in SILC 2025: differences by meal-affordability deprivation, associations with household income rank and deprivation, marginal distributions, cross-tabulation of the spouses' responses, agreement between spouses, and levels by household income decile.",
+        "sutun": {
+          "capraz_satir": "Wife (rows) by husband (columns)",
+          "kategori": "Response category",
+          "kadin_n": "Wives, n",
+          "kadin_pay": "Wives, %",
+          "koca_n": "Husbands, n",
+          "koca_pay": "Husbands, %",
+          "gosterge": "Indicator",
+          "ayni_pay": "Same category, % (95% CI)",
+          "kappa": "Weighted kappa (95% bootstrap interval)",
+          "gozlenen": "Weighted observed agreement",
+          "beklenen": "Weighted expected agreement",
+          "kadin_dusuk": "Wife lower than husband, % (95% CI)",
+          "koca_dusuk": "Husband lower than wife, % (95% CI)",
+          "ondalik": "Household income decile",
+          "kadin_oran": "Wives, % (95% CI)",
+          "koca_oran": "Husbands, % (95% CI)",
+          "fark_pp": "Difference, percentage points (95% CI)",
+          "kadin_ort": "Wives, mean (95% CI)",
+          "koca_ort": "Husbands, mean (95% CI)"
+        },
+        "bolumler": {
+          "C0_difference_by_deprivation": "Within-couple difference (wife minus husband) in the percentage reporting the item, overall and by meal-affordability deprivation",
+          "modeller": "Association of household income rank and meal-affordability deprivation with the percentage reporting the item",
+          "marjinal": "Marginal distributions of the response categories",
+          "capraz": "Cross-tabulation of the wife's and the husband's response categories, % of couples (n)",
+          "uyum": "Agreement between spouses",
+          "ondalik": "Percentage reporting the item by household income decile"
+        },
+        "dipnotlar": {
+          "birim": "Items: meat, chicken, or fish less than once a week; fruit every day; vegetables or salad every day. Percentages are weighted. Differences are wife minus husband, in percentage points. Associations are per full range of household income rank (highest versus lowest), or deprived versus not deprived, with age splines of both spouses.",
+          "capraz": "Cross-tabulation: weighted percentage of all couples in which both spouses answered the item (the meat, chicken, or fish item includes vegetarian or vegan answers), with the unweighted number of couples; adjacent categories are combined, the same for both spouses, so that every cell has at least 20 couples.",
+          "uyum": "Weighted kappa is given with the 95% bootstrap interval, region-stratified household bootstrap; the other intervals are 95% CIs, household-clustered. Lower: a lower response category.",
+          "ondalik_et_n": "Couples with a vegetarian or vegan answer in either spouse are outside the denominator of the meat, chicken, or fish item; in the decile section, the count of couples is not shown for this item (–).",
+          "marjinal_et_n": "In the marginal distributions, the unweighted counts of wives and husbands in the meat, chicken, or fish categories never (vegetarian or vegan) and less than once a week are not shown, because with the number of couples outside the denominator they would reveal a number below 20; the weighted percentages are shown."
+        }
+      },
+      "t16": {
+        "baslik": "Reported food consumption frequency of wives and husbands in Health Survey 2022: differences between spouses, association with household income rank, marginal distributions, cross-tabulation of the spouses' responses, agreement between spouses, and portion levels, including sugar-sweetened soft drinks and juice.",
+        "bolumler": {
+          "C1_difference_all_couples": "Within-couple difference (wife minus husband), all couples",
+          "modeller": "Association of household income rank with the indicator",
+          "marjinal": "Marginal distributions of the response categories",
+          "capraz": "Cross-tabulation of the wife's and the husband's response categories, % of couples (n)",
+          "uyum": "Agreement between spouses",
+          "porsiyon": "Portions per day among spouses who both report the item every day"
+        },
+        "dipnotlar": {
+          "birim": "Fruit and vegetables or salad: every day; 100% fruit or vegetable juice and sugar-sweetened soft drinks: once a day or more; the soft drink score is the frequency category (0–4). Differences are wife minus husband, in the unit shown. Associations are per full range of household income rank (highest versus lowest), with age splines of both spouses.",
+          "capraz": "Cross-tabulation: weighted percentage of all couples in which both spouses answered the item, with the unweighted number of couples; adjacent categories are combined, the same for both spouses, so that every cell has at least 20 couples.",
+          "uyum": "Weighted kappa is given with the 95% bootstrap interval, region-stratified household bootstrap; the other intervals are 95% CIs, household-clustered. Lower: a lower response category."
+        }
+      },
+      "t17": {
+        "baslik": "Association of own and spouse's schooling with body mass index of wives and husbands, without and with household income rank, and the cross-tabulation of the spouses' schooling.",
+        "sutun": {
+          "terim": "Term",
+          "adim1": "Step 1: estimate (95% CI)",
+          "adim2": "Step 2: estimate (95% CI)",
+          "tahmin": "Estimate (95% CI)",
+          "egitim_cifti": "Schooling pair",
+          "agirlikli_pay": "Weighted share of couples, %"
+        },
+        "es": {
+          "kadin": "Wife",
+          "koca": "Husband"
+        },
+        "bolumler": {
+          "ciftler": "Schooling of the spouses"
+        },
+        "dipnotlar": {
+          "adim": "Step 1: own and spouse's schooling (reference: primary school or less) and age splines; step 2 adds household income rank. Estimates are differences in mean BMI (kg/m²), with the 95% CI, household-clustered; household income rank is the difference between the highest and the lowest rank.",
+          "egilim": "Per-level terms are from separate models with schooling coded 1 to 4 as a numeric variable. Couples, n, and households, n, are given for the last step shown."
+        }
+      },
+      "t18": {
+        "baslik": "Association of own and spouse's labor income and of the remaining household income with body mass index of wives and husbands in SILC 2025, and construction of the ranks.",
+        "sutun": {
+          "terim": "Term",
+          "degisken": "Variable",
+          "pay": "Share of couples, % (95% CI)",
+          "grup_n": "Couples in the group, n",
+          "ort_sira": "Mean rank in the group"
+        },
+        "ozellikler": {
+          "rank": "Labor income as rank",
+          "presence": "Labor income as presence"
+        },
+        "bolumler": {
+          "sira": "Construction of the ranks"
+        },
+        "dipnotlar": {
+          "kazanc": "Step 1: both spouses' labor-income terms, the remaining household income rank, and age splines; step 2 adds both spouses' schooling (four levels). Estimates for the rank terms are differences in mean BMI (kg/m²) per one unit of the rank on its 0–1 scale, that is, between the highest and the lowest rank; estimates for the presence terms are differences between present and absent labor income; 95% CI, household-clustered. Couples with zero labor income share one mean rank: {{V:E0b.mean_rank.wives_labor_zero}} for wives' labor income and {{V:E0b.mean_rank.husbands_labor_zero}} for husbands' labor income.",
+          "sira": "Ranks are weighted fractional ranks within couples; zero values and ties share the mean rank. Labor income is the sum of wages, salary, daily earnings, and self-employment income; remaining household income is household income minus both spouses' labor income."
+        }
+      },
+      "t19": {
+        "baslik": "Sequential adjustment of the household income rank slope and the meal-affordability deprivation contrast of the within-couple difference (wife minus husband) in SILC 2025.",
+        "sutun": {
+          "adim": "Adjustment step",
+          "beta_tum": "Income rank slope, all couples (95% CI)",
+          "beta_ortak": "Income rank slope, common sample (95% CI)",
+          "delta_tum": "Deprivation contrast, all couples (95% CI)",
+          "delta_ortak": "Deprivation contrast, common sample (95% CI)",
+          "n_tum": "Couples, all couples, n",
+          "n_ortak": "Couples, common sample, n"
+        },
+        "bolumler": {
+          "ardisik": "Each step adds the variables to the previous step (kg/m²)"
+        },
+        "dipnotlar": {
+          "ardisik": "Slopes are differences in mean within-couple difference between the highest and the lowest household income rank; contrasts compare deprived with not deprived couples. Both are in kg/m² and adjusted for the variables of the step.",
+          "orneklem": "All couples: couples with data on the variables of the step. Common sample: couples with data on all variables added in the steps."
+        }
+      },
+      "t20": {
+        "baslik": "Association of household income rank and meal-affordability deprivation with body mass index by presence of household members younger than 18 years, in all couples and in couples with a wife aged 25–49 years, in SILC 2025.",
+        "tahminler": {
+          "beta": "Household income rank slope",
+          "delta": "Meal-affordability deprivation contrast"
+        },
+        "gruplar": {
+          "children": "Households with members younger than 18 years",
+          "no_children": "Households without members younger than 18 years",
+          "interaction": "Interaction model"
+        },
+        "sonuclar": {
+          "wives": "Wives",
+          "husbands": "Husbands",
+          "difference": "Within-couple difference (wife minus husband)"
+        },
+        "dipnotlar": {
+          "cocuk": "Estimates are differences in mean BMI (kg/m²) between the highest and the lowest household income rank, or between deprived and not deprived couples, adjusted for the age splines of both spouses. Interaction rows give the main term, the household indicator, and their product."
+        }
+      },
+      "t21": {
+        "baslik": "Within-couple difference in body mass index by the wife's schooling and household income quintile, and the household income rank slope by the wife's schooling, in SILC 2025.",
+        "egitim": "Wife's schooling",
+        "sutun": {
+          "dilim": "Household income quintile",
+          "fark": "Mean within-couple difference (95% CI), kg/m²",
+          "pay": "Weighted share of couples, %",
+          "egitim": "Wife's schooling"
+        },
+        "bolumler": {
+          "hucre": "Mean within-couple difference (wife minus husband) by the wife's schooling and household income quintile",
+          "egim": "Household income rank slope by the wife's schooling"
+        },
+        "dipnotlar": {
+          "hucre": "Cells give the weighted mean of the within-couple difference (wife minus husband) with the 95% CI, household-clustered; the weighted share is of all couples. Slopes are differences in mean BMI (kg/m²) between the highest and the lowest household income rank within the wife's schooling level, adjusted for the age splines of both spouses."
+        }
+      },
+      "t09": {
+        "baslik": "Share of wives among discordant couples (only one spouse with obesity or overweight) by household income quintile and meal-affordability deprivation under shifted scenarios, with the slope on household income rank and conditional logistic odds ratios.",
+        "sutun": {
+          "uyumsuz_n": "Discordant couples, n (no shift)"
+        },
+        "bolumler": {
+          "obesity": "Obesity (BMI ≥ 30 kg/m²): share of wives among discordant couples, % (95% CI, household-clustered)",
+          "overweight": "Overweight (BMI ≥ 25 kg/m²): share of wives among discordant couples, % (95% CI, household-clustered)",
+          "egim_ci": "Slope of the probability that the spouse with the condition is the wife on household income rank, percentage points (95% CI, household-clustered)",
+          "egim_boot": "Slope of the probability that the spouse with the condition is the wife on household income rank, percentage points (95% bootstrap interval)",
+          "klogit": "Conditional logistic regression within discordant couples: odds ratio of the wife being the spouse with the condition per full range of household income rank (95% CI, household-clustered)",
+          "bagimsiz": "Obesity (BMI ≥ 30 kg/m²): share of wives among discordant couples expected if the obesity of wives and husbands were independent, %"
+        },
+        "fark": {
+          "observed": "Quintile 5 minus quintile 1, observed share, percentage points",
+          "expected": "Quintile 5 minus quintile 1, expected share, percentage points"
+        },
+        "tanimlar": {
+          "obesity": "obesity",
+          "overweight": "overweight"
+        },
+        "ayarlar": {
+          "yas": "adjusted for both spouses' age splines",
+          "yalniz": "wife indicator by household income rank only"
+        },
+        "dipnotlar": {
+          "pay": "Discordant couples are couples in which only one spouse has the condition; the share is the weighted percentage of those couples in which the spouse with the condition is the wife.",
+          "kaydirma": "Columns give the scenario: a constant (kg/m²) added to every wife's BMI before the condition is defined. Discordant couples, n, refers to the scenario without shift.",
+          "bagimsiz": "The expected share is p_w(1 − p_h) / [p_w(1 − p_h) + p_h(1 − p_w)], where p_w and p_h are the weighted shares of wives and of husbands with obesity among all couples of the group in the scenario; it is the share that would follow from these two shares alone if the obesity of the two spouses were unrelated. The observed shares are those of the first section.",
+          "tsa_q5": "In Health Survey 2022 household income is reported in bands, and the quintile 5 rows are largely the couples of the top household income band: {{V:J2.tsa_top_band_share.quintile_5}}% of the weighted couples in quintile 5 are in that band, which holds {{V:J2.tsa_top_band_share.all_couples}}% of the weighted analysis couples ({{S:donus_yeri}}).",
+          "egim": "Slopes are differences in the probability between the highest and the lowest household income rank (rank scaled from 0 to 1), in percentage points, from a linear probability model; odds ratios are for the wife indicator multiplied by household income rank."
+        }
+      },
+      "t10": {
+        "baslik": "Household income rank at which the within-couple difference changes sign, share of couples in which the wife's BMI is higher, and related slopes under shifted scenarios.",
+        "sutun": {
+          "ornek": "Sample",
+          "kaydirma": "Shift",
+          "nokta": "Quantity",
+          "r": "Household income rank",
+          "gelir": "Equivalized income, TL per month",
+          "bant": "Household income band",
+          "orta_nokta": "Band midpoint, TL per month",
+          "orta_nokta_aralik": "Band midpoints, TL per month",
+          "grup_n": "Couples, n",
+          "agirlik_pay": "Weighted share of couples, %",
+          "ortalama_fark": "Mean within-couple difference, kg/m² (95% CI)",
+          "nicelik": "Quantity"
+        },
+        "ust_bant": {
+          "all": "Top household income band: share of all analysis couples",
+          "q5": "Top household income band: share of the couples in quintile 5"
+        },
+        "bolumler": {
+          "donus": "Household income rank at which the within-couple difference changes sign: estimate (95% bootstrap interval)",
+          "donussuz": "Share of bootstrap replicates without a sign change, %",
+          "egim_ci": "Slope of the probability that the wife's BMI exceeds the husband's BMI on household income rank, percentage points (95% CI, household-clustered)",
+          "egim_boot": "Slope of the probability that the wife's BMI exceeds the husband's BMI on household income rank, percentage points (95% bootstrap interval)",
+          "pay": "Share of couples in which the wife's BMI exceeds the husband's BMI, % (95% CI, household-clustered)",
+          "bant": "Health Survey 2022: household income band that contains the household income rank at which the within-couple difference changes sign",
+          "kesisim": "SILC 2025: household income rank at which the age-standardized curves of wives' and husbands' mean BMI intersect: estimate (95% bootstrap interval)",
+          "bant_ortalama": "Health Survey 2022: weighted mean within-couple difference (wife minus husband) by household income band, no shift"
+        },
+        "noktalar": {
+          "crossover": "Estimate",
+          "boot_lower": "Lower limit of the bootstrap interval",
+          "boot_upper": "Upper limit of the bootstrap interval"
+        },
+        "dipnotlar": {
+          "donus": "The sign change is the household income rank at which the fitted within-couple difference (wife minus husband) changes sign. It equals the rank at which the curves of wives' and husbands' mean BMI, not adjusted for age, intersect, because the difference curve is the wives' curve minus the husbands' curve. An upper limit of >1 means that in part of the bootstrap replicates the difference did not change sign within the observed range of the rank.",
+          "kaydirma": "Columns give the scenario: a constant (kg/m²) added to every wife's BMI.",
+          "bant": "In Health Survey 2022 household income is reported in 20 bands; the rows show the estimate and the limits of the bootstrap interval as equivalized income and as the band that contains it. Equivalized income is the band midpoint divided by the household's equivalence scale, so within the top band couples are ordered by household composition alone. The bootstrap interval resamples households and does not include the uncertainty from income being reported in bands.",
+          "kesisim": "The age-standardized curves are those of Figure 2(a): natural cubic splines of household income rank with both spouses' age splines held at their weighted means. A shift moves the wives' curve up by the constant. The rank is the first point at which the difference between the curves changes from positive to non-positive; the interval is the percentile interval of the region-stratified household bootstrap, and an upper limit of >1 means that in part of the bootstrap replicates the curves did not intersect within the observed range of the rank.",
+          "bant_ortalama": "Weighted mean of the within-couple difference with 95% CI, household-clustered, in each household income band; a band with fewer than 20 couples is combined with the next band and shown as a range of bands. A constant shift added to wives' BMI moves every band mean by the same amount.",
+          "tsa_q5": "In Health Survey 2022, the quintile 5 rows are largely the couples of the top household income band: {{V:J2.tsa_top_band_share.quintile_5}}% of the weighted couples in quintile 5 are in that band, which holds {{V:J2.tsa_top_band_share.all_couples}}% of the weighted analysis couples."
+        }
+      },
+      "t11": {
+        "baslik": "Spousal similarity in body mass index and obesity by household income quintile, and interaction models of similarity by household income rank.",
+        "sutun": {
+          "kor_ci": "Correlation of BMI (95% CI)",
+          "kor_boot": "Correlation of BMI (95% bootstrap interval)",
+          "or_ci": "Odds ratio (95% CI)",
+          "or_boot": "Odds ratio (95% bootstrap interval)",
+          "nicelik": "Model and quantity",
+          "tahmin": "Estimate (95% CI)"
+        },
+        "bolumler": {
+          "gruplar": "Similarity by household income quintile",
+          "modeller": "Interaction models: similarity at household income rank 0 and 1 and the change between them"
+        },
+        "dipnotlar": {
+          "kor": "Correlation: weighted Pearson correlation between the wife's and the husband's BMI; a constant added to every wife's BMI does not change the correlation. Odds ratio: odds of obesity in the husband by obesity in the wife.",
+          "model": "Standardized BMI (linear): slope of the husband's standardized BMI on the wife's. Obesity (logistic): log odds ratio of the husband's obesity by the wife's obesity. Estimates are on the slope or log odds ratio scale; the odds ratio column gives the exponentiated value.",
+          "model_n": "The interaction models use all couples of each survey; their number is given in the All couples row of the same survey."
+        }
+      },
+      "t12": {
+        "baslik": "Meal-affordability deprivation and body mass index: levels, couple-type contrasts, share of wives among discordant couples under shifted scenarios, and deprivation across household income deciles in SILC 2025.",
+        "sutun": {
+          "uyumsuz_n": "Discordant couples, n (no shift)",
+          "ondalik": "Household income decile",
+          "yoksun_oran": "Deprived couples in the decile, %",
+          "yoksun_pay": "Share of all deprived couples, %",
+          "yoksun_n": "Deprived couples, n"
+        },
+        "bolumler": {
+          "betimsel": "Levels by meal-affordability deprivation",
+          "tip_kontrast": "Share of each couple type by obesity status of the spouses: deprived minus not deprived, percentage points",
+          "pay_kontrast": "Share of wives among discordant couples: deprived minus not deprived, percentage points, by shift scenario",
+          "pay_gruplar": "Share of wives among discordant couples, % (95% CI, household-clustered), by shift scenario",
+          "ondalik": "Meal-affordability deprivation across household income deciles"
+        },
+        "dipnotlar": {
+          "birim": "BMI in kg/m²; obesity in percent; within-couple difference: wife minus husband. Contrasts are deprived minus not deprived, adjusted for the age splines of both spouses.",
+          "pay": "Discordant couples are couples in which only one spouse has obesity. Shift scenarios add a constant (kg/m²) to every wife's BMI before obesity is defined.",
+          "tipler": "Couple types: neither spouse, only the wife, only the husband, or both spouses with obesity (BMI ≥ 30 kg/m²); the contrast is the difference in the weighted share of the couple type, deprived minus not deprived. The shares of the four couple types for deprived and not deprived couples are given under six shift scenarios in {{S:cift_tipleri}}.",
+          "ondalik": "Household income deciles 9 and 10 are combined because the number of deprived couples in decile 10 is below 20."
+        }
+      },
+      "t13": {
+        "baslik": "Meal-affordability deprivation within thirds of the household income rank, and the marker and household income rank in the same model, in SILC 2025.",
+        "sutun": {
+          "ucte_bir": "Household income third",
+          "agirlik_pay": "Weighted share of couples, %",
+          "yoksun_n": "Deprived couples, n",
+          "yoksun_degil_n": "Not deprived couples, n"
+        },
+        "bolumler": {
+          "ucte_bir": "Sizes of the household income thirds",
+          "kontrast": "Contrast in BMI, deprived minus not deprived, within household income thirds (kg/m²)",
+          "ayni_model": "Marker and household income rank estimated in the same model (kg/m²)"
+        },
+        "dipnotlar": {
+          "ucte_bir": "Thirds are defined by the weighted household income rank (0 to one third, one third to two thirds, two thirds to 1). Contrasts are adjusted for the age splines of both spouses.",
+          "ayni_model": "The marker coefficient compares deprived with not deprived couples; the income coefficient compares the highest with the lowest household income rank. The second model adds region indicators and both spouses' schooling."
+        }
+      },
+      "t03": {
+        "baslik": "Definitions of the derived variables and the coding of the source variables in SILC 2025, Health Survey 2022, and Older Persons Survey 2023.",
+        "sutun": {
+          "degisken": "Variable",
+          "tanim": "Definition",
+          "gyka": "SILC 2025",
+          "tsa": "Health Survey 2022",
+          "typa": "Older Persons Survey 2023"
+        },
+        "bolumler": {
+          "turetilmis": "Derived variables",
+          "kodlama": "Coding of the source categories"
+        },
+        "kodlama": {
+          "satirlar": {
+            "egitim": "Schooling, four levels",
+            "calisiyor": "Currently working",
+            "efor": "Physical effort at work, three levels",
+            "et": "Meat, chicken, or fish over the last 12 months, frequency levels",
+            "meyve_sebze": "Fruit and vegetables or salad, frequency levels",
+            "yoksun": "Meal-affordability deprivation"
+          },
+          "hucre": {
+            "egitim": {
+              "tanim": "Derived level 1, primary school or less; 2, lower secondary; 3, upper secondary; 4, higher education",
+              "gyka": "Source codes 0, 1, 2 → 1; 3, 4 → 2; 5, 6 → 3; 7–10 → 4",
+              "tsa": "Source codes 6, 1, 2 → 1; 31, 32, 33 → 2; 4 → 3; 511, 512, 52, 53 → 4; 99, missing",
+              "typa": "Source codes 1, 2 → 1; 3 → 2; 4 → 3; 511, 512, 521, 522, 53 → 4"
+            },
+            "calisiyor": {
+              "tanim": "Derived value 1, working; 0, not working",
+              "gyka": "Source codes 1–4 → 1; 5–10 → 0",
+              "tsa": "Source codes 11, 12, 13 → 1; 21, 22, 231, 232, 24, 25, 26 → 0",
+              "typa": "Source code 1 → 1; 21, 22, 23, 24, 25, 27, 98 → 0"
+            },
+            "efor": {
+              "tanim": "Derived level 1, not working; 2, working and mostly sitting or standing; 3, working and physically active (walking or moderate effort, or heavy work)",
+              "gyka": "Working and source code 1 or 2 → 2; 3 or 4 → 3; missing if working and the item is missing",
+              "tsa": "Working and source code 1 → 2; 2 or 3 → 3; the item refers to the usual day",
+              "typa": "Working and source code 1 → 2; 2 or 3 → 3; the item refers to the usual day"
+            },
+            "et": {
+              "tanim": "Derived level 0, never (vegetarian or vegan); 1, less than once a week; 2, every week; 3, every day",
+              "gyka": "Source codes 19 → 0; 15 → 1; 2 → 2; 1 → 3",
+              "tsa": "Not asked",
+              "typa": "Not asked"
+            },
+            "meyve_sebze": {
+              "tanim": "Derived frequency levels; every day is the indicator used in the main analyses",
+              "gyka": "Source codes 6, 15, 14, 13, 12, 11 → levels 0–5; every day: codes 11 and 12",
+              "tsa": "Source codes 6, 5, 4, 3, 7 → levels 0–4 (0, never; 4, once a day or more); every day: code 7",
+              "typa": "Not asked"
+            },
+            "yoksun": {
+              "tanim": "Derived value 1, deprived; 0, not deprived",
+              "gyka": "Source codes 2 → 1; 1 → 0",
+              "tsa": "Not asked",
+              "typa": "Not asked"
+            }
+          }
+        },
+        "satirlar": {
+          "bki": "Body mass index (BMI)",
+          "akla_yatkin": "Plausible height and weight",
+          "obez": "Obesity",
+          "fazla": "Overweight",
+          "fark": "Within-couple BMI difference",
+          "cift_tipi": "Couple type",
+          "uyumsuz": "Discordant couple",
+          "obez_es_kadin": "Spouse with obesity is the wife",
+          "gelir": "Equivalized household income",
+          "sira": "Household income rank",
+          "dilim": "Income quintile and decile",
+          "yoksun": "Meal-affordability deprivation",
+          "yoksul": "Income-poor household",
+          "egitim": "Schooling, four levels",
+          "calisiyor": "Currently working",
+          "efor": "Physical effort at work, three levels",
+          "emek": "Labor income",
+          "besin": "Reported food consumption frequency items",
+          "icecek": "Sugar-sweetened soft drinks",
+          "meyve_suyu": "100% fruit or vegetable juice",
+          "porsiyon": "Portions per day",
+          "boszaman": "Leisure-time physical inactivity",
+          "tutun": "Daily tobacco use",
+          "bolge": "Region",
+          "yas": "Age",
+          "hane_0_17": "Household members younger than 18 years",
+          "hane_buyukluk": "Household size",
+          "cekirdek": "Nuclear household",
+          "bebek": "Household with an infant",
+          "kendisi": "Interview answered by the person themselves",
+          "analiz": "Analysis sample"
+        },
+        "hucre": {
+          "bki": {
+            "tanim": "Self-reported weight (kg) divided by the square of self-reported height (m); missing when height and weight are not plausible",
+            "gyka": "MODUL1_F_4, MODUL1_F_5",
+            "tsa": "KILO, BOY",
+            "typa": "FERT_KILO, FERT_BOY"
+          },
+          "akla_yatkin": {
+            "tanim": "Height 120–220 cm, BMI 12–60 kg/m², and weight (kg) lower than height (cm)",
+            "gyka": "Same rule",
+            "tsa": "Same rule",
+            "typa": "Same rule"
+          },
+          "obez": {
+            "tanim": "Obesity: BMI ≥ 30 kg/m²",
+            "gyka": "Derived from BMI",
+            "tsa": "Derived from BMI",
+            "typa": "Derived from BMI"
+          },
+          "fazla": {
+            "tanim": "Overweight: BMI ≥ 25 kg/m² (includes obesity)",
+            "gyka": "Derived from BMI",
+            "tsa": "Derived from BMI",
+            "typa": "Derived from BMI"
+          },
+          "fark": {
+            "tanim": "Wife's BMI minus husband's BMI (kg/m²)",
+            "gyka": "Derived from BMI",
+            "tsa": "Derived from BMI",
+            "typa": "Derived from BMI"
+          },
+          "cift_tipi": {
+            "tanim": "1, neither spouse with obesity; 2, only the wife; 3, only the husband; 4, both spouses",
+            "gyka": "Derived from obesity",
+            "tsa": "Derived from obesity",
+            "typa": "Derived from obesity"
+          },
+          "uyumsuz": {
+            "tanim": "Only one spouse with obesity (couple type 2 or 3)",
+            "gyka": "Derived from couple type",
+            "tsa": "Derived from couple type",
+            "typa": "Derived from couple type"
+          },
+          "obez_es_kadin": {
+            "tanim": "Among discordant couples: 1 if the spouse with obesity is the wife (couple type 2), 0 if the husband (couple type 3)",
+            "gyka": "Derived from couple type",
+            "tsa": "Derived from couple type",
+            "typa": "Derived from couple type"
+          },
+          "gelir": {
+            "tanim": "Household income divided by the modified OECD scale",
+            "gyka": "HG110: annual disposable household income (TL, 2024)",
+            "tsa": "Midpoint of the band in HANE_GELIR_GRUP (monthly TL, 2022)",
+            "typa": "HANE_GELIR_AYLIK (monthly TL, 2023)"
+          },
+          "sira": {
+            "tanim": "Weighted fractional rank of equivalized household income among the couples in the analysis sample, scaled from 0 (lowest) to 1 (highest); tied couples share the mean rank",
+            "gyka": "Household weight",
+            "tsa": "Mean of the two spouses' person weights",
+            "typa": "Household weight"
+          },
+          "dilim": {
+            "tanim": "Quintile = minimum of 5 and the integer part of 5 × rank, plus 1; decile = minimum of 10 and the integer part of 10 × rank, plus 1",
+            "gyka": "Groups of similar size",
+            "tsa": "Groups are not equal in size because income is banded",
+            "typa": "Groups are not equal in size because rounded amounts of reported income produce tied ranks"
+          },
+          "yoksun": {
+            "tanim": "The household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day (marker)",
+            "gyka": "Meal-affordability item (2, deprived; 1, not deprived)",
+            "tsa": "Not asked",
+            "typa": "Not asked"
+          },
+          "yoksul": {
+            "tanim": "Equivalized household income below 60% of the weighted median",
+            "gyka": "Derived from equivalized income and the person weight",
+            "tsa": "Not available",
+            "typa": "Not available"
+          },
+          "egitim": {
+            "tanim": "1, primary school or less; 2, lower secondary; 3, upper secondary; 4, higher education",
+            "gyka": "FE030",
+            "tsa": "EGITIM",
+            "typa": "EGITIM_DURUM"
+          },
+          "calisiyor": {
+            "tanim": "Currently working at a job",
+            "gyka": "FI010",
+            "tsa": "CALISMA_DURUM",
+            "typa": "YASLI_ISGUCU_FAAL_DURUM"
+          },
+          "efor": {
+            "tanim": "1, not working; 2, working and mostly sitting or standing; 3, working and physically active",
+            "gyka": "MODUL1_F_6 (at work)",
+            "tsa": "GUNLUK_FAALIYETDURUM (usual day)",
+            "typa": "AKTIFLIK_DURUM (usual day)"
+          },
+          "emek": {
+            "tanim": "Annual labor income (TL) of the person; present if above zero",
+            "gyka": "Sum of FG010, FG020, FG030, and FG040",
+            "tsa": "Not collected at the person level",
+            "typa": "Not collected at the person level"
+          },
+          "besin": {
+            "tanim": "Meat, chicken, or fish over the last 12 months: never (vegetarian or vegan), less than once a week, every week, every day; fruit and vegetables or salad: every day versus less often",
+            "gyka": "MODUL2_F_5; MODUL1_F_8; MODUL1_F_9",
+            "tsa": "MEYVE_YEMESIKLIK; SEBZE_SALATA_YEMESIKLIK (meat not asked)",
+            "typa": "Not asked"
+          },
+          "icecek": {
+            "tanim": "Frequency of drinking sugar-sweetened soft drinks in five categories (never, less than once a week, 1–3 days a week, 4–6 days a week, once a day or more); indicator, once a day or more; frequency category score, 0 (never) to 4 (once a day or more)",
+            "gyka": "Not asked",
+            "tsa": "LIMONATA_KOLA",
+            "typa": "Not asked"
+          },
+          "meyve_suyu": {
+            "tanim": "Frequency of drinking 100% fruit or vegetable juice in the same five categories; indicator, once a day or more",
+            "gyka": "Not asked",
+            "tsa": "MEYVE_SEBZE_SUYU",
+            "typa": "Not asked"
+          },
+          "porsiyon": {
+            "tanim": "Portions of fruit and of vegetables or salad eaten per day, asked only of persons who eat the item every day; values as recorded",
+            "gyka": "Not asked",
+            "tsa": "MEYVE_PORSIYON; SEBZE_SALATA_PORSIYON",
+            "typa": "Not asked"
+          },
+          "boszaman": {
+            "tanim": "No physical activity in leisure time",
+            "gyka": "MODUL1_F_7 answered never",
+            "tsa": "SPOR_GUN, zero days of sport",
+            "typa": "FIZIKSEL_AKTIVITE_SIKLIK, physical activity never"
+          },
+          "tutun": {
+            "tanim": "Use of tobacco every day",
+            "gyka": "MODUL1_F_10, every day",
+            "tsa": "TUTUN_KULLANIM_DURUM, every day",
+            "typa": "TUTUN_KULLANIM, every day"
+          },
+          "bolge": {
+            "tanim": "NUTS-1 region (12 regions)",
+            "gyka": "HB030",
+            "tsa": "IBBS1_SOZDE (pseudonymized)",
+            "typa": "IBBS_1"
+          },
+          "yas": {
+            "tanim": "Age in years",
+            "gyka": "FK070 (age at the end of the income year)",
+            "tsa": "YAS",
+            "typa": "YAS_YIL"
+          },
+          "hane_0_17": {
+            "tanim": "Number of household members younger than 18 years, counted from the household list; households with members younger than 18 years have at least one such member",
+            "gyka": "FK070 (age at the end of the income year)",
+            "tsa": "YAS",
+            "typa": "Not available"
+          },
+          "hane_buyukluk": {
+            "tanim": "Number of household members",
+            "gyka": "Household list",
+            "tsa": "Household list",
+            "typa": "Household list"
+          },
+          "cekirdek": {
+            "tanim": "A couple alone or a couple with their children, with no other household members",
+            "gyka": "HB050, household type 21 or 22",
+            "tsa": "Not available",
+            "typa": "Not available"
+          },
+          "bebek": {
+            "tanim": "The household has a member aged about 0–17 months at the interview",
+            "gyka": "Member with FK070 of 0 or less (age at the end of 2024)",
+            "tsa": "Not available",
+            "typa": "Not available"
+          },
+          "kendisi": {
+            "tanim": "The survey records the person, not a proxy, as the respondent; both spouses answered for themselves when this holds for both",
+            "gyka": "Not recorded",
+            "tsa": "Not recorded",
+            "typa": "CEVAP_VEREN = 1"
+          },
+          "analiz": {
+            "tanim": "Both spouses interviewed, both aged 18 years or older (Older Persons Survey 2023: 50 years or older), height and weight plausible in both, equivalized household income available",
+            "gyka": "As defined",
+            "tsa": "As defined",
+            "typa": "As defined"
+          }
+        },
+        "dipnotlar": {
+          "kod": "Variable names are those of the microdata files. Modified OECD scale: 1 for the first member aged 14 years or older, 0.5 for other members aged 14 years or older, and 0.3 for members younger than 14 years. Meal-affordability deprivation and labor income are available in SILC 2025 only."
+        }
+      },
+      "t04": {
+        "baslik": "Body mass index and obesity of wives and husbands and the within-couple difference by household income quintile and decile, and predicted values at selected household income ranks, in SILC 2025.",
+        "sutun": {
+          "gelir_ust": "Upper limit of equivalized income, TL per year",
+          "kadin_bki": "Wives, BMI (kg/m²)",
+          "koca_bki": "Husbands, BMI (kg/m²)",
+          "fark_bki": "Within-couple difference (kg/m²)",
+          "kadin_obez": "Wives with obesity, %",
+          "koca_obez": "Husbands with obesity, %",
+          "egri_r": "Household income rank",
+          "egri_kadin": "Wives, predicted BMI (kg/m²)",
+          "egri_koca": "Husbands, predicted BMI (kg/m²)",
+          "egri_fark": "Within-couple difference, predicted (kg/m²)"
+        },
+        "bolumler": {
+          "quintile": "Household income quintiles",
+          "decile": "Household income deciles",
+          "egri": "Predicted values from the natural cubic spline of household income rank, at selected ranks"
+        },
+        "dipnotlar": {
+          "dilim": "Groups are defined by the weighted household income rank (0, lowest; 1, highest). BMI is the weighted mean and obesity the weighted percentage; the interval is the 95% CI, household-clustered. Within-couple difference: wife minus husband.",
+          "egri": "Predicted values are from the model with a natural cubic spline of household income rank, adjusted for the age splines of both spouses, evaluated at the household income rank shown."
+        }
+      },
+      "t05": {
+        "baslik": "Primary model: fitted values and contrasts of the within-couple difference in body mass index, rows of Table 2 with bootstrap intervals and design measures, alternative fits of the income slope, and the distribution of residuals.",
+        "sutun": {
+          "model": "Model or quantity",
+          "istatistik": "Statistic",
+          "agirliksiz": "Unweighted",
+          "agirlikli": "Weighted"
+        },
+        "bolumler": {
+          "kontrast": "Primary model: mean within-couple difference (wife minus husband), kg/m²",
+          "tablo2": "Rows of Table 2 with the bootstrap interval, minimum detectable difference, and design effect that would overturn the result (kg/m²)",
+          "tani": "Slope of the within-couple difference on household income rank (kg/m²), Primary model and alternative fits",
+          "artik": "Residuals of the Primary model (kg/m²)"
+        },
+        "modeller": {
+          "primary": "Primary model",
+          "excluding_abs_difference_above_15": "Excluding couples with an absolute within-couple difference above 15 kg/m²",
+          "unweighted": "Unweighted estimation"
+        },
+        "istatistikler": {
+          "residual_p01": "1st percentile",
+          "residual_p05": "5th percentile",
+          "residual_p25": "25th percentile",
+          "residual_p50": "Median",
+          "residual_p75": "75th percentile",
+          "residual_p95": "95th percentile",
+          "residual_p99": "99th percentile",
+          "residual_skewness": "Skewness",
+          "residual_excess_kurtosis": "Excess kurtosis",
+          "residual_sd": "Standard deviation"
+        },
+        "dipnotlar": {
+          "kontrast": "Primary model: weighted linear regression of BMI on household income rank, adjusted for natural cubic splines of both spouses' age; the within-couple difference is wife minus husband. Fitted values are at household income ranks 0.1 and 0.9.",
+          "tablo2": "Rows of Table 2: Model 2 adds region indicators and Model 3 adds region indicators and both spouses' schooling; the other surveys and the subsample with both spouses aged 50+ use the Primary model specification in their own samples; the meal-affordability deprivation row is deprived minus not deprived. Each row gives the slopes of wives and husbands and the within-couple difference.",
+          "artik": "Percentiles, skewness, and excess kurtosis of the residuals are given unweighted and weighted; couples, n, is unweighted."
+        }
+      },
+      "t06": {
+        "baslik": "Slopes of body mass index, obesity, and overweight of wives and husbands and of the within-couple difference on household income rank, by survey.",
+        "sutun": {
+          "olcut": "Outcome"
+        },
+        "olcutler": {
+          "bmi": "Body mass index (kg/m²)",
+          "obesity": "Obesity (BMI ≥ 30 kg/m²), percentage points",
+          "overweight": "Overweight (BMI ≥ 25 kg/m²), percentage points"
+        },
+        "dipnotlar": {
+          "birim": "Each entry is the difference in the mean outcome between the highest and the lowest household income rank (rank scaled from 0 to 1), from weighted regression adjusted for natural cubic splines of both spouses' age; the within-couple difference is the wife's slope minus the husband's slope. Estimates are given with the 95% CI, household-clustered."
+        }
+      },
+      "t07": {
+        "baslik": "Slopes of body mass index of all adults on household income rank and on meal-affordability deprivation, by marital status and spouse presence, in SILC 2025, Health Survey 2022, and Older Persons Survey 2023.",
+        "sutun": {
+          "grup": "Group",
+          "kadin": "Women",
+          "erkek": "Men",
+          "fark": "Difference (women minus men)",
+          "yetiskin_n": "Adults, n",
+          "kadin_n": "Women, n",
+          "erkek_n": "Men, n",
+          "mdd_kadin": "Women",
+          "mdd_erkek": "Men",
+          "mdd_fark": "Difference"
+        },
+        "maruziyet": {
+          "income": "Household income rank",
+          "meal_deprivation": "Meal-affordability deprivation (marker)",
+          "income_age_18_34": "Household income rank, adults aged 18–34 years (exploratory)",
+          "income_age_18_34_schooling": "Household income rank, adults aged 18–34 years, with own schooling (exploratory)",
+          "income_age_18_34_schooling_work": "Household income rank, adults aged 18–34 years, with own schooling and working status (exploratory)",
+          "income_age_25_34": "Household income rank, adults aged 25–34 years (exploratory)",
+          "income_age_25_34_schooling": "Household income rank, adults aged 25–34 years, with own schooling (exploratory)",
+          "income_age_25_34_schooling_work": "Household income rank, adults aged 25–34 years, with own schooling and working status (exploratory)",
+          "income_age_18_34_no_minors": "Household income rank, adults aged 18–34 years, spouse in household only in households without members younger than 18 years (exploratory)"
+        },
+        "betimleme": {
+          "bolum": "Adults aged 18–34 years in the exploratory rows: weighted characteristics",
+          "ebeveyn": "Own mother or father in household, %",
+          "yas": "Mean age, years",
+          "yuksek": "Higher education, %",
+          "calisiyor": "Working, %",
+          "kardes": "Also in the sister–brother pairs, %",
+          "women": "women",
+          "men": "men"
+        },
+        "dipnotlar": {
+          "birim": "Entries are differences in mean BMI (kg/m²) between the highest and the lowest household income rank, or between deprived and not deprived households for the marker, from weighted regression adjusted for age splines; the difference is women minus men. Older Persons Survey 2023 covers adults aged 50 years or older.",
+          "genc": "Exploratory rows for adults aged 18–34 years: adults whose spouse is in the household and adults who never married. The knots of the age spline are taken from this age range and kept fixed in both groups. The difference between slopes (never married minus spouse in household) comes from one model with all terms interacted with group and sex; its interval allows for adults of both groups in the same household. In SILC 2025, {{V:A4.descriptive_18_34.gyka.never_married.women.parent_in_household}}% of never-married women and {{V:A4.descriptive_18_34.gyka.never_married.men.parent_in_household}}% of never-married men aged 18–34 years live with their own mother or father in the household, against {{V:A4.descriptive_18_34.gyka.spouse_in_household.women.parent_in_household}}% of women and {{V:A4.descriptive_18_34.gyka.spouse_in_household.men.parent_in_household}}% of men whose spouse is in the household; the spouse's mother or father is not counted.",
+          "betimleme": "Last section: weighted characteristics of the adults in the rows for adults aged 18–34 years, with person weights. Own mother or father in household: in SILC 2025 the person's own mother or father is listed in the household; in Health Survey 2022 the line number of the person's own mother or father in the household is recorded; the spouse's mother or father is not counted. Higher education: schooling level 4. Also in the sister–brother pairs: share of never-married adults who are a sister or a brother in the analysis sample of {{S:kardesler}}.",
+          "ek_satirlar": "Further exploratory rows use the same models: with own schooling (four levels) and, in a second step, own schooling and working status, each interacted with group and sex; for adults aged 25–34 years, with the knots of the age spline taken from this age range; and with the spouse-in-household group restricted to households without members younger than 18 years, with the knots of the 18–34 rows. Household income rank keeps its value among all adults. Slopes by presence of household members younger than 18 years in couples are given in {{S:cocuk}}."
+        }
+      },
+      "t08": {
+        "baslik": "Couple types by obesity status of the spouses under shifted scenarios, overall and by household income quintile and meal-affordability deprivation, in SILC 2025, Health Survey 2022, and Older Persons Survey 2023.",
+        "sutun": {
+          "yok": "Neither spouse with obesity, %",
+          "kadin": "Only the wife with obesity, %",
+          "koca": "Only the husband with obesity, %",
+          "ikisi": "Both spouses with obesity, %"
+        },
+        "dipnotlar": {
+          "tip": "Weighted percentages of couples; in each scenario the four types add to 100%. Income groups are quintiles of the household income rank; meal-affordability deprivation is available in SILC 2025 only. The share of wives among discordant couples under the same scenarios is given in {{S:obez_es_kadin}}.",
+          "kaydirma": "Columns give the scenario: a constant (kg/m²) added to every wife's BMI before obesity is defined."
+        }
+      },
+      "t08b": {
+        "baslik": "Household income rank groups: number of couples, weighted share, rank limits, and equivalized income limits.",
+        "sutun": {
+          "agirlik_pay": "Weighted share of couples, %",
+          "r_alt": "Lowest rank",
+          "r_ust": "Highest rank",
+          "gelir_alt": "Lowest equivalized income",
+          "gelir_ust": "Highest equivalized income"
+        },
+        "dipnotlar": {
+          "gelir": "Groups are quintiles and deciles of the weighted household income rank (0, lowest; 1, highest) in each survey's analysis sample. Equivalized income is annual (TL, 2024) in SILC 2025 and monthly (TL) in Health Survey 2022 and Older Persons Survey 2023.",
+          "bant": "In Health Survey 2022 household income is reported in bands, and in Older Persons Survey 2023 reported amounts are often rounded; tied couples share the mean rank, so the weighted shares of the groups are not equal."
+        }
+      },
+      "t01": {
+        "baslik": "Sample flow from the survey files to the analysis samples of couples in SILC 2025, Health Survey 2022, and Older Persons Survey 2023, and to the sister–brother pairs in SILC 2025, Health Survey 2022, and Child Survey 2022.",
+        "sutun": {
+          "adim": "Step",
+          "n": "n",
+          "birim": "Unit"
+        },
+        "birim": {
+          "fert": "persons",
+          "kişi": "persons",
+          "hane": "households",
+          "çift": "couples",
+          "kardeş çifti": "sister–brother pairs",
+          "household": "households",
+          "person": "persons",
+          "child": "children",
+          "pair": "pairs"
+        },
+        "bolumler": {
+          "gyka": "SILC 2025: couples",
+          "tsa": "Health Survey 2022: couples",
+          "typa": "Older Persons Survey 2023: couples",
+          "gyka_kardes": "SILC 2025: sister–brother pairs aged 18–34 years",
+          "tsa_kardes": "Health Survey 2022: sister–brother pairs aged 18–34 years",
+          "tca_kardes": "Child Survey 2022: sister–brother pairs aged 2–17 years"
+        },
+        "adimlar": {
+          "gyka": {
+            "1": "All persons in the 2025 cross-section",
+            "3": "Persons with an individual interview",
+            "5": "Persons whose spouse link is not mutual or whose spouse record is missing",
+            "6": "Households of those persons",
+            "7": "Mutually linked same-sex couples (excluded)",
+            "8": "Mutually linked wife–husband couples",
+            "15": "Both spouses aged 18 years or older, with an individual interview and plausible height and weight",
+            "17": "Household income available (analysis sample)",
+            "18": "Households in the analysis sample",
+            "20": "Analysis sample: couples in households with meal-affordability deprivation"
+          },
+          "tsa": {
+            "1": "All persons (file rows)",
+            "3": "Persons aged 15 years or older with an individual module",
+            "4": "Persons reporting being married",
+            "7": "Married persons whose spouse is in the file",
+            "9": "Persons with a spouse number recorded who are not married",
+            "11": "Persons with a spouse number recorded whose spouse is not in the file",
+            "14": "Mutually linked same-sex couples (excluded)",
+            "20": "Both spouses aged 18 years or older with plausible height and weight",
+            "21": "Household income band available (analysis sample)",
+            "22": "Households in the analysis sample",
+            "24": "Analysis sample: discordant couples at the observed self-reported BMI (only one spouse with obesity)",
+            "25": "Couples excluded because one spouse was younger than 18 years",
+            "26": "Couples aged 18 years or older with missing or implausible height and weight",
+            "27": "Couples aged 18 years or older with plausible height and weight and a missing income band",
+            "28": "Households with a missing income band (whole file)"
+          },
+          "typa": {
+            "1": "All persons in the household roster (all ages)",
+            "10": "Mutually linked couples (all sex combinations)",
+            "11": "Mutually linked same-sex couples (excluded)",
+            "17": "Wife–husband couples not in the analysis sample: at least one spouse younger than 50 years (no individual interview) or implausible height and weight; the two reasons are combined because the second applies to fewer than 20 couples",
+            "31": "Analysis sample: both spouses aged 50 years or older, height and weight plausible, household income available",
+            "32": "Households in the analysis sample",
+            "33": "Analysis sample: discordant couples at the observed self-reported BMI (only one spouse with obesity)",
+            "35": "Analysis sample: couples in which both spouses answered the questionnaire themselves"
+          }
+        },
+        "kardes": {
+          "gyka": {
+            "2": "Both siblings' height and weight plausible and household income available (analysis sample)",
+            "3": "Analysis sample: pairs related through the mother",
+            "4": "Analysis sample: pairs related through the father only",
+            "5": "Households in the analysis sample"
+          },
+          "tsa": {
+            "1": "Never-married sister–brother pairs aged 18–34 years with the same mother or the same father",
+            "2": "Both siblings' height and weight plausible and household income available (analysis sample)",
+            "4": "Analysis sample: pairs related through the father only",
+            "5": "Households in the analysis sample"
+          }
+        },
+        "dipnotlar": {
+          "akis": "SILC 2025, Income and Living Conditions Survey 2025; Health Survey 2022, Türkiye Health Survey 2022; Older Persons Survey 2023, Türkiye Older Persons Profile Survey 2023; Child Survey 2022, Türkiye Child Survey 2022. Couples are cohabiting wife–husband pairs with a mutual spouse link. Sister–brother pairs aged 18–34 years are never-married siblings with the same mother (otherwise the same father); in Child Survey 2022 the pairs are aged 2–17 years with the same biological mother. Steps are counted in the unit shown; steps from which a count below 20 could be read as the difference between two shown numbers are not shown."
+        }
+      },
+      "t02": {
+        "baslik": "Harmonization of the surveys: coverage, definition of couples, height and weight items, household income measure, weights, and region variables.",
+        "sutun": {
+          "ozellik": "Characteristic",
+          "gyka": "SILC 2025",
+          "tsa": "Health Survey 2022",
+          "typa": "Older Persons Survey 2023",
+          "tca": "Child Survey 2022"
+        },
+        "satirlar": {
+          "ad": "Survey",
+          "kisaltma": "Turkish abbreviation",
+          "kapsam": "Data collection",
+          "yas": "Coverage of the individual interview",
+          "birim": "Unit of analysis",
+          "yanitlayan": "Respondent",
+          "gorusme": "Interview mode",
+          "boy": "Height item",
+          "kilo": "Weight item",
+          "gelir": "Household income measure",
+          "esdeger": "Equivalence scale",
+          "agirlik": "Weight",
+          "bolge": "Region variable",
+          "cift": "Analysis sample, couples (Child Survey 2022: sister–brother pairs), n",
+          "hane": "Analysis sample, households, n"
+        },
+        "hucre": {
+          "ad": {
+            "gyka": "Income and Living Conditions Survey 2025",
+            "tsa": "Türkiye Health Survey 2022",
+            "typa": "Türkiye Older Persons Profile Survey 2023",
+            "tca": "Türkiye Child Survey 2022"
+          },
+          "kisaltma": {
+            "gyka": "GYKA",
+            "tsa": "TSA",
+            "typa": "TYPA",
+            "tca": "TÇA"
+          },
+          "kapsam": {
+            "gyka": "2025 (fieldwork February–June 2025; income reference year 2024)",
+            "tsa": "2022",
+            "typa": "2023 (fieldwork 23 October–18 December 2023)",
+            "tca": "2022 (fieldwork 10 October–16 December 2022)"
+          },
+          "yas": {
+            "gyka": "All household members are listed; individual interview for persons aged 15 years or older",
+            "tsa": "All household members are listed; individual module for persons aged 15 years or older",
+            "typa": "All household members are listed; individual questionnaire for persons aged 50 years or older",
+            "tca": "Children aged 0–17 years; information from the mother or the main caregiver"
+          },
+          "birim": {
+            "gyka": "Couple: both spouses aged 18 years or older (age at the end of the income year, 31 December 2024)",
+            "tsa": "Couple: both spouses aged 18 years or older",
+            "typa": "Couple: both spouses aged 50 years or older",
+            "tca": "Sister–brother pair: both aged 2–17 years, same biological mother"
+          },
+          "yanitlayan": {
+            "gyka": "Not recorded: the data contain no respondent or proxy variable",
+            "tsa": "Questions are addressed to the person; the data contain no respondent or proxy variable",
+            "typa": "Recorded: the person or a proxy answered the questionnaire",
+            "tca": "The mother; the main caregiver if the mother is not in the household or has died (the same person for both siblings)"
+          },
+          "gorusme": {
+            "gyka": "Computer-assisted face-to-face interview on a tablet; no record-level variable",
+            "tsa": "Face-to-face interview; no record-level variable",
+            "typa": "Computer-assisted face-to-face interview; telephone interview if the person could not be reached in person; no record-level variable",
+            "tca": "Not documented"
+          },
+          "boy": {
+            "gyka": "MODUL1_F_5: height without shoes (cm)",
+            "tsa": "BOY: height without shoes (cm)",
+            "typa": "FERT_BOY: height (cm)",
+            "tca": "BOY: the child's height (cm)"
+          },
+          "kilo": {
+            "gyka": "MODUL1_F_4: weight without clothes and shoes (kg)",
+            "tsa": "KILO: weight without clothes and shoes (kg)",
+            "typa": "FERT_KILO: weight (kg)",
+            "tca": "KILO: the child's weight (kg)"
+          },
+          "gelir": {
+            "gyka": "Annual disposable household income (TL, income year 2024), computed by the statistical institute from its components",
+            "tsa": "Average monthly net household income in 20 bands (2022 TL); the band midpoint, and 1.25 times the lower limit in the highest band",
+            "typa": "Average monthly household income (TL)",
+            "tca": "Average monthly net household income over the last 12 months (TL)"
+          },
+          "esdeger": {
+            "gyka": "Modified OECD scale, as supplied in the file and recomputed",
+            "tsa": "Modified OECD scale, computed from the ages of the household members in the file",
+            "typa": "Modified OECD scale, computed from the ages in the household roster",
+            "tca": "Modified OECD scale, computed from the ages in the household roster"
+          },
+          "agirlik": {
+            "gyka": "Household weight",
+            "tsa": "Mean of the two spouses' person weights (no household weight in the file)",
+            "typa": "Household weight",
+            "tca": "Household weight divided by the number of analysis pairs in the household"
+          },
+          "bolge": {
+            "gyka": "NUTS-1 region (12 regions); bootstrap stratum: NUTS-2 region (26 regions)",
+            "tsa": "Pseudonymized NUTS-1 region (12 regions, unlabeled); bootstrap stratum: NUTS-1 region",
+            "typa": "NUTS-1 region (12 regions); bootstrap stratum: NUTS-1 region",
+            "tca": "–"
+          }
+        },
+        "dipnotlar": {
+          "kaynak": "Item names are those of the microdata files; item texts are translated from the questionnaires and the microdata documentation. In SILC 2025 the item text is the description in the data set structure. Modified OECD scale: 1 for the first member aged 14 years or older, 0.5 for other members aged 14 years or older, and 0.3 for members younger than 14 years. Child Survey 2022 is used only for the sister–brother comparison in children."
+        }
+      },
+      "ortak_etiket": {
+        "tum_ciftler": "All couples",
+        "tum_kisiler": "All persons",
+        "ondalik_birlesik": "Deciles 9–10 (0.8–1.0)",
+        "her_beslik": "Each household income quintile",
+        "gizli": "not shown"
+      },
+      "yazim": {
+        "ara": [
+          "(percentage points) (percentage points)",
+          "(SD units) (SD units)",
+          "sqrt(1.5)",
+          "sqrt(2)",
+          " x (1 - R)",
+          "both eat ",
+          "spouses eat it",
+          "Base (both spouses' age splines)",
+          "GYKA 2025 (both spouses aged 50+)",
+          "GYKA 2025",
+          "TSA 2022",
+          "TYPA 2023",
+          "TÇA 2022"
+        ],
+        "yaz": [
+          "(percentage points)",
+          "(SD units)",
+          "√1.5",
+          "√2",
+          " × (1 − R)",
+          "both report eating ",
+          "spouses report eating it",
+          "Primary model (both spouses' age splines)",
+          "SILC 2025, both spouses aged 50+",
+          "SILC 2025",
+          "Health Survey 2022",
+          "Older Persons Survey 2023",
+          "Child Survey 2022"
+        ]
+      },
+      "sutun": {
+        "est_ci": "Estimate (95% CI)",
+        "boot": "95% bootstrap interval",
+        "cift_n": "Couples, n",
+        "hane_n": "Households, n",
+        "grup": "Group",
+        "olcut": "Measure"
+      },
+      "notlar": {
+        "yok_na": "–, not applicable or not estimable; for example, the excluded magnitude is given only when the 95% CI includes zero, and a term is shown only for the steps whose model contains it.",
+        "excl": "Excluded magnitude: when the 95% CI includes zero, the larger absolute limit of the interval.",
+        "yok_na_kisa": "–, not applicable or not estimable.",
+        "yok_na_kats": "–, not applicable or not estimable; the excluded magnitude is given only when the 95% CI includes zero.",
+        "hane_gizli": "Households, n (the clustering units) is not shown because in some rows it would reveal, by subtraction from the number of couples, a number below 20.",
+        "hane_gizli_yetiskin": "Households, n (the clustering units) is not shown because in some rows it would reveal, by subtraction from the number of adults, a number below 20.",
+        "cinsiyet_n_gizli": "Women, n, and men, n, are not shown because in some rows they differ from each other by fewer than 20; adults, n, is the sum of the two.",
+        "n_gizli": "Not shown: the count is withheld because it would reveal, by subtraction from another count in this or another table, a number below 20.",
+        "kisaltma_bmi": "BMI, body mass index.",
+        "kisaltma_ci": "CI, confidence interval.",
+        "j1_kaldirildi": "The slope of the share of wives among discordant couples is given under six shift scenarios in Tables {{N:obez_es_kadin}}, {{N:donus_yeri}}, and {{N:kaydirma}}."
+      }
+    }
+  },
+  "figurler": {
+    "ortak": {
+      "gelir_ekseni": "Household income rank (0, lowest; 1, highest)",
+      "bki_ekseni": "Body mass index (kg/m²)",
+      "fark_ekseni": "Within-couple BMI difference, wife minus husband (kg/m²)",
+      "egim_ekseni": "Difference in mean BMI, highest versus lowest household income rank (kg/m²)",
+      "yuzde_ekseni": "%",
+      "yuzde_puan_ekseni": "Percentage points",
+      "kadin": "Wives",
+      "koca": "Husbands",
+      "fark": "Within-couple difference (wife minus husband)",
+      "sifir_cizgisi": "Zero difference (wife = husband)",
+      "elli_cizgisi": "50%",
+      "ogun_yoksun": "Deprived",
+      "ogun_yoksun_degil": "Not deprived",
+      "ogun_lejant_baslik": "Meal-affordability deprivation",
+      "aralik_ci": "95% CI, household-clustered",
+      "aralik_bootstrap": "95% bootstrap interval, region-stratified household bootstrap",
+      "panel": {
+        "a": "(a)",
+        "b": "(b)",
+        "c": "(c)",
+        "d": "(d)"
+      }
+    },
+    "figure1": {
+      "sutunlar": {
+        "anket": "Survey",
+        "cift": "Couples\nanalyzed",
+        "boy_kilo": "Self-reported\nheight and weight",
+        "maddeler": "Household and\nfood items",
+        "rq": "Research\nquestions (RQ)"
+      },
+      "anket_baslik": {
+        "gyka": "SILC 2025",
+        "tsa": "Health Survey\n2022",
+        "typa": "Older Persons\nSurvey 2023"
+      },
+      "anket_alt": {
+        "gyka": "Income and Living\nConditions Survey",
+        "tsa": "Türkiye Health\nSurvey",
+        "typa": "Türkiye Older Persons\nProfile Survey"
+      },
+      "cift_satiri": "{n} couples",
+      "hane_satiri": "{h} households",
+      "uyumsuz_satiri": "{u} discordant couples",
+      "yas": {
+        "gyka": "Both spouses aged 18+",
+        "tsa": "Both spouses aged 18+",
+        "typa": "Both spouses aged 50+"
+      },
+      "boy_kilo": {
+        "gyka": "Who answered:\nnot recorded",
+        "tsa": "Asked of the person;\nwho answered:\nnot recorded",
+        "typa": "The person or a proxy;\nwho answered: recorded"
+      },
+      "typa_kendisi": "Both answered for\nthemselves: {n} couples",
+      "ogun": {
+        "var": "Meal-affordability\ndeprivation marker",
+        "yok": "No meal-affordability\nitem"
+      },
+      "besin": {
+        "gyka": "Reported food consumption\nfrequency: meat, chicken,\nor fish; fruit; vegetables",
+        "tsa": "Reported food consumption\nfrequency: fruit; vegetables;\nportions; sugar-sweetened\ndrinks",
+        "typa": "No food consumption\nfrequency items"
+      },
+      "rq_not": {
+        "gyka": "RQ1: Primary model",
+        "tsa": "RQ1: replication\nRQ5: schooling only",
+        "typa": "RQ1: replication\nRQ5: schooling only"
+      },
+      "tanim": {
+        "fark_baslik": "Couple and within-couple difference",
+        "fark_metin": "Wife and husband in the same\nhousehold, mutual spouse link,\nboth interviewed individually",
+        "fark_formul": "D = wife’s BMI − husband’s BMI",
+        "fark_isaret": "D > 0: wife’s BMI higher",
+        "uyumsuz_baslik": "Discordant couples",
+        "uyumsuz_kadin": "Wife",
+        "uyumsuz_koca": "Husband",
+        "obez": "Obesity",
+        "obez_degil": "No obesity",
+        "hucre_ikisi": "Both",
+        "hucre_kadin": "Only the\nwife",
+        "hucre_koca": "Only the\nhusband",
+        "hucre_yok": "Neither",
+        "uyumsuz_metin": "Only one spouse with obesity\n(BMI ≥ 30 kg/m²); share in which\nit is the wife",
+        "gelir_baslik": "Household income rank",
+        "gelir_metin": "Weighted fractional rank of\nequivalized household income\namong the couples of\neach survey",
+        "gelir_alt": "0, lowest",
+        "gelir_ust": "1, highest",
+        "gelir_dilim": "Quintiles 1–5",
+        "rq_baslik": "Research questions"
+      },
+      "rq_adlari": {
+        "rq1": "Within-couple difference\nacross household income rank",
+        "rq2": "Joint distribution: discordant\ncouples, sign change, similarity",
+        "rq3": "Meal-affordability deprivation",
+        "rq4": "Reported food consumption\nfrequency",
+        "rq5": "Own and spouse’s schooling\nand earnings"
+      },
+      "altyazi": {
+        "baslik": "Study design.",
+        "govde": "Couples were built in three national household surveys, the Income and Living Conditions Survey 2025 (SILC 2025), the Türkiye Health Survey 2022 (Health Survey 2022), and the Türkiye Older Persons Profile Survey 2023 (Older Persons Survey 2023), with the same rule (wife and husband in the same household with a mutual spouse link, both aged 18 years or older and interviewed individually, plausible self-reported height and weight, household income available) and analyzed separately; Older Persons Survey 2023 covers people aged 50 years or older, so both spouses are aged 50+. Filled numbered boxes mark the research questions (RQ) each survey answers and dashed boxes those it does not address. The within-couple difference (D) is the wife’s body mass index (BMI) minus the husband’s; discordant couples are those with only one spouse with obesity (BMI ≥ 30 kg/m²). Household income rank is computed within the couples of each survey.",
+        "son": "Couples (households): SILC 2025, {n_gyka} ({h_gyka}); Health Survey 2022, {n_tsa} ({h_tsa}); Older Persons Survey 2023, both spouses aged 50+, {n_typa} ({h_typa}). Discordant couples at the observed self-reported BMI: SILC 2025, {u_gyka}; Health Survey 2022, {u_tsa}; Older Persons Survey 2023, {u_typa}. Older Persons Survey 2023 couples in which both spouses answered for themselves: {n_typa_kendisi}."
+      }
+    },
+    "figure2": {
+      "x_gelir": "Household income rank",
+      "a_y": "Age-standardized mean BMI (kg/m²)",
+      "serit_y": "Sign\nchange",
+      "a_serit_satirlar": {
+        "sabitsiz": "No constant added",
+        "kaydirma": "Constant added to\nwives’ BMI: {alt} and {ust} kg/m²"
+      },
+      "b_y": "Within-couple BMI difference,\nwife minus husband (kg/m²)",
+      "b_lejant_anketler": {
+        "gyka": "SILC 2025",
+        "tsa": "Health Survey 2022",
+        "typa": "Older Persons Survey 2023"
+      },
+      "b_serit_satirlar": {
+        "gyka": "SILC 2025",
+        "tsa": "Health Survey 2022",
+        "typa": "Older Persons Survey 2023"
+      },
+      "c_x": "Quintile of household income rank",
+      "c_y": "Discordant couples in which\nthe wife has obesity (%)",
+      "c_referans_yuzde": 50,
+      "c_lejant_anketler": {
+        "gyka": "SILC 2025",
+        "tsa": "Health Survey 2022",
+        "typa": "Older Persons Survey 2023\n(both spouses aged 50+)"
+      },
+      "c_lejant_kaydirma": "Lower marker {alt}, upper marker {ust}\nkg/m² added to wives’ BMI",
+      "c_beslik_araliklari": {
+        "1": "0.0–0.2",
+        "2": "0.2–0.4",
+        "3": "0.4–0.6",
+        "4": "0.6–0.8",
+        "5": "0.8–1.0"
+      },
+      "d_x": "Difference in mean BMI, highest versus lowest\nhousehold income rank (kg/m²)",
+      "d_seriler": {
+        "wife": "Wives",
+        "husband": "Husbands",
+        "difference": "Wife minus husband"
+      },
+      "d_satirlar": {
+        "gyka": "Primary model\n(SILC 2025)",
+        "tsa": "Health Survey 2022",
+        "typa": "Older Persons Survey 2023\n(both spouses aged 50+)",
+        "gyka50": "SILC 2025,\nboth spouses aged 50+"
+      },
+      "altyazi": {
+        "baslik": "Body mass index (BMI) of wives and husbands across household income rank.",
+        "a": "(a) SILC 2025: age-standardized mean BMI of wives and husbands, from a natural cubic spline of household income rank, standardized to the age distribution of all SILC 2025 couples analyzed (bands, 95% pointwise bootstrap intervals). The strip below marks the income rank at which the within-couple difference (wife minus husband) changes sign, {gyka_donus} (95% bootstrap interval {gyka_donus_aralik}), and, as open markers, the same point with a constant of {kaydirma_liste} added to wives’ BMI. This sign change comes from a weighted spline fit of the within-couple difference without age adjustment and is defined differently from the crossing of the two age-standardized curves, which lies at household income rank {kesisim} (95% bootstrap interval {kesisim_aralik}); this crossing with a constant added to wives’ BMI is given in the Supplementary Materials.",
+        "b": "(b) Within-couple difference in BMI across household income rank, from the same fit without age adjustment (bands, 95% pointwise bootstrap intervals). Dash-dot lines, labeled at their right end, mark the level at which the difference would change sign under a constant of {kaydirma_liste} added to wives’ BMI, and open markers the corresponding income rank; the strip below shows the sign change without a constant, with its 95% bootstrap interval. There is no sign change in Older Persons Survey 2023 at {typa_yok} or more. In Health Survey 2022, household income is recorded in bands; within the top band, which holds the upper part of the rank, couples are ordered by household composition through the equivalence scale, so the sign change and its interval show the position of the top band in the rank and do not include the uncertainty from banding. SILC 2025 couples with both spouses aged 50+ appear only in (d); in this group there is no sign change at {gyka50_yok} or more.",
+        "c": "(c) Share of discordant couples (only one spouse with obesity, BMI ≥ 30 kg/m²) in which the wife has obesity, by quintile of household income rank (bars, 95% CI, household-clustered); small open markers show the share with a constant added to wives’ BMI (lower marker {kaydirma_alt}, upper marker {kaydirma_ust}). The share expected if wives’ and husbands’ obesity were independent within each quintile is given in the Supplementary Materials; in SILC 2025 with no shift, the highest minus the lowest quintile is {q51_gozlenen} percentage points for the observed share and {q51_beklenen} for the expected share. Quintiles are numbered 1–5 on the emerald scale, with their limits of household income rank below; because incomes are tied (income bands in Health Survey 2022, rounded amounts in Older Persons Survey 2023), the quintiles of these two surveys do not hold equal weighted shares. Discordant couples per quintile, lowest to highest: SILC 2025, {u_q_gyka}; Health Survey 2022, {u_q_tsa}; Older Persons Survey 2023, {u_q_typa}.",
+        "senaryolar": "Results under all six scenarios (no shift and {tum_kaydirma} added to wives’ BMI) are given in the Supplementary Materials.",
+        "d": "(d) Slopes of wives’ BMI, husbands’ BMI, and the within-couple difference across household income rank from the Primary model (SILC 2025) and the same model in the other samples (difference in mean BMI between the highest and the lowest rank, with natural cubic splines of both spouses’ ages; bars, 95% CI, household-clustered).",
+        "renk": "In (b) and (c), color, marker, and line type identify the survey (SILC 2025, crimson diamond, solid line; Health Survey 2022, pink triangle, long dashes; Older Persons Survey 2023, coral inverted triangle, dotted line); in (d), the within-couple difference takes the color and marker of its survey (SILC 2025, including couples with both spouses aged 50+, crimson diamond; Health Survey 2022, pink triangle; Older Persons Survey 2023, coral inverted triangle), wives are navy circles, and husbands are saffron squares.",
+        "son": "Bootstrap intervals: region-stratified household bootstrap, B = {B}. Height and weight were self-reported. Couples (households): SILC 2025, {n_gyka} ({h_gyka}); Health Survey 2022, {n_tsa} ({h_tsa}); Older Persons Survey 2023, both spouses aged 50+, {n_typa} ({h_typa}); SILC 2025, both spouses aged 50+, {n_gyka50} ({h_gyka50}). Discordant couples at the observed self-reported BMI (no shift): SILC 2025, {u_gyka}; Health Survey 2022, {u_tsa}; Older Persons Survey 2023, {u_typa}."
+      }
+    },
+    "figure3": {
+      "a_x": "Decile of household income rank",
+      "a_y": "Share reporting the frequency (%)",
+      "a_gostergeler": {
+        "meat": "Meat, chicken, or fish\nless than once a week",
+        "fruit": "Fruit every day",
+        "veg": "Vegetables or salad\nevery day"
+      },
+      "a_lejant": {
+        "wife": "Wives",
+        "husband": "Husbands"
+      },
+      "b_x": "Within-couple difference in reported frequency,\nwife minus husband (percentage points)",
+      "b_gostergeler": {
+        "meat": "Meat, chicken, or fish less than once a week",
+        "fruit": "Fruit every day",
+        "veg": "Vegetables or salad every day"
+      },
+      "b_gruplar": {
+        "all": "All couples",
+        "not_deprived": "Not deprived",
+        "deprived": "Deprived"
+      },
+      "b_parantez": "Meal-affordability\ndeprivation (marker)",
+      "c_x": "Slope of within-couple BMI difference\non household income rank (kg/m²)",
+      "c_gruplar": {
+        "who_typa": "Who answered\n(Older Persons Survey 2023)",
+        "rounding": "Rounded weight (SILC 2025)",
+        "who_indirect": "Who answered, indirect (SILC 2025)",
+        "postpartum": "Postpartum period (SILC 2025)"
+      },
+      "c_satirlar": {
+        "primary": "Primary model (SILC 2025)",
+        "typa_all": "All couples",
+        "typa_respondent": "Both spouses answered\nfor themselves",
+        "heaped": "Couples with a weight ending\nin 0 or 5 excluded",
+        "husband_not_working": "Husband not working",
+        "identical": "Identical answers on all three\nfood items excluded",
+        "infant": "Households with an infant\nexcluded"
+      },
+      "d_x": "Difference in mean BMI, highest versus lowest household income rank (kg/m²)",
+      "d_anketler": {
+        "gyka": "SILC 2025",
+        "tsa": "Health Survey 2022"
+      },
+      "d_satirlar": {
+        "kardes": "Sister–brother pairs,\nnever married",
+        "hic_evlenmemis": "Never-married adults",
+        "es_hanede": "Adults living with\na spouse"
+      },
+      "d_seriler": {
+        "women": "Women",
+        "men": "Men"
+      },
+      "altyazi": {
+        "baslik": "Reported food consumption frequency of wives and husbands, measurement checks of the Primary model slope, and household income slopes of BMI in women and men aged 18–34 years.",
+        "a": "(a) SILC 2025: weighted share of wives and husbands reporting meat, chicken, or fish less than once a week, fruit every day, and vegetables or salad every day, by decile of household income rank, numbered 1–10 on the emerald scale (decile 1, {d1}, to decile 10, {d10}; bars, 95% CI, household-clustered).",
+        "b": "(b) SILC 2025: within-couple difference (wife minus husband) in the share reporting each frequency, in percentage points, in all couples and by meal-affordability deprivation, a single-item marker (bars, 95% CI, household-clustered); positive values indicate a larger share among wives.",
+        "c": "(c) Slope of the within-couple BMI difference on household income rank in the Primary model and under checks of who answered, rounding of reported weight, and the postpartum period (bars, 95% CI, household-clustered); the dotted line marks the Primary model estimate. Checks labeled indirect use SILC 2025, in which the respondent for each spouse is not recorded; the Primary model is therefore repeated in couples in which the husband was not working, in whom both spouses were more likely to be at home at the interview, and after excluding couples with identical answers on all three food items, which may indicate one person answering for both. In couples in which the husband was not working, the mean age was {m5_yas_kadin} years in wives and {m5_yas_koca} years in husbands, and both spouses were aged 50+ in {m5_50}% of couples; the slope differs between age groups, as given in the Supplementary Materials.",
+        "d": "(d) Exploratory comparison at ages 18–34 years: slopes of BMI on household income rank of women and men in sister–brother pairs of never-married siblings (women are the sisters, men the brothers), in never-married adults, and in adults living with a spouse, in SILC 2025 (left) and Health Survey 2022 (right) on a common scale (bars, 95% CI, household-clustered). For the sister–brother pairs, household income rank is ranked among the pairs and the slopes are adjusted for the age difference and the mean age of the siblings; for the adults, it is ranked among all adults of the survey and the slopes are adjusted for a natural cubic spline of age. For sister–brother pairs, who are linked through a parent in the household, and for most never-married adults, household income is that of a household that also includes a parent, whereas for adults living with a spouse it is mostly the income of the couple’s own household: in SILC 2025, {d_eb_hk}% of never-married women and {d_eb_he}% of never-married men aged 18–34 years, and {d_eb_ek}% of women and {d_eb_ee}% of men living with a spouse, live with their own mother or father (the spouse’s mother or father is not counted). Never-married adults and sister–brother pairs partly overlap: {d_ort_gk}% of never-married women and {d_ort_ge}% of never-married men aged 18–34 years are also members of the sister–brother pairs in SILC 2025, and {d_ort_tk}% and {d_ort_te}% in Health Survey 2022; values for Health Survey 2022 and other characteristics of the two groups are given in the Supplementary Materials.",
+        "renk": "In (b), crimson diamonds mark all couples and violet hexagons the two levels of meal-affordability deprivation; in (c), color and marker identify the survey (SILC 2025, crimson diamond; Older Persons Survey 2023, coral inverted triangle); in (d), women are navy circles and men saffron squares.",
+        "son": "A slope is the difference in the mean between the highest and the lowest household income rank; in (c), it is adjusted for natural cubic splines of both spouses’ ages. Panels (a) and (b) show reported food consumption frequency; height and weight were self-reported. Couples per decile in (a), lowest to highest: {n_dekil} (fruit; vegetables or salad); for meat, chicken, or fish, the {n_vej} couples with a vegetarian or vegan answer are excluded. Couples in (b): fruit and vegetables or salad, {n_b_tum} (not deprived, {n_b_yd}; deprived, {n_b_y}); meat, chicken, or fish, {n_b_et_tum} ({n_b_et_yd}; {n_b_et_y}). Couples in (c), top to bottom: {n_c}. In (d), sister–brother pairs (households): SILC 2025, {n_d_kg} ({h_d_kg}); Health Survey 2022, {n_d_kt} ({h_d_kt}); adults, never married and living with a spouse: SILC 2025, {n_d_hg} and {n_d_eg}; Health Survey 2022, {n_d_ht} and {n_d_et}."
+      }
+    }
+  },
+  "alan_adlari": {
+    "kanonik": {
+      "deff_overturn": "deff_overturn",
+      "overturn_multiplier": "deff_overturn",
+      "overturning_deff": "deff_overturn",
+      "overturn_factor": "deff_overturn",
+      "deff": "deff_overturn",
+      "mdd": "mdd",
+      "minimum_detectable_difference": "mdd",
+      "min_detectable_diff": "mdd",
+      "mdd_log_or": "mdd_log_or",
+      "mdd_pp": "mdd_pp",
+      "mdd_log": "mdd_log",
+      "deff_overturn_bootstrap": "deff_overturn_bootstrap",
+      "minimum_detectable_difference_bootstrap": "mdd_bootstrap",
+      "difference_minimum_detectable_difference_bootstrap": "mdd_bootstrap",
+      "difference_minimum_detectable_difference_independent": "mdd_independent",
+      "ci_lower": "ci_lower",
+      "ci_low": "ci_lower",
+      "ci_lower_household_clustered": "ci_lower",
+      "lower": "ci_lower",
+      "ci_upper": "ci_upper",
+      "ci_high": "ci_upper",
+      "ci_upper_household_clustered": "ci_upper",
+      "upper": "ci_upper",
+      "ci_type": "ci_type",
+      "interval_type": "ci_type",
+      "share_ci_type": "ci_type",
+      "boot_lower": "boot_lower",
+      "boot_low": "boot_lower",
+      "bootstrap_lower": "boot_lower",
+      "boot_lower_region_stratified": "boot_lower",
+      "boot_upper": "boot_upper",
+      "boot_high": "boot_upper",
+      "bootstrap_upper": "boot_upper",
+      "boot_upper_region_stratified": "boot_upper",
+      "boot_type": "boot_type",
+      "boot_interval_type": "boot_type",
+      "bootstrap_interval_type": "boot_type",
+      "boot_se": "boot_se",
+      "bootstrap_se": "boot_se",
+      "se": "se",
+      "se_pp": "se_pp",
+      "se_household_clustered": "se",
+      "estimate": "estimate",
+      "estimate_pp": "estimate_pp",
+      "estimate_kg_m2": "estimate",
+      "slope_kg_m2": "estimate",
+      "excluded_magnitude": "excluded_magnitude",
+      "excluded_magnitude_pp": "excluded_magnitude_pp",
+      "excluded_magnitude_log_or": "excluded_magnitude_log_or",
+      "shift": "shift",
+      "shift_kg_m2": "shift",
+      "shift_kgm2": "shift",
+      "n_couples": "n_couples",
+      "n_households": "n_households",
+      "shift_000": "shift_0_00",
+      "shift_0_00": "shift_0_00",
+      "shift_040": "shift_0_40",
+      "shift_0_40": "shift_0_40",
+      "shift_075": "shift_0_75",
+      "shift_0_75": "shift_0_75",
+      "shift_100": "shift_1_00",
+      "shift_1_00": "shift_1_00",
+      "shift_150": "shift_1_50",
+      "shift_1_50": "shift_1_50",
+      "shift_200": "shift_2_00",
+      "shift_2_00": "shift_2_00",
+      "bootstrap_B": "boot_resamples",
+      "boot_B_valid": "boot_resamples_valid",
+      "bootstrap_B_valid": "boot_resamples_valid",
+      "boot_interval_text": "boot_interval_text",
+      "boot_text": "boot_interval_text",
+      "boot_lower_text": "boot_lower_text",
+      "boot_upper_text": "boot_upper_text",
+      "ci_includes_zero": "interval_includes_zero",
+      "interval_includes_zero": "interval_includes_zero",
+      "interval_includes_zero_bootstrap": "interval_includes_zero_bootstrap",
+      "interval_includes_zero_se_x_sqrt_1_5": "interval_includes_zero_se_x_sqrt_1_5",
+      "interval_includes_zero_se_x_sqrt_2": "interval_includes_zero_se_x_sqrt_2",
+      "lower_se_x_sqrt_1_5": "lower_se_x_sqrt_1_5",
+      "upper_se_x_sqrt_1_5": "upper_se_x_sqrt_1_5",
+      "lower_se_x_sqrt_2": "lower_se_x_sqrt_2",
+      "upper_se_x_sqrt_2": "upper_se_x_sqrt_2",
+      "se_ratio_bootstrap_to_clustered": "se_ratio_bootstrap_to_clustered",
+      "estimate_percent": "estimate_percent",
+      "lower_percent": "lower_percent",
+      "upper_percent": "upper_percent",
+      "se_log": "se_log",
+      "se_log_or": "se_log_or",
+      "log_or_se": "se_log_or",
+      "log_scale_estimate": "estimate_log",
+      "excluded_magnitude_log": "excluded_magnitude_log",
+      "estimate_without_shift": "estimate_without_shift",
+      "rounded_estimate": "rounded_estimate",
+      "correlation_se": "correlation_se",
+      "correlation_boot_lower": "correlation_boot_lower",
+      "correlation_boot_upper": "correlation_boot_upper",
+      "odds_ratio_boot_lower": "odds_ratio_boot_lower",
+      "odds_ratio_boot_upper": "odds_ratio_boot_upper",
+      "share_se": "share_se",
+      "kappa_boot_low": "kappa_boot_lower",
+      "kappa_boot_high": "kappa_boot_upper",
+      "kappa_boot_type": "kappa_boot_type",
+      "kappa_bootstrap_se": "kappa_boot_se",
+      "weighted_kappa": "weighted_kappa",
+      "pointwise_boot_lower": "pointwise_boot_lower",
+      "pointwise_boot_upper": "pointwise_boot_upper",
+      "couple_estimate": "couple_estimate",
+      "couple_lower": "couple_lower",
+      "couple_upper": "couple_upper",
+      "couple_se": "couple_se",
+      "couple_interval_type": "couple_interval_type",
+      "couple_estimate_inside_sibling_interval": "couple_estimate_inside_sibling_interval",
+      "sibling_estimate": "sibling_estimate",
+      "sibling_lower": "sibling_lower",
+      "sibling_upper": "sibling_upper",
+      "sibling_se": "sibling_se",
+      "sibling_interval_type": "sibling_interval_type",
+      "sibling_and_couple_interval_type": "sibling_interval_type",
+      "sibling_estimate_inside_couple_interval": "sibling_estimate_inside_couple_interval",
+      "difference_bootstrap_lower": "difference_boot_lower",
+      "difference_bootstrap_upper": "difference_boot_upper",
+      "difference_bootstrap_se": "difference_boot_se",
+      "difference_bootstrap_interval_type": "difference_boot_type",
+      "difference_lower_independent": "difference_lower_independent",
+      "difference_upper_independent": "difference_upper_independent",
+      "difference_se_independent": "difference_se_independent",
+      "difference_excluded_magnitude_bootstrap": "difference_excluded_magnitude_bootstrap",
+      "difference_excluded_magnitude_independent": "difference_excluded_magnitude_independent",
+      "difference_interval_includes_zero_bootstrap": "difference_interval_includes_zero_bootstrap"
+    },
+    "sonek_kurallari": {
+      "_ci_low": "ci_lower",
+      "_ci_lower": "ci_lower",
+      "_ci_high": "ci_upper",
+      "_ci_upper": "ci_upper"
+    },
+    "etiket": {
+      "deff_overturn": "Design effect that would overturn the result",
+      "mdd": "Minimum detectable difference",
+      "ci_lower": "Lower limit of the 95% CI",
+      "ci_upper": "Upper limit of the 95% CI",
+      "ci_type": "Interval type",
+      "deff_overturn_bootstrap": "Design effect that would overturn the result (bootstrap standard error)",
+      "mdd_bootstrap": "Minimum detectable difference (bootstrap standard error)",
+      "mdd_independent": "Minimum detectable difference (independent samples)",
+      "boot_lower": "Lower limit of the 95% bootstrap interval",
+      "boot_upper": "Upper limit of the 95% bootstrap interval",
+      "boot_type": "Bootstrap interval type",
+      "boot_se": "Bootstrap standard error",
+      "se": "Standard error",
+      "estimate": "Estimate",
+      "excluded_magnitude": "Magnitude excluded by the interval",
+      "shift": "Constant shift added to wives' BMI (kg/m²)",
+      "n_couples": "Couples, n",
+      "n_households": "Households, n",
+      "mdd_pp": "Minimum detectable difference (percentage points)",
+      "mdd_log_or": "Minimum detectable difference (log odds ratio)",
+      "mdd_log": "Minimum detectable difference (log scale)",
+      "se_pp": "Standard error (percentage points)",
+      "estimate_pp": "Estimate (percentage points)",
+      "estimate_percent": "Estimate (percent)",
+      "lower_percent": "Lower limit of the 95% CI (percent)",
+      "upper_percent": "Upper limit of the 95% CI (percent)",
+      "estimate_log": "Estimate (log scale)",
+      "excluded_magnitude_pp": "Magnitude excluded by the interval (percentage points)",
+      "excluded_magnitude_log_or": "Magnitude excluded by the interval (log odds ratio)",
+      "excluded_magnitude_log": "Magnitude excluded by the interval (log scale)",
+      "se_log": "Standard error (log scale)",
+      "se_log_or": "Standard error (log odds ratio)",
+      "boot_resamples": "Bootstrap resamples, n",
+      "boot_resamples_valid": "Valid bootstrap resamples, n",
+      "boot_interval_text": "Bootstrap interval (text)",
+      "boot_lower_text": "Lower limit of the bootstrap interval (text)",
+      "boot_upper_text": "Upper limit of the bootstrap interval (text)",
+      "interval_includes_zero": "Interval includes zero",
+      "interval_includes_zero_bootstrap": "Bootstrap interval includes zero",
+      "interval_includes_zero_se_x_sqrt_1_5": "Interval includes zero (standard error multiplied by the square root of 1.5)",
+      "interval_includes_zero_se_x_sqrt_2": "Interval includes zero (standard error multiplied by the square root of 2)",
+      "lower_se_x_sqrt_1_5": "Lower limit (standard error multiplied by the square root of 1.5)",
+      "upper_se_x_sqrt_1_5": "Upper limit (standard error multiplied by the square root of 1.5)",
+      "lower_se_x_sqrt_2": "Lower limit (standard error multiplied by the square root of 2)",
+      "upper_se_x_sqrt_2": "Upper limit (standard error multiplied by the square root of 2)",
+      "se_ratio_bootstrap_to_clustered": "Ratio of the bootstrap to the household-clustered standard error",
+      "estimate_without_shift": "Estimate without a shift",
+      "rounded_estimate": "Estimate (rounded text)",
+      "correlation_se": "Standard error of the correlation",
+      "correlation_boot_lower": "Lower limit of the bootstrap interval for the correlation",
+      "correlation_boot_upper": "Upper limit of the bootstrap interval for the correlation",
+      "odds_ratio_boot_lower": "Lower limit of the bootstrap interval for the odds ratio",
+      "odds_ratio_boot_upper": "Upper limit of the bootstrap interval for the odds ratio",
+      "share_se": "Standard error of the share",
+      "kappa_boot_lower": "Lower limit of the bootstrap interval for kappa",
+      "kappa_boot_upper": "Upper limit of the bootstrap interval for kappa",
+      "kappa_boot_type": "Bootstrap interval type (kappa)",
+      "kappa_boot_se": "Bootstrap standard error of kappa",
+      "weighted_kappa": "Weighted kappa",
+      "pointwise_boot_lower": "Lower limit of the pointwise bootstrap interval",
+      "pointwise_boot_upper": "Upper limit of the pointwise bootstrap interval",
+      "couple_estimate": "Estimate in couples",
+      "couple_lower": "Lower limit of the interval in couples",
+      "couple_upper": "Upper limit of the interval in couples",
+      "couple_se": "Standard error in couples",
+      "couple_interval_type": "Interval type in couples",
+      "couple_estimate_inside_sibling_interval": "Estimate in couples lies inside the sister–brother interval",
+      "sibling_estimate": "Estimate in sister–brother pairs",
+      "sibling_lower": "Lower limit of the interval in sister–brother pairs",
+      "sibling_upper": "Upper limit of the interval in sister–brother pairs",
+      "sibling_se": "Standard error in sister–brother pairs",
+      "sibling_interval_type": "Interval type in sister–brother pairs",
+      "sibling_estimate_inside_couple_interval": "Estimate in sister–brother pairs lies inside the couple interval",
+      "difference_boot_lower": "Lower limit of the bootstrap interval for the difference",
+      "difference_boot_upper": "Upper limit of the bootstrap interval for the difference",
+      "difference_boot_se": "Bootstrap standard error of the difference",
+      "difference_boot_type": "Bootstrap interval type (difference)",
+      "difference_lower_independent": "Lower limit for the difference (independent samples)",
+      "difference_upper_independent": "Upper limit for the difference (independent samples)",
+      "difference_se_independent": "Standard error of the difference (independent samples)",
+      "difference_excluded_magnitude_bootstrap": "Magnitude excluded for the difference (bootstrap)",
+      "difference_excluded_magnitude_independent": "Magnitude excluded for the difference (independent samples)",
+      "difference_interval_includes_zero_bootstrap": "Bootstrap interval for the difference includes zero"
+    },
+    "kapsam_disi": [
+      "band_lower",
+      "band_upper",
+      "band_midpoint_lower_tl_month",
+      "band_midpoint_upper_tl_month",
+      "eq_income_upper_annual_tl",
+      "income_lower",
+      "income_upper",
+      "income_rank_group_lower",
+      "income_rank_group_upper",
+      "quintile_income_upper_tl",
+      "quintile_rank_lower",
+      "quintile_rank_upper",
+      "r_lower_nominal",
+      "r_upper_nominal",
+      "search_range_lower",
+      "search_range_upper",
+      "estimate_at_search_lower",
+      "estimate_at_search_upper",
+      "root_ci_limit_found",
+      "root_ci_limit_nearest_zero_reaches_zero",
+      "root_estimate_found",
+      "root_estimate_zero",
+      "n_excluded",
+      "reference_estimate",
+      "husband_lower_share",
+      "wife_lower_share"
+    ]
+  }
+}
