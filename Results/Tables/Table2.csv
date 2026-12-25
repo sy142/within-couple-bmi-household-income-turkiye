@@ -1,0 +1,10 @@
+Model and sample,"Couples, n","Households, n",Wives,Husbands,Within-couple difference (wife minus husband)
+Household income rank (highest vs lowest),"","","","",""
+"Primary model (SILC 2025, all couples)","19,647","19,204",−1.93 (−2.21 to −1.65),0.99 (0.76–1.23),−2.92 (−3.25 to −2.59)
+Model 2 (within region),"19,647","19,204",−2.05 (−2.35 to −1.76),0.79 (0.54–1.04),−2.85 (−3.20 to −2.49)
+Model 3 (with both spouses' schooling),"19,647","19,204",−0.53 (−0.89 to −0.17),1.00 (0.70–1.30),−1.53 (−1.96 to −1.10)
+Health Survey 2022,7037,6911,−1.84 (−2.25 to −1.42),0.90 (0.56–1.24),−2.73 (−3.22 to −2.24)
+Older Persons Survey 2023 (both spouses aged 50+),9663,9639,−1.53 (−1.92 to −1.14),0.56 (0.24–0.88),−2.09 (−2.55 to −1.64)
+"SILC 2025, both spouses aged 50+",7539,7518,−0.84 (−1.37 to −0.31),1.23 (0.82–1.64),−2.06 (−2.69 to −1.44)
+Meal-affordability deprivation marker (deprived vs not deprived),"","","","",""
+"SILC 2025, all couples","19,647","19,204",0.73 (0.55–0.91),−0.46 (−0.61 to −0.32),1.19 (0.98–1.40)

@@ -1,0 +1,24 @@
+{
+  "id": "Table2",
+  "sira": 2,
+  "sayfa": "Table 2",
+  "konu": "main",
+  "baslik": "Association of household income rank and the meal-affordability deprivation marker with the body mass index of wives and husbands and with the within-couple difference (wife minus husband).",
+  "ust_baslik": [
+    {
+      "metin": "",
+      "span": 3
+    },
+    {
+      "metin": "Estimate (95% CI, household-clustered), kg/m²",
+      "span": 3
+    }
+  ],
+  "alt_baslik": ["Model and sample", "Couples, n", "Households, n", "Wives", "Husbands", "Within-couple difference (wife minus husband)"],
+  "genislikler": [2366, 1050, 1350, 1900, 1900, 1900],
+  "hiza": ["left", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["bolum", "veri", "veri", "veri", "veri", "veri", "veri", "bolum", "veri"],
+  "girintiler": [0, 0, 0, 0, 0, 0, 0, 0, 0],
+  "dipnotlar": ["BMI, body mass index; CI, confidence interval.", "Primary model, Model 2, and Model 3: SILC 2025, all couples. For household income rank, each entry is the difference in mean BMI between the highest and the lowest household income rank (rank scaled from 0, lowest, to 1, highest), estimated with weighted linear regression adjusted for natural cubic splines (4 degrees of freedom) of the wife's and the husband's age; the within-couple difference equals the wife's slope minus the husband's slope. Model 2 adds region indicators; Model 3 adds region indicators and both spouses' schooling (four levels). Health Survey 2022 and Older Persons Survey 2023 use the same model in their own samples; the SILC 2025 row restricts the Primary model to couples with both spouses aged 50 years or older, with household income rank taken from all couples.", "The meal-affordability deprivation row is the difference in mean BMI between couples in households with and without meal-affordability deprivation (deprived minus not deprived), adjusted for the age splines of both spouses. The row is not adjusted for household income rank, and the share of deprived households varies with household income rank; the estimate of the marker adjusted for household income rank in the same model is given in the Supplementary Materials.", "All intervals are 95% CIs, household-clustered. The 95% bootstrap interval (region-stratified household bootstrap), the minimum detectable difference, and the design effect that would overturn the result of every row are given in the Supplementary Materials."],
+  "csv": "Results/Tables/Table2.csv"
+}

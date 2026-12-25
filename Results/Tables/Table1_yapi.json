@@ -1,0 +1,32 @@
+{
+  "id": "Table1",
+  "sira": 1,
+  "sayfa": "Table 1",
+  "konu": "main",
+  "baslik": "Characteristics of couples in SILC 2025 (all couples and by meal-affordability deprivation), Health Survey 2022, and Older Persons Survey 2023.",
+  "ust_baslik": [
+    {
+      "metin": "",
+      "span": 1
+    },
+    {
+      "metin": "SILC 2025",
+      "span": 3
+    },
+    {
+      "metin": "Health Survey 2022",
+      "span": 1
+    },
+    {
+      "metin": "Older Persons Survey 2023",
+      "span": 1
+    }
+  ],
+  "alt_baslik": ["Characteristic", "All couples", "Not deprived", "Deprived", "All couples", "All couples, both aged 50+"],
+  "genislikler": [3300, 1433, 1433, 1433, 1433, 1433],
+  "hiza": ["left", "center", "center", "center", "center", "center"],
+  "satir_turleri": ["veri", "bolum", "veri", "grup", "alt", "alt", "alt", "alt", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "alt", "alt", "alt", "veri", "bolum", "veri", "grup", "alt", "alt", "alt", "alt", "veri", "veri", "veri", "veri", "veri", "veri", "veri", "grup", "alt", "alt", "alt", "veri"],
+  "girintiler": [0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0, 1, 1, 1, 0],
+  "dipnotlar": ["SILC 2025, Income and Living Conditions Survey 2025; Health Survey 2022, Türkiye Health Survey 2022; Older Persons Survey 2023, Türkiye Older Persons Profile Survey 2023, which covers persons aged 50 years or older. Couples are cohabiting wife–husband pairs, both aged 18 years or older, with plausible self-reported height and weight and a household income value.", "In SILC 2025, both spouses reported a civil marriage in 98.0% of the weighted couples.", "Continuous variables are weighted mean ± weighted standard deviation; categorical variables are weighted percentages; no value of the variables shown is missing in the couples of the table; couples, n, is unweighted.", "Age in SILC 2025 is age at the end of the income reference year; in Health Survey 2022 and Older Persons Survey 2023 it is age at the time of the survey.", "Body mass index (BMI) is computed from self-reported height and weight; obesity is BMI ≥ 30 kg/m².", "In SILC 2025 the person who answered the height, weight, and reported food consumption frequency items for each spouse is not recorded.", "Weights: household weight in SILC 2025 and Older Persons Survey 2023; mean of the two spouses' person weights in Health Survey 2022.", "Meal-affordability deprivation: a single household-level marker; the household cannot afford a meal with meat, chicken, or fish, or a vegetarian equivalent, every second day.", "Working status, labor income, and the response scales of the reported food consumption frequency items come from survey-specific questions and are not directly comparable across surveys. Labor income (wages, salary, daily earnings, or self-employment income) was collected in SILC 2025 only.", "Meat, chicken, or fish less than once a week was asked in SILC 2025 only; vegetarian or vegan answers are excluded from its denominator. Fruit and vegetable or salad every day were asked in SILC 2025 and Health Survey 2022. Interview answered by the person themselves is recorded in Older Persons Survey 2023 only.", "–, not measured in the survey."],
+  "csv": "Results/Tables/Table1.csv"
+}
