@@ -1,0 +1,298 @@
+survey,income_rank,fitted_difference_wife_minus_husband_kg_m2,pointwise_boot_lower,pointwise_boot_upper,interval_type,n_couples,B
+SILC 2025,0.01,0.822136301300002,0.393524230682236,1.25046288775627,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.02,0.830748323591913,0.434100366247968,1.22484170270833,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.03,0.839244478543864,0.473178213743194,1.20813606981396,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.04,0.847566832485874,0.507278547920858,1.18570251175589,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.05,0.855657451747963,0.538957846885337,1.16097635815551,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.06,0.863458402660151,0.573656918670806,1.14361624930013,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.07,0.870911751552458,0.605724081462226,1.12666521008924,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.08,0.877959564754903,0.636334789202459,1.1186929968442,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.09,0.884543908597507,0.658957145142964,1.104978954497,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.1,0.890606849410289,0.676543905281181,1.09657395916691,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.11,0.89609045352327,0.693504358151517,1.09243997297494,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.12,0.900936787266468,0.705267955776117,1.10068734239092,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.13,0.905087916969903,0.709540751607246,1.1029613833891,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.14,0.908485908963596,0.713717119396334,1.10254004368894,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.15,0.911072829577567,0.716834091280276,1.11130213207926,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.16,0.912790745141834,0.712924618477758,1.11559043985031,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.17,0.913581721986419,0.711462338155092,1.12372236909882,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.18,0.91338782644134,0.70730904017112,1.12730573392936,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.19,0.912151124836618,0.698004774436982,1.1280890292692,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.2,0.909813683502271,0.690293834688129,1.13130834459898,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.21,0.906317568768321,0.685404840542574,1.12945130429301,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.22,0.901608198047094,0.675404409753878,1.12471135897644,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.23,0.895686461158339,0.671811087412055,1.11612783840452,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.24,0.888598852394762,0.667516993021407,1.10458385287773,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.25,0.880393219776225,0.662038287649414,1.09389394392291,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.26,0.871117411322595,0.654955253456005,1.0823332661518,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.27,0.860819275053735,0.647064266288383,1.06749862729776,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.28,0.849546658989508,0.642590999949746,1.04864803479,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.29,0.837347411149781,0.633243792040811,1.03449038288272,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.3,0.824269379554416,0.624681189598384,1.01782981641447,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.31,0.810360412223279,0.616355967462099,0.998564769733913,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.32,0.795668357176232,0.602881791536661,0.983943625251409,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.33,0.780241062433141,0.594840646293523,0.964331234882417,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.34,0.76412637601387,0.576199897420733,0.944348152755503,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.35,0.747372145938283,0.56045348637508,0.930776565717752,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.36,0.730026220226244,0.544077775019239,0.91274290503622,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.37,0.712136446897618,0.528942586844645,0.893690164926797,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.38,0.693750673972269,0.506595412192432,0.879055911777316,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.39,0.674916749470061,0.481464203631428,0.865420185125918,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.4,0.655682521410858,0.455543819947233,0.851041825064899,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.41,0.636095837814525,0.428343392066057,0.838714170578245,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.42,0.616204546700926,0.408315624443621,0.823535356057581,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.43,0.596056496089925,0.385718344787006,0.808234070910782,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.44,0.575699534001386,0.3573760559628,0.793860465740416,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.45,0.555181508455174,0.33745589644076,0.78119736552896,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.46,0.534550267471153,0.313479103002885,0.7638260233973,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.47,0.513837144126135,0.290550375313341,0.744829745425318,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.48,0.492983989687801,0.269132646146172,0.723316161976099,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.49,0.471902490234949,0.248202107512725,0.704231485618633,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.5,0.450504308757031,0.22562207825404,0.677413613408821,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.51,0.428701108243497,0.208442784082298,0.651030147299689,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.52,0.406404551683799,0.191401688248482,0.62525648769589,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.53,0.383526302067387,0.172490921336966,0.598138633269357,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.54,0.359978022383713,0.159736504482607,0.570537210574343,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.55,0.335671375622228,0.141149918748091,0.540839801861547,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.56,0.310518024772382,0.123270237087385,0.508227221098781,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.57,0.284429632823627,0.0993707907888881,0.473566932312218,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.58,0.257317862765414,0.0739444234900147,0.439079238975842,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.59,0.229094377587194,0.051812632616849,0.407431423874327,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.6,0.199670840278417,0.0226759724381256,0.37672112859585,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.61,0.168958913828536,-0.00806371687547458,0.343573782631786,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.62,0.136870261227001,-0.0404617905763465,0.310599291283006,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.63,0.103316545463262,-0.0728011597001724,0.27950121626014,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.64,0.0682094295267726,-0.1090637816669,0.24647726813067,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.65,0.0314605764069818,-0.148345295580961,0.214169689687807,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.66,-0.00701835090665847,-0.188727492896446,0.183492617861959,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.67,-0.0473156894246975,-0.234148583726791,0.151300352138907,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.68,-0.089519776157684,-0.279912397547598,0.110399446560472,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.69,-0.133718948116166,-0.331106551000128,0.0724402235053727,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.7,-0.180001542310695,-0.379571113341068,0.03178924023611,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.71,-0.228455895751818,-0.431454572199072,-0.0116922891665517,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.72,-0.279170345450084,-0.483950620122243,-0.0611543899520203,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.73,-0.332231309925557,-0.53817180877904,-0.114469658092326,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.74,-0.38765190194537,-0.593301754195368,-0.171464487953456,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.75,-0.445350738942896,-0.647011374731096,-0.231999252610676,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.76,-0.505240196111301,-0.70284221350486,-0.291029693994932,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.77,-0.567232648643748,-0.766273844361603,-0.353286411886004,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.78,-0.631240471733403,-0.827080872026151,-0.419915828559723,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.79,-0.697176040573431,-0.891417574009737,-0.491949379674136,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.8,-0.764951730356996,-0.95361817900911,-0.562796319679398,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.81,-0.834479916277262,-1.0220403846467,-0.636513265478946,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.82,-0.905672973527396,-1.08716129145717,-0.715780580516912,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.83,-0.978443277300563,-1.15674704361064,-0.789103722202956,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.84,-1.05270320278993,-1.22789273681629,-0.868889490924074,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.85,-1.12836512518865,-1.29886823980789,-0.949818453650844,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.86,-1.20534141968991,-1.37679955764856,-1.02783488271562,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.87,-1.28354446148685,-1.45875293088967,-1.10662160013543,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.88,-1.36288662577265,-1.54300658177755,-1.18334654632592,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.89,-1.44328028774047,-1.63022081362267,-1.25944719013538,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.9,-1.52463782258348,-1.72138990671333,-1.33055135028258,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.91,-1.60687160549484,-1.81426877907031,-1.39968590925585,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.92,-1.68989401166772,-1.90560646251053,-1.46839155126766,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.93,-1.77361741629527,-2.00851790908573,-1.53909890916031,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.94,-1.85795419457067,-2.10597297882363,-1.61132976979596,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.95,-1.94281672168709,-2.20489057960358,-1.67998975319937,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.96,-2.02811737283768,-2.30860633017461,-1.74767189334121,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.97,-2.1137685232156,-2.41472111868308,-1.81056661354353,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.98,-2.19968254801404,-2.51836970687761,-1.8764772444411,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+SILC 2025,0.99,-2.28577182242614,-2.6270210545881,-1.94209357509903,"95% bootstrap interval, region-stratified household bootstrap",19647,2000
+Health Survey 2022,0.01,1.1363216162075,0.533754275146518,1.73112850440407,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.02,1.11804558546015,0.548125755962756,1.68359019756493,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.03,1.09982052206068,0.562351673827828,1.63936974327101,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.04,1.08167190968305,0.576413036698641,1.57876891962972,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.05,1.06362523200119,0.592521139377148,1.52336989297045,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.06,1.04570597268905,0.609312269064848,1.4782904461669,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.07,1.02793961542058,0.616785086506397,1.43197280062414,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.08,1.01035164386972,0.630439747532336,1.38583215450229,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.09,0.99296754171041,0.634966483177001,1.34498820372663,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.1,0.975812792616598,0.630226018961674,1.30658301414595,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.11,0.958912880262227,0.635304868751228,1.27807284129998,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.12,0.942293288321242,0.635574463188602,1.25230539046475,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.13,0.925979500467587,0.630473922863398,1.22760473302702,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.14,0.909997000375205,0.619629838749247,1.20665031907366,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.15,0.894371271718041,0.609085321860728,1.18430865951044,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.16,0.87912779817004,0.603299774269334,1.16302661400678,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.17,0.864292063405145,0.588865769323172,1.15416451277196,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.18,0.849889551097301,0.572037238117746,1.14816688965814,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.19,0.835945744920451,0.552901208582738,1.13447216436381,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.2,0.82248612854854,0.53508017083365,1.12415674835291,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.21,0.809536185655512,0.511406435595036,1.11632006115309,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.22,0.797121399915311,0.497866905929706,1.107509667453,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.23,0.785267255001881,0.485864566298426,1.0973256728138,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.24,0.773999234589167,0.470542123802753,1.09062440918108,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.25,0.763342822351111,0.453743265423799,1.08148415072598,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.26,0.75332350196166,0.441899256747756,1.07601091020055,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.27,0.743966757094756,0.430031594527741,1.06557964103847,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.28,0.735295864483119,0.424931234748217,1.05289026972161,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.29,0.727296805815247,0.423542096376896,1.03904870368523,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.3,0.719924497694717,0.422254665373779,1.02605264838584,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.31,0.71313290883873,0.422205560796803,1.01071873547031,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.32,0.706876007964489,0.422892770641403,0.995769507830732,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.33,0.701107763789196,0.422875116998253,0.985853529653166,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.34,0.695782145030054,0.423661693609841,0.968343190680514,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.35,0.690853120404266,0.428613616954177,0.955828976532178,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.36,0.686274658629033,0.424592664535659,0.944456914466237,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.37,0.682000728421558,0.427389998315988,0.937517001889407,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.38,0.677985298499044,0.430503808113903,0.932156368003487,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.39,0.674182337578692,0.428553128382902,0.930930783476487,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.4,0.670545814377707,0.420373813502195,0.933799800041905,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.41,0.667029697613288,0.412018347299841,0.933054715820876,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.42,0.663587956002641,0.401872457409843,0.93311452312226,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.43,0.660174558262966,0.387624379676613,0.939590257803289,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.44,0.656743473111466,0.37581908927403,0.946151100073717,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.45,0.653248669265344,0.369070048185915,0.950100209033361,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.46,0.649644115441802,0.359971303897864,0.955687901735902,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.47,0.645883780358042,0.349112799536173,0.960242437563407,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.48,0.641921632731268,0.339177425304477,0.964334174422944,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.49,0.637711641278681,0.327767545870605,0.967127646510495,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.5,0.633207774717484,0.316377595206018,0.962630443187409,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.51,0.628364001764879,0.306481061522325,0.955814187517292,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.52,0.623127290071134,0.305520454600619,0.947765489717336,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.53,0.617368903009187,0.301120275515387,0.942510628660178,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.54,0.610913832269072,0.294179791475264,0.927984730696083,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.55,0.603586405994196,0.291659617143533,0.919869442439845,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.56,0.595210952327963,0.288604745520489,0.902695254571568,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.57,0.585611799413782,0.285055377316574,0.881492053528055,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.58,0.574613275395056,0.28417742274299,0.866935665340612,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.59,0.562039708415194,0.276932142864923,0.846918751335938,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.6,0.5477154266176,0.267407221720286,0.827145574972603,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.61,0.531464758145682,0.255325370169401,0.805591806012485,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.62,0.513112031142844,0.243237176035747,0.789072211387848,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.63,0.492481573752494,0.229572384444708,0.762528875113267,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.64,0.469397714118038,0.207969405307552,0.736860225985153,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.65,0.443684780382881,0.179300494159177,0.706702768708012,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.66,0.41516710069043,0.151554116797157,0.673882652723137,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.67,0.383669003184091,0.117077139513483,0.64602162099913,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.68,0.349014816007269,0.079554668185006,0.613420450219465,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.69,0.311028867303373,0.0370529760838471,0.584478858392075,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.7,0.269535485215807,-0.0132006016425141,0.548942316790246,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.71,0.224358997887977,-0.0702083100115557,0.514258016181081,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.72,0.17532373346329,-0.124418873865181,0.471954878040809,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.73,0.122254020085152,-0.178449963772899,0.42378680202237,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.74,0.0649741858969688,-0.23408670215712,0.375483032787075,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.75,0.00330855904214672,-0.300448428103375,0.311762965044511,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.76,-0.062918532335908,-0.373351990053104,0.245439719332433,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.77,-0.1338821295749,-0.444617358152297,0.170725522242984,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.78,-0.209644768625765,-0.521684710960654,0.0942751377582908,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.79,-0.29002764508986,-0.600437347080754,0.0130896699265935,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.8,-0.374820748175674,-0.683005075234287,-0.0758223159586344,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.81,-0.463814067091698,-0.768514029464925,-0.170797118601624,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.82,-0.55679759104642,-0.852853088429065,-0.269247136966468,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.83,-0.653561309248332,-0.94451726385657,-0.373253493408808,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.84,-0.753895210905921,-1.03825449061603,-0.48063585155104,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.85,-0.857589285227678,-1.12838192237557,-0.595768540144697,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.86,-0.964433521422091,-1.22870093267957,-0.712408564022774,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.87,-1.07421790869765,-1.33461090829232,-0.818967471501277,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.88,-1.18673243626285,-1.44259214625846,-0.930832450002073,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.89,-1.30176709332617,-1.56387489512255,-1.03399619942572,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.9,-1.41911186909611,-1.68856301206911,-1.14563369441829,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.91,-1.53855675278115,-1.81565074805409,-1.25196266588401,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.92,-1.65989173358979,-1.95061923262265,-1.35183460465356,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.93,-1.78290680073051,-2.08790218188184,-1.46365681822317,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.94,-1.9073919434118,-2.23298805391991,-1.5699003562534,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.95,-2.03313715084215,-2.38069779220067,-1.66886985971392,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.96,-2.15993241223006,-2.5427619319206,-1.76924480238858,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.97,-2.28756771678401,-2.70677607037929,-1.86477659787126,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.98,-2.41583305371249,-2.86923454114699,-1.96039438069603,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Health Survey 2022,0.99,-2.54451841222399,-3.03152242191997,-2.05490691512141,"95% bootstrap interval, region-stratified household bootstrap",7037,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.01,2.11435193648844,1.52580190953121,2.66970359615383,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.02,2.11923909882564,1.57101716041639,2.63690810076162,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.03,2.12404152265378,1.6152651182257,2.60541372980638,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.04,2.12871683871834,1.66098208197351,2.57780093624724,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.05,2.1332226777648,1.70414128705114,2.54949621875401,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.06,2.13751667053863,1.74780126408662,2.52793422724391,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.07,2.14155644778529,1.77668570787296,2.49972726362767,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.08,2.14529964025027,1.81107565082206,2.48734350089463,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.09,2.14870387867904,1.83144804152946,2.47109590389552,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.1,2.15172679381707,1.85605551904281,2.45451059861537,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.11,2.15432601640983,1.87392126882686,2.43776143923128,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.12,2.1564591772028,1.88217381320869,2.42696247274853,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.13,2.15808390694145,1.89036533453098,2.42422363402644,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.14,2.15915783637126,1.89875208340771,2.42516874452164,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.15,2.15963859623769,1.90321019133563,2.4248907463269,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.16,2.15948381728623,1.90079720516777,2.42946103315882,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.17,2.15865113026234,1.89253302548138,2.43405000566995,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.18,2.1570981659115,1.8875348333549,2.43803412876228,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.19,2.15478255497919,1.8763017505035,2.44257569169536,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.2,2.15166192821086,1.86625452992896,2.44375020262058,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.21,2.14769391635201,1.85892977641551,2.44078752559487,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.22,2.1428361501481,1.84820776533396,2.44006091307764,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.23,2.13704626034461,1.8408615873204,2.43904341176993,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.24,2.13028317081933,1.83307960031488,2.43485433014162,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.25,2.12255782105718,1.8279633854934,2.42368121796952,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.26,2.11394974791629,1.82301919875818,2.41306770814112,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.27,2.10454317754528,1.81628205578305,2.3978687553621,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.28,2.09442233609277,1.81222658620987,2.38198792247917,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.29,2.08367144970737,1.80904803477913,2.36500592343455,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.3,2.07237474453769,1.80238691883262,2.34939052605753,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.31,2.06061644673235,1.79589686586762,2.33148966371204,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.32,2.04848078243996,1.79595326458657,2.3142943367999,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.33,2.03605197780914,1.78751058448332,2.2946710659933,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.34,2.02341425898851,1.77949445726231,2.27688644718891,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.35,2.01065185212667,1.77199886590404,2.25696250656104,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.36,1.99784898337224,1.76502197996933,2.24341419403565,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.37,1.98508987887384,1.75589791414289,2.22684736897509,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.38,1.97245876478008,1.74253391262399,2.21524048318695,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.39,1.96003986723958,1.7267187281793,2.20384918248468,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.4,1.94791741240095,1.71086252089121,2.19937928113078,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.41,1.9361756264128,1.69399062648527,2.18727548400803,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.42,1.92489873542375,1.67843241293702,2.17582501839508,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.43,1.91417096558242,1.66039296877701,2.17017285516929,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.44,1.90407654303742,1.64420694329455,2.15785078156967,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.45,1.89469969393736,1.6284328220649,2.15802344723827,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.46,1.88612464443086,1.61571283723339,2.148954088212,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.47,1.87843562066653,1.60343899425922,2.1486493375319,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.48,1.87171684879299,1.59358501477429,2.14472044096994,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.49,1.8660430492588,1.58637874367188,2.14154462575302,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.5,1.86132740485318,1.58241355543763,2.13256224691544,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.51,1.85734806895038,1.58274333497542,2.12772845004881,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.52,1.85387904432738,1.58265718766569,2.12056416355811,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.53,1.85069433376117,1.58137099268882,2.11076057744342,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.54,1.84756794002871,1.58879508035789,2.10505234710485,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.55,1.84427386590698,1.58783283392344,2.09839546083468,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.56,1.84058611417296,1.59120433103846,2.0847898283852,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.57,1.83627868760364,1.5906549494628,2.07019053531673,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.58,1.83112558897597,1.59035143905718,2.05760148559618,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.59,1.82490082106695,1.59189617908118,2.04821060644297,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.6,1.81737838665355,1.58867313423163,2.04108505098633,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.61,1.80833228851275,1.58085705745443,2.02657753637501,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.62,1.79753652942152,1.57150229393959,2.01438469729402,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.63,1.78476511215684,1.55697103168571,2.0035988963528,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.64,1.76979203949569,1.54055122018948,1.98894481442178,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.65,1.75239131421505,1.51923062551655,1.97206367364427,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.66,1.73233693909189,1.49137959320397,1.95734225875683,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.67,1.70940291690319,1.46600384537789,1.93883653217914,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.68,1.68336325042593,1.43461486944418,1.91730205461482,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.69,1.65399194243708,1.40064583451599,1.89559513204307,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.7,1.62106299571362,1.36550484940318,1.87020920517895,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.71,1.58435041303253,1.32698288593495,1.8399380277275,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.72,1.54362819717079,1.28521703240138,1.80523216943281,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.73,1.49867035090537,1.23713418835296,1.76763362827933,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.74,1.44925109161992,1.18579973443228,1.71975095022031,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.75,1.39524542917231,1.13067371146546,1.66561231040647,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.76,1.33678960341225,1.07380641969568,1.60522332471512,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.77,1.27406162087224,1.01248843637586,1.53840993470768,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.78,1.20723948808477,0.947980632749901,1.46836464835728,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.79,1.13650121158234,0.880506091287068,1.39511709730853,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.8,1.06202479789746,0.81218534152356,1.31703648949141,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.81,0.983988253562618,0.73835925634887,1.23722919722544,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.82,0.902569585110312,0.662103389675474,1.14917772943208,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.83,0.817946799073041,0.583318338153445,1.06262336665979,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.84,0.730297901983303,0.499460486812763,0.967975527742165,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.85,0.639800900373597,0.410200722702228,0.874738570322581,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.86,0.54663380077642,0.317249106267034,0.785910965541362,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.87,0.450974609724271,0.223065531550085,0.688826695621813,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.88,0.353001333749646,0.118010954151543,0.595744288062291,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.89,0.252891979385046,0.00337898779322931,0.501901379558067,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.9,0.150824553162967,-0.109023785343451,0.403678804427418,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.91,0.0469770616159082,-0.224929626622183,0.308826894818231,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.92,-0.0584724887236327,-0.344924238345778,0.219390049249766,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.93,-0.165346091323158,-0.474454640300765,0.131509672436854,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.94,-0.27346573965017,-0.603324837460604,0.038962018180471,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.95,-0.382653427172169,-0.734309684478305,-0.0395409052475832,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.96,-0.49273114735666,-0.873351904994737,-0.124770921214076,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.97,-0.603520893671142,-1.00994242073505,-0.213513987502657,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.98,-0.714844659583119,-1.14713934114786,-0.295469252421492,"95% bootstrap interval, region-stratified household bootstrap",9663,2000
+Older Persons Survey 2023 (both spouses aged 50+),0.99,-0.826524438560091,-1.2859284953438,-0.380587174004651,"95% bootstrap interval, region-stratified household bootstrap",9663,2000

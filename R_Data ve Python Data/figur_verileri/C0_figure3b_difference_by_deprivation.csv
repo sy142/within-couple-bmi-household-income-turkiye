@@ -1,0 +1,10 @@
+indicator,group,difference_percentage_points,ci_low,ci_high,ci_type,n_couples
+Fruit every day,All couples,1.96762038589585,1.37609111355435,2.55914965823735,"95% CI, household-clustered",19647
+Fruit every day,Not deprived,2.1797249506515,1.41095724964111,2.94849265166188,"95% CI, household-clustered",12811
+Fruit every day,Deprived,1.52384308042072,0.652953020717481,2.39473314012397,"95% CI, household-clustered",6836
+"Meat, chicken, or fish less than once a week",All couples,0.27071786299545,-0.0673781824778003,0.608813908468701,"95% CI, household-clustered",19576
+"Meat, chicken, or fish less than once a week",Not deprived,0.174705369093623,-0.234522596476222,0.583933334663468,"95% CI, household-clustered",12772
+"Meat, chicken, or fish less than once a week",Deprived,0.471815786557093,-0.12798026965279,1.07161184276698,"95% CI, household-clustered",6804
+Vegetables or salad every day,All couples,2.81264080905049,2.26822758831301,3.35705402978797,"95% CI, household-clustered",19647
+Vegetables or salad every day,Not deprived,3.53730099644274,2.83658534682102,4.23801664606447,"95% CI, household-clustered",12811
+Vegetables or salad every day,Deprived,1.29646530515909,0.470831076180805,2.12209953413738,"95% CI, household-clustered",6836

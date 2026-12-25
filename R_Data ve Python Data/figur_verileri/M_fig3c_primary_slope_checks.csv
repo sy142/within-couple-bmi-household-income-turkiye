@@ -1,0 +1,8 @@
+order,check,survey,beta,se,ci_lower,ci_upper,interval_type,unit,n_couples,n_households,min_detectable_diff
+1,Primary model (SILC 2025),SILC 2025,-2.92119584563412,0.168712070394279,-3.2518715036069,-2.59052018766133,"95% CI, household-clustered",kg/m²,19647,19204,0.472393797103981
+2,"Older Persons Survey 2023, all couples",Older Persons Survey 2023,-2.09354744306813,0.233935743193082,-2.55206149972657,-1.63503338640969,"95% CI, household-clustered",kg/m²,9663,9639,0.655020080940628
+3,"Older Persons Survey 2023, both spouses answered for themselves",Older Persons Survey 2023,-2.27116929466554,0.251822607197997,-2.76474160477362,-1.77759698455747,"95% CI, household-clustered",kg/m²,7947,,0.705103300154391
+4,Couples with a weight ending in 0 or 5 excluded,SILC 2025,-2.80115662443873,0.340541818302332,-3.46861858831131,-2.13369466056616,"95% CI, household-clustered",kg/m²,4317,,0.953517091246531
+5,Husband not working (indirect check),SILC 2025,-2.24422615562515,0.34940343633855,-2.92905689084871,-1.55939542040159,"95% CI, household-clustered",kg/m²,6299,6247,0.978329621747941
+6,Identical answers on all three food items excluded (indirect check),SILC 2025,-3.43066410981106,0.338290315513694,-4.0937131282179,-2.76761509140422,"95% CI, household-clustered",kg/m²,5292,5228,0.947212883438344
+7,Households with an infant excluded,SILC 2025,-2.88527185441939,0.174646414178342,-3.22757882620894,-2.54296488262984,"95% CI, household-clustered",kg/m²,18595,18231,0.489009959699358

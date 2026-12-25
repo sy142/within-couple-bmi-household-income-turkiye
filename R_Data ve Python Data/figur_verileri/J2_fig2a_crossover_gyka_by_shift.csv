@@ -1,0 +1,7 @@
+survey,shift_kg_m2,crossover_income_rank,status,boot_lower,boot_upper,boot_lower_text,boot_upper_text,share_replicates_without_crossover,share_replicates_positive_throughout,share_replicates_not_positive,share_replicates_upward_only,share_replicates_multiple_sign_changes,B,B_in_percentiles,interval_type,n_couples
+SILC 2025,0,0.658210113211454,crossover,0.607422738192259,0.707226183462629,0.607,0.707,0,0,0,0,0,2000,2000,"95% bootstrap interval, region-stratified household bootstrap",19647
+SILC 2025,0.4,0.742173150683435,crossover,0.703948802247795,0.776982384349507,0.704,0.777,0,0,0,0,0,2000,2000,"95% bootstrap interval, region-stratified household bootstrap",19647
+SILC 2025,0.75,0.797816453200188,crossover,0.767356116515131,0.824570597713446,0.767,0.825,0,0,0,0,0,2000,2000,"95% bootstrap interval, region-stratified household bootstrap",19647
+SILC 2025,1,0.832923096601192,crossover,0.806966999307056,0.856620103838911,0.807,0.857,0,0,0,0,0,2000,2000,"95% bootstrap interval, region-stratified household bootstrap",19647
+SILC 2025,1.5,0.896983497093647,crossover,0.874546378963962,0.924609121359238,0.875,0.925,0,0,0,0,0,2000,2000,"95% bootstrap interval, region-stratified household bootstrap",19647
+SILC 2025,2,0.956708771703804,crossover,0.92913528539041,0.999204991255034,0.929,0.999,0.024,0.024,0,0,0,2000,2000,"95% bootstrap interval, region-stratified household bootstrap",19647
