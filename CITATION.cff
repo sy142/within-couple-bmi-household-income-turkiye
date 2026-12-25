@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code or these outputs, please cite them as below."
+type: software
+title: "Body mass index of wives and husbands across household income in Türkiye: analysis code and aggregated outputs"
+version: "1.0.0"
+date-released: "2026-12-24"
+license: MIT
+authors:
+  - family-names: "Yılmaz"
+    given-names: "Salim"
+    affiliation: "Acibadem Mehmet Ali Aydinlar University"
+    orcid: "https://orcid.org/0000-0003-2405-5084"
+  - family-names: "Günal"
+    given-names: "Ahmet Murat"
+    affiliation: "Haliç University"
+    orcid: "https://orcid.org/0000-0001-9109-1080"
+abstract: >-
+  R and Python code and aggregated outputs (tables, figures, figure data, and the file of reported numbers)
+  of a cross-sectional analysis of the within-couple difference in self-reported body mass index of wives
+  and husbands across household income rank in national household surveys of Türkiye. The TurkStat
+  microdata are not included.
+keywords:
+  - body mass index
+  - obesity
+  - couples
+  - spouses
+  - household income
+  - income rank
+  - socioeconomic gradient
+  - household surveys
+  - Türkiye
+  - reproducible analysis

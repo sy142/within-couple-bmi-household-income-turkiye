@@ -1,0 +1,362 @@
+derived_variable	source_variables	coding	survey	description
+anket	none	constant: GYKA 2025 (internal short name of SILC 2025)	SILC 2025 (couples)	Survey name
+hane	hane_kimlik	year × 100,000 + BULTEN, written as text	SILC 2025 (couples)	Household identifier (text)
+cift	none	1, 2, ...	SILC 2025 (couples)	Couple sequence number (ordered by household and the wife's identifier)
+w	HB040	value as recorded	SILC 2025 (couples)	Couple weight: household weight
+katman	HB031	26 region codes	SILC 2025 (couples)	Bootstrap stratum: NUTS-2 region
+ibbs1	HB030	TR1 ... TRC	SILC 2025 (couples)	NUTS-1 region
+ibbs2	HB031	TR10 ... TRC3	SILC 2025 (couples)	NUTS-2 region
+iki_gorusme	f_kayit	f_kayit = 1 in both spouses → 1	SILC 2025 (couples)	Both spouses have an individual interview
+yas18	FK070	FK070 ≥ 18 in both spouses → 1 (FK070 is not the age on the interview day)	SILC 2025 (couples)	Both spouses aged 18 years or older, by age on 31 December of the income year (2024)
+akla_yatkin	k_akla_yatkin, e_akla_yatkin	1 in both → 1	SILC 2025 (couples)	Height and weight plausible in both spouses
+gelir_dolu	esdeger_gelir	1 if non-missing	SILC 2025 (couples)	Equivalized income non-missing
+analiz	iki_gorusme, yas18, akla_yatkin, gelir_dolu	product of the four flags	SILC 2025 (couples)	Analysis sample
+k_fert	fert_kimlik	year × 10,000,000 + FERT_ID	SILC 2025 (couples)	Wife: person identifier
+k_yas	FK070	value as recorded	SILC 2025 (couples)	Wife: age (on 31 December of the income year)
+k_boy_cm	MODUL1_F_5	missing if there is no individual interview	SILC 2025 (couples)	Wife: self-reported height (cm), including implausible values
+k_kilo_kg	MODUL1_F_4	missing if there is no individual interview	SILC 2025 (couples)	Wife: self-reported weight (kg), including implausible values
+k_akla_yatkin	MODUL1_F_4, MODUL1_F_5	1: height 120–220 cm, BMI 12–60 kg/m², and weight (kg) < height (cm); 0: otherwise or if missing (bki_supheli rule)	SILC 2025 (couples)	Wife: plausible height and weight
+k_bki	MODUL1_F_4, MODUL1_F_5	weight / (height/100)²; missing if not plausible	SILC 2025 (couples)	Wife: BMI (kg/m²)
+k_obez	bki	1: BMI ≥ 30; 0: BMI < 30; missing if BMI is missing	SILC 2025 (couples)	Wife: with obesity (BMI ≥ 30 kg/m²)
+k_fazla	bki	1: BMI ≥ 25; 0: BMI < 25	SILC 2025 (couples)	Wife: with overweight (BMI ≥ 25 kg/m², includes obesity)
+k_zayif	bki	1: BMI < 18.5; 0: BMI ≥ 18.5	SILC 2025 (couples)	Wife: with underweight (BMI < 18.5 kg/m²; descriptive only)
+k_egitim4	FE030	0, 1, 2 → 1 primary school or less; 3, 4 → 2 lower secondary; 5, 6 → 3 upper secondary; 7, 8, 9, 10 → 4 higher education	SILC 2025 (couples)	Wife: schooling, four levels
+k_calisiyor	FI010	1–4 → 1; 5–10 → 0	SILC 2025 (couples)	Wife: currently working
+k_efor3	FI010, MODUL1_F_6	not working → 1; working and MODUL1_F_6 = 1 (mostly sitting) or 2 (mostly standing) → 2 sitting or standing; working and MODUL1_F_6 = 3 (walking or moderate physical effort) or 4 (heavy work) → 3 physically active; missing if working and MODUL1_F_6 is missing. The three levels agree with the categories of the EHIS question on physical effort at work (sitting or standing; walking or moderate effort; heavy work) and with the 'sitting or standing' option in Health Survey 2022 and Older Persons Survey 2023	SILC 2025 (couples)	Wife: physical effort at work, three levels
+k_boszaman_hic	MODUL1_F_7	6 → 1; 11, 12, 13, 14, 15 → 0	SILC 2025 (couples)	Wife: no physical activity in leisure time
+k_tutun_gunluk	MODUL1_F_10	1 → 1; 2, 3, 5, 6 → 0	SILC 2025 (couples)	Wife: daily use of tobacco or related products
+k_kilo_yuvarlak	MODUL1_F_4	1 if a whole number divisible by 5	SILC 2025 (couples)	Wife: self-reported weight ends in 0 or 5
+k_boy_yuvarlak	MODUL1_F_5	1 if a whole number divisible by 5	SILC 2025 (couples)	Wife: self-reported height ends in 0 or 5
+k_emek	FG010, FG020, FG030, FG040	sum, missing values counted as 0; missing if there is no individual interview	SILC 2025 (couples)	Wife: annual labor income (TL, income year)
+k_emek_var	emek	emek > 0 → 1; otherwise 0	SILC 2025 (couples)	Wife: labor income present
+k_et_sik	MODUL2_F_5	19 → 0 never (vegetarian or vegan); 15 → 1 less than once a week; 2 → 2 every week; 1 → 3 every day	SILC 2025 (couples)	Wife: frequency of eating meat, chicken, or fish (ordered)
+k_et_seyrek	MODUL2_F_5	15 → 1; 1, 2 → 0; 19 → missing (removed from the denominator; combined with et_hic in sensitivity analysis S11)	SILC 2025 (couples)	Wife: eats meat, chicken, or fish less than once a week
+k_et_hic	MODUL2_F_5	19 → 1; 1, 2, 15 → 0	SILC 2025 (couples)	Wife: never eats meat (vegetarian or vegan)
+k_meyve_sik	MODUL1_F_8	6 → 0 never; 15 → 1; 14 → 2; 13 → 3; 12 → 4 once a day; 11 → 5 twice a day or more	SILC 2025 (couples)	Wife: frequency of eating fruit (ordered)
+k_meyve_hergun	MODUL1_F_8	11, 12 → 1; 13, 14, 15, 6 → 0	SILC 2025 (couples)	Wife: eats fruit every day
+k_sebze_sik	MODUL1_F_9	same mapping as meyve_sik	SILC 2025 (couples)	Wife: frequency of eating vegetables or salad (ordered)
+k_sebze_hergun	MODUL1_F_9	11, 12 → 1; 13, 14, 15, 6 → 0	SILC 2025 (couples)	Wife: eats vegetables or salad every day
+k_medeni_durum	FB100	1 married, 2 never married, 3 widowed, 4 divorced	SILC 2025 (couples)	Wife: marital status
+k_resmi_nikah	FB110	1 yes, 2 no; missing if FB100 ≠ 1	SILC 2025 (couples)	Wife: answer on civil marriage
+e_fert	fert_kimlik	year × 10,000,000 + FERT_ID	SILC 2025 (couples)	Husband: person identifier
+e_yas	FK070	value as recorded	SILC 2025 (couples)	Husband: age (on 31 December of the income year)
+e_boy_cm	MODUL1_F_5	missing if there is no individual interview	SILC 2025 (couples)	Husband: self-reported height (cm), including implausible values
+e_kilo_kg	MODUL1_F_4	missing if there is no individual interview	SILC 2025 (couples)	Husband: self-reported weight (kg), including implausible values
+e_akla_yatkin	MODUL1_F_4, MODUL1_F_5	1: height 120–220 cm, BMI 12–60 kg/m², and weight (kg) < height (cm); 0: otherwise or if missing (bki_supheli rule)	SILC 2025 (couples)	Husband: plausible height and weight
+e_bki	MODUL1_F_4, MODUL1_F_5	weight / (height/100)²; missing if not plausible	SILC 2025 (couples)	Husband: BMI (kg/m²)
+e_obez	bki	1: BMI ≥ 30; 0: BMI < 30; missing if BMI is missing	SILC 2025 (couples)	Husband: with obesity (BMI ≥ 30 kg/m²)
+e_fazla	bki	1: BMI ≥ 25; 0: BMI < 25	SILC 2025 (couples)	Husband: with overweight (BMI ≥ 25 kg/m², includes obesity)
+e_zayif	bki	1: BMI < 18.5; 0: BMI ≥ 18.5	SILC 2025 (couples)	Husband: with underweight (BMI < 18.5 kg/m²; descriptive only)
+e_egitim4	FE030	0, 1, 2 → 1 primary school or less; 3, 4 → 2 lower secondary; 5, 6 → 3 upper secondary; 7, 8, 9, 10 → 4 higher education	SILC 2025 (couples)	Husband: schooling, four levels
+e_calisiyor	FI010	1–4 → 1; 5–10 → 0	SILC 2025 (couples)	Husband: currently working
+e_efor3	FI010, MODUL1_F_6	not working → 1; working and MODUL1_F_6 = 1 (mostly sitting) or 2 (mostly standing) → 2 sitting or standing; working and MODUL1_F_6 = 3 (walking or moderate physical effort) or 4 (heavy work) → 3 physically active; missing if working and MODUL1_F_6 is missing. The three levels agree with the categories of the EHIS question on physical effort at work (sitting or standing; walking or moderate effort; heavy work) and with the 'sitting or standing' option in Health Survey 2022 and Older Persons Survey 2023	SILC 2025 (couples)	Husband: physical effort at work, three levels
+e_boszaman_hic	MODUL1_F_7	6 → 1; 11, 12, 13, 14, 15 → 0	SILC 2025 (couples)	Husband: no physical activity in leisure time
+e_tutun_gunluk	MODUL1_F_10	1 → 1; 2, 3, 5, 6 → 0	SILC 2025 (couples)	Husband: daily use of tobacco or related products
+e_kilo_yuvarlak	MODUL1_F_4	1 if a whole number divisible by 5	SILC 2025 (couples)	Husband: self-reported weight ends in 0 or 5
+e_boy_yuvarlak	MODUL1_F_5	1 if a whole number divisible by 5	SILC 2025 (couples)	Husband: self-reported height ends in 0 or 5
+e_emek	FG010, FG020, FG030, FG040	sum, missing values counted as 0; missing if there is no individual interview	SILC 2025 (couples)	Husband: annual labor income (TL, income year)
+e_emek_var	emek	emek > 0 → 1; otherwise 0	SILC 2025 (couples)	Husband: labor income present
+e_et_sik	MODUL2_F_5	19 → 0 never (vegetarian or vegan); 15 → 1 less than once a week; 2 → 2 every week; 1 → 3 every day	SILC 2025 (couples)	Husband: frequency of eating meat, chicken, or fish (ordered)
+e_et_seyrek	MODUL2_F_5	15 → 1; 1, 2 → 0; 19 → missing (removed from the denominator; combined with et_hic in sensitivity analysis S11)	SILC 2025 (couples)	Husband: eats meat, chicken, or fish less than once a week
+e_et_hic	MODUL2_F_5	19 → 1; 1, 2, 15 → 0	SILC 2025 (couples)	Husband: never eats meat (vegetarian or vegan)
+e_meyve_sik	MODUL1_F_8	6 → 0 never; 15 → 1; 14 → 2; 13 → 3; 12 → 4 once a day; 11 → 5 twice a day or more	SILC 2025 (couples)	Husband: frequency of eating fruit (ordered)
+e_meyve_hergun	MODUL1_F_8	11, 12 → 1; 13, 14, 15, 6 → 0	SILC 2025 (couples)	Husband: eats fruit every day
+e_sebze_sik	MODUL1_F_9	same mapping as meyve_sik	SILC 2025 (couples)	Husband: frequency of eating vegetables or salad (ordered)
+e_sebze_hergun	MODUL1_F_9	11, 12 → 1; 13, 14, 15, 6 → 0	SILC 2025 (couples)	Husband: eats vegetables or salad every day
+e_medeni_durum	FB100	1 married, 2 never married, 3 widowed, 4 divorced	SILC 2025 (couples)	Husband: marital status
+e_resmi_nikah	FB110	1 yes, 2 no; missing if FB100 ≠ 1	SILC 2025 (couples)	Husband: answer on civil marriage
+D	k_bki, e_bki	k_bki − e_bki	SILC 2025 (couples)	Within-couple BMI difference, wife minus husband (kg/m²)
+tip	k_obez, e_obez	1 neither spouse with obesity; 2 only the wife; 3 only the husband; 4 both	SILC 2025 (couples)	Couple type
+uyumsuz	tip	tip 2 or 3 → 1; 1 or 4 → 0	SILC 2025 (couples)	Discordant couple: only one spouse with obesity
+obez_es_kadin	tip	tip 2 → 1; tip 3 → 0; missing if not discordant	SILC 2025 (couples)	Spouse with obesity is the wife (discordant couples)
+k_buyuk	D	D > 0 → 1; D ≤ 0 → 0	SILC 2025 (couples)	Wife: BMI higher than the husband's
+resmi_nikah	FB110 (both spouses)	1 in both spouses → 1; 2 in both spouses → 0; missing if the answers disagree or are missing	SILC 2025 (couples)	Civil marriage (descriptive only)
+ayni_besin3	et_sik, meyve_sik, sebze_sik	equal on all three → 1	SILC 2025 (couples)	Both spouses' ordered answers are identical on all three food items (meat, fruit, vegetables) (analysis M5)
+gelir_es	esdeger_gelir	HG110 / modified OECD scale (value as recorded in the file, verified by recalculation)	SILC 2025 (couples)	Equivalized disposable household income (annual TL, income year 2024); the unit differs by survey, and only R is compared across surveys
+kalan_gelir	HG110, k_emek, e_emek	HG110 − k_emek − e_emek	SILC 2025 (couples)	Remaining household income: HG110 minus the labor income of both spouses (TL)
+R	gelir_es, w	(weight of lower incomes + half the weight of the tied group) / total weight; missing if analiz = 0	SILC 2025 (couples)	Weighted fractional rank of equivalized income among the couples of the analysis sample, weighted by HB040
+q5	R	min(5, floor(5R) + 1)	SILC 2025 (couples)	Income quintile (descriptive only)
+q10	R	min(10, floor(10R) + 1)	SILC 2025 (couples)	Income decile (descriptive only)
+yoksun	HE090	2 → 1; 1 → 0	SILC 2025 (couples)	Meal-affordability deprivation: the household cannot afford a meal with meat, chicken, or fish every second day
+yoksul60	esdeger_gelir, FK050	< 0.6 × median → 1 (same as yoksul_60 in the file)	SILC 2025 (couples)	Income-poor household: equivalized income below 60% of the median weighted by FK050
+hane_0_17	FK070	count of household members with FK070 < 18 (FK070 is not the age on the interview day)	SILC 2025 (couples)	Number of household members younger than 18 years, by age on 31 December of the income year (2024)
+cocuk_var	hane_0_17	> 0 → 1	SILC 2025 (couples)	Household has a member younger than 18 years, by age on 31 December of the income year (2024)
+bebek_var	FK070	1 if the household has a member with FK070 ≤ 0	SILC 2025 (couples)	Household with an infant: a member born in 2024 or 2025 (aged about 0–17 months at the interview)
+hane_buyukluk	person rows	number of persons in the household	SILC 2025 (couples)	Household size
+hane_tipi	HB050	1, 21, 22, 23, 3, 4	SILC 2025 (couples)	Household type
+cekirdek	HB050	21, 22 → 1; others 0	SILC 2025 (couples)	Nuclear household (a couple alone or a couple with their children)
+anket	none	constant: GYKA 2025 (internal short name of SILC 2025)	SILC 2025 (adults)	Survey name
+hane	hane_kimlik	year × 100,000 + BULTEN, written as text	SILC 2025 (adults)	Household identifier (text)
+fert	fert_kimlik	year × 10,000,000 + FERT_ID	SILC 2025 (adults)	Person identifier
+w	FB030	value as recorded	SILC 2025 (adults)	Person weight for ages 15 years and older
+kadin	FK090	2 → 1; 1 → 0	SILC 2025 (adults)	Woman
+yas	FK070	value as recorded	SILC 2025 (adults)	Age (on 31 December of the income year)
+bki	MODUL1_F_4, MODUL1_F_5	weight / (height/100)²	SILC 2025 (adults)	BMI (kg/m²); missing if not plausible
+obez	bki	BMI ≥ 30	SILC 2025 (adults)	Obesity
+fazla	bki	BMI ≥ 25	SILC 2025 (adults)	Overweight (includes obesity)
+akla_yatkin	MODUL1_F_4, MODUL1_F_5	same rule as for couples	SILC 2025 (adults)	Plausible height and weight
+yas18	FK070	FK070 ≥ 18 → 1	SILC 2025 (adults)	Aged 18 years or older, by age on 31 December of the income year (2024)
+yas15	FK070	FK070 ≥ 15 → 1	SILC 2025 (adults)	Aged 15 years or older (analysis M6), by age on 31 December of the income year (2024)
+R	gelir_es, w	same rank definition as for couples	SILC 2025 (adults)	Weighted fractional rank of equivalized income among adults aged 18 years or older with plausible height and weight, weighted by FB030
+grup	FK240, FB100	FK240 non-missing → 1 spouse in household; FK240 missing and FB100 = 2 → 2 never married; FB100 = 3, 4 → 3 widowed or divorced; FB100 = 1 → 4 married, spouse not in household	SILC 2025 (adults)	Partnership status group
+cift_uyesi	FK240, FK090	1 if listed as wife or husband in the file ciftler_gyka2025	SILC 2025 (adults)	Member of a mutually linked wife–husband couple (regardless of the flags)
+ibbs1	HB030	TR1 ... TRC	SILC 2025 (adults)	NUTS-1 region
+katman	HB031	26 region codes	SILC 2025 (adults)	Bootstrap stratum: NUTS-2 region
+yoksun	HE090	2 → 1; 1 → 0	SILC 2025 (adults)	Meal-affordability deprivation
+gelir_es	esdeger_gelir	value as recorded	SILC 2025 (adults)	Equivalized disposable household income (annual TL, income year 2024)
+egitim4	FE030	0, 1, 2 → 1 primary school or less; 3, 4 → 2 lower secondary; 5, 6 → 3 upper secondary; 7, 8, 9, 10 → 4 higher education	SILC 2025 (adults)	Schooling, four levels
+calisiyor	FI010	1–4 → 1; 5–10 → 0	SILC 2025 (adults)	Currently working
+hane_0_17	FK070	count of household members with FK070 < 18 (FK070 is not the age on the interview day)	SILC 2025 (adults)	Number of household members younger than 18 years, by age on 31 December of the income year (2024)
+ebeveyn_hanede	FK230, FK220	FK230 or FK220 non-missing → 1; both missing → 0	SILC 2025 (adults)	Own mother or father in the household (the spouse's parents are not counted)
+anket	none	constant: GYKA 2025 (internal short name of SILC 2025)	SILC 2025 (sister–brother pairs)	Survey name
+hane	hane_kimlik	year × 100,000 + BULTEN, written as text	SILC 2025 (sister–brother pairs)	Household identifier (text)
+kiz_fert	fert_kimlik	value as recorded	SILC 2025 (sister–brother pairs)	Person identifiers of the sister and the brother
+erkek_fert	fert_kimlik	value as recorded	SILC 2025 (sister–brother pairs)	Person identifiers of the sister and the brother
+ebeveyn_turu	FK230, FK220	mother in household (FK230 non-missing) → 'anne' (mother); otherwise father in household (FK220 non-missing) → 'baba' (father)	SILC 2025 (sister–brother pairs)	Parent on whom the sibling link is based
+w	HB040	HB040 / number of analysis sister–brother pairs in the household; missing if analiz = 0	SILC 2025 (sister–brother pairs)	Sister–brother pair weight
+katman	HB031	26 region codes	SILC 2025 (sister–brother pairs)	Bootstrap stratum: NUTS-2 region
+ibbs1	HB030	TR1 ... TRC	SILC 2025 (sister–brother pairs)	NUTS-1 region
+akla_yatkin	MODUL1_F_4, MODUL1_F_5	same rule as for couples	SILC 2025 (sister–brother pairs)	Height and weight plausible in both siblings
+analiz	akla_yatkin, esdeger_gelir	plausible and income non-missing → 1	SILC 2025 (sister–brother pairs)	Analysis sample
+kiz_yas	FK070	value as recorded	SILC 2025 (sister–brother pairs)	Siblings' ages, by age on 31 December of the income year (2024) (18–34; never married, FB100 = 2)
+erkek_yas	FK070	value as recorded	SILC 2025 (sister–brother pairs)	Siblings' ages, by age on 31 December of the income year (2024) (18–34; never married, FB100 = 2)
+kiz_bki	MODUL1_F_4, MODUL1_F_5	missing if not plausible	SILC 2025 (sister–brother pairs)	Siblings' BMI
+erkek_bki	MODUL1_F_4, MODUL1_F_5	missing if not plausible	SILC 2025 (sister–brother pairs)	Siblings' BMI
+kiz_obez	kiz_bki	1: BMI ≥ 30; 0: BMI < 30; missing if BMI is missing	SILC 2025 (sister–brother pairs)	Sister with obesity
+erkek_obez	erkek_bki	1: BMI ≥ 30; 0: BMI < 30; missing if BMI is missing	SILC 2025 (sister–brother pairs)	Brother with obesity
+kiz_fazla	kiz_bki	1: BMI ≥ 25; 0: BMI < 25; missing if BMI is missing	SILC 2025 (sister–brother pairs)	Sister with overweight (includes obesity)
+erkek_fazla	erkek_bki	1: BMI ≥ 25; 0: BMI < 25; missing if BMI is missing	SILC 2025 (sister–brother pairs)	Brother with overweight (includes obesity)
+kiz_et_seyrek	MODUL2_F_5, MODUL1_F_8, MODUL1_F_9	same definitions as for couples	SILC 2025 (sister–brother pairs)	Siblings' food consumption frequency indicators
+erkek_et_seyrek	MODUL2_F_5, MODUL1_F_8, MODUL1_F_9	same definitions as for couples	SILC 2025 (sister–brother pairs)	Siblings' food consumption frequency indicators
+kiz_meyve_hergun	MODUL2_F_5, MODUL1_F_8, MODUL1_F_9	same definitions as for couples	SILC 2025 (sister–brother pairs)	Siblings' food consumption frequency indicators
+erkek_meyve_hergun	MODUL2_F_5, MODUL1_F_8, MODUL1_F_9	same definitions as for couples	SILC 2025 (sister–brother pairs)	Siblings' food consumption frequency indicators
+kiz_sebze_hergun	MODUL2_F_5, MODUL1_F_8, MODUL1_F_9	same definitions as for couples	SILC 2025 (sister–brother pairs)	Siblings' food consumption frequency indicators
+erkek_sebze_hergun	MODUL2_F_5, MODUL1_F_8, MODUL1_F_9	same definitions as for couples	SILC 2025 (sister–brother pairs)	Siblings' food consumption frequency indicators
+D	kiz_bki, erkek_bki	kiz_bki − erkek_bki	SILC 2025 (sister–brother pairs)	Sister minus brother BMI difference
+yas_farki	FK070	kiz_yas − erkek_yas	SILC 2025 (sister–brother pairs)	Sister minus brother age difference
+ort_yas	FK070	(kiz_yas + erkek_yas) / 2	SILC 2025 (sister–brother pairs)	Mean age of the two siblings
+R	gelir_es, w	same rank definition as for couples	SILC 2025 (sister–brother pairs)	Weighted fractional rank of equivalized income among the analysis sister–brother pairs, weighted by w
+yoksun	HE090	2 → 1; 1 → 0	SILC 2025 (sister–brother pairs)	Meal-affordability deprivation
+gelir_es	esdeger_gelir	value as recorded	SILC 2025 (sister–brother pairs)	Equivalized disposable household income (annual TL, income year 2024)
+anket	none	constant: TSA 2022 (internal short name of Health Survey 2022)	Health Survey 2022 (couples)	Survey name
+hane	hane	value as recorded, written as text	Health Survey 2022 (couples)	Household identifier (text)
+cift	hane, FERTNO	1, 2, ... in order of household and the wife's person number	Health Survey 2022 (couples)	Couple identifier
+k_fert	FERTNO	value as recorded	Health Survey 2022 (couples)	Wife: person sequence number
+e_fert	FERTNO	value as recorded	Health Survey 2022 (couples)	Husband: person sequence number
+w	FERTFAKTOR	(wife's FERTFAKTOR + husband's FERTFAKTOR) / 2	Health Survey 2022 (couples)	Couple weight: mean of the two spouses' person weights
+katman	IBBS1_SOZDE	pseudonymized region code, text with prefix S (S01–S12)	Health Survey 2022 (couples)	Bootstrap stratum
+ibbs1	IBBS1_SOZDE	text code with prefix S (S01–S12)	Health Survey 2022 (couples)	Pseudonymized NUTS-1 region code (12 regions, unlabeled)
+ibbs2	IBBS2_SOZDE	text code with prefix S (S01–S26)	Health Survey 2022 (couples)	Pseudonymized NUTS-2 region code (26 regions, unlabeled)
+iki_gorusme	YAS, MEDENI_DURUM	YAS ≥ 15 and MEDENI_DURUM non-missing in both → 1	Health Survey 2022 (couples)	Both spouses have the individual section for ages 15 years and older
+yas18	YAS	YAS ≥ 18 in both → 1	Health Survey 2022 (couples)	Both spouses aged 18 years or older
+akla_yatkin	BOY, KILO	height 120–220 cm, BMI 12–60 kg/m², and weight < height in both → 1	Health Survey 2022 (couples)	Height and weight plausible in both spouses
+gelir_dolu	HANE_GELIR_GRUP, YAS	income band and OECD scale non-missing → 1	Health Survey 2022 (couples)	Equivalized income could be computed
+analiz	flags	iki_gorusme × yas18 × akla_yatkin × gelir_dolu	Health Survey 2022 (couples)	Analysis sample
+k_yas	YAS	value as recorded	Health Survey 2022 (couples)	Wife: age (years)
+k_boy_cm	BOY	integer, no decimals; missing below age 15	Health Survey 2022 (couples)	Wife: self-reported height (cm), including implausible values
+k_kilo_kg	KILO	integer, no decimals; missing below age 15	Health Survey 2022 (couples)	Wife: self-reported weight (kg), including implausible values
+k_bki	BOY, KILO	weight / (height/100)²; missing if not plausible	Health Survey 2022 (couples)	Wife: BMI (kg/m²)
+k_obez	bki	1: BMI ≥ 30; 0: BMI < 30; missing if BMI is missing	Health Survey 2022 (couples)	Wife: with obesity (BMI ≥ 30 kg/m²)
+k_fazla	bki	1: BMI ≥ 25; 0: BMI < 25; missing if BMI is missing	Health Survey 2022 (couples)	Wife: with overweight (BMI ≥ 25 kg/m², includes obesity)
+k_zayif	bki	1: BMI < 18.5; 0: otherwise; missing if BMI is missing	Health Survey 2022 (couples)	Wife: with underweight (BMI < 18.5 kg/m²; descriptive only)
+k_egitim4	EGITIM	6, 1, 2 → 1 primary school or less; 31, 32, 33 → 2 lower secondary; 4 → 3 upper secondary; 511, 512, 52, 53 → 4 higher education; 99 → missing	Health Survey 2022 (couples)	Wife: schooling, four levels
+k_calisiyor	CALISMA_DURUM	11, 12, 13 → 1; 21, 22, 231, 232, 24, 25, 26 → 0	Health Survey 2022 (couples)	Wife: currently working
+k_efor3	CALISMA_DURUM, GUNLUK_FAALIYETDURUM	not working → 1; working and GUNLUK_FAALIYETDURUM = 1 (mostly sitting or standing) → 2 sitting or standing; working and 2, 3 → 3 physically active (same three levels as SILC 2025, EHIS categories). In Health Survey 2022 the question refers to daily activity rather than work and asks about standing together with sitting	Health Survey 2022 (couples)	Wife: physical effort at work, three levels
+k_boszaman_hic	SPOR_GUN	0 days → 1; 1–7 days → 0	Health Survey 2022 (couples)	Wife: no physical activity in leisure time
+k_tutun_gunluk	TUTUN_KULLANIM_DURUM	1 → 1; 2, 3, 4 → 0	Health Survey 2022 (couples)	Wife: daily tobacco use
+k_kilo_yuvarlak	KILO	last digit 0 or 5 → 1; missing if weight is missing	Health Survey 2022 (couples)	Wife: weight ends in 0 or 5
+k_boy_yuvarlak	BOY	last digit 0 or 5 → 1; missing if height is missing	Health Survey 2022 (couples)	Wife: height ends in 0 or 5
+k_meyve_sik	MEYVE_YEMESIKLIK	6 → 0 never; 5 → 1 less than once a week; 4 → 2 1–3 days a week; 3 → 3 4–6 days a week; 7 → 4 once a day or more	Health Survey 2022 (couples)	Wife: frequency of eating fruit (ordered)
+k_meyve_hergun	MEYVE_YEMESIKLIK	7 → 1; 3, 4, 5, 6 → 0	Health Survey 2022 (couples)	Wife: eats fruit every day
+k_sebze_sik	SEBZE_SALATA_YEMESIKLIK	same mapping as meyve_sik	Health Survey 2022 (couples)	Wife: frequency of eating vegetables or salad (ordered)
+k_sebze_hergun	SEBZE_SALATA_YEMESIKLIK	7 → 1; 3, 4, 5, 6 → 0	Health Survey 2022 (couples)	Wife: eats vegetables or salad every day
+k_meyve_porsiyon	MEYVE_PORSIYON	value as recorded; non-missing only for persons who eat fruit every day	Health Survey 2022 (couples)	Wife: portions of fruit per day
+k_sebze_porsiyon	SEBZE_SALATA_PORSIYON	value as recorded; non-missing only for persons who eat the item every day	Health Survey 2022 (couples)	Wife: portions of vegetables or salad per day
+k_sekerli_sik	LIMONATA_KOLA	same mapping as meyve_sik	Health Survey 2022 (couples)	Wife: frequency of drinking sugar-sweetened soft drinks (lemonade, cola) (ordered)
+k_meyvesuyu_sik	MEYVE_SEBZE_SUYU	same mapping as meyve_sik	Health Survey 2022 (couples)	Wife: frequency of drinking 100% fruit or vegetable juice (ordered)
+e_yas	YAS	value as recorded	Health Survey 2022 (couples)	Husband: age (years)
+e_boy_cm	BOY	integer, no decimals; missing below age 15	Health Survey 2022 (couples)	Husband: self-reported height (cm), including implausible values
+e_kilo_kg	KILO	integer, no decimals; missing below age 15	Health Survey 2022 (couples)	Husband: self-reported weight (kg), including implausible values
+e_bki	BOY, KILO	weight / (height/100)²; missing if not plausible	Health Survey 2022 (couples)	Husband: BMI (kg/m²)
+e_obez	bki	1: BMI ≥ 30; 0: BMI < 30; missing if BMI is missing	Health Survey 2022 (couples)	Husband: with obesity (BMI ≥ 30 kg/m²)
+e_fazla	bki	1: BMI ≥ 25; 0: BMI < 25; missing if BMI is missing	Health Survey 2022 (couples)	Husband: with overweight (BMI ≥ 25 kg/m², includes obesity)
+e_zayif	bki	1: BMI < 18.5; 0: otherwise; missing if BMI is missing	Health Survey 2022 (couples)	Husband: with underweight (BMI < 18.5 kg/m²; descriptive only)
+e_egitim4	EGITIM	6, 1, 2 → 1 primary school or less; 31, 32, 33 → 2 lower secondary; 4 → 3 upper secondary; 511, 512, 52, 53 → 4 higher education; 99 → missing	Health Survey 2022 (couples)	Husband: schooling, four levels
+e_calisiyor	CALISMA_DURUM	11, 12, 13 → 1; 21, 22, 231, 232, 24, 25, 26 → 0	Health Survey 2022 (couples)	Husband: currently working
+e_efor3	CALISMA_DURUM, GUNLUK_FAALIYETDURUM	not working → 1; working and GUNLUK_FAALIYETDURUM = 1 (mostly sitting or standing) → 2 sitting or standing; working and 2, 3 → 3 physically active (same three levels as SILC 2025, EHIS categories). In Health Survey 2022 the question refers to daily activity rather than work and asks about standing together with sitting	Health Survey 2022 (couples)	Husband: physical effort at work, three levels
+e_boszaman_hic	SPOR_GUN	0 days → 1; 1–7 days → 0	Health Survey 2022 (couples)	Husband: no physical activity in leisure time
+e_tutun_gunluk	TUTUN_KULLANIM_DURUM	1 → 1; 2, 3, 4 → 0	Health Survey 2022 (couples)	Husband: daily tobacco use
+e_kilo_yuvarlak	KILO	last digit 0 or 5 → 1; missing if weight is missing	Health Survey 2022 (couples)	Husband: weight ends in 0 or 5
+e_boy_yuvarlak	BOY	last digit 0 or 5 → 1; missing if height is missing	Health Survey 2022 (couples)	Husband: height ends in 0 or 5
+e_meyve_sik	MEYVE_YEMESIKLIK	6 → 0 never; 5 → 1 less than once a week; 4 → 2 1–3 days a week; 3 → 3 4–6 days a week; 7 → 4 once a day or more	Health Survey 2022 (couples)	Husband: frequency of eating fruit (ordered)
+e_meyve_hergun	MEYVE_YEMESIKLIK	7 → 1; 3, 4, 5, 6 → 0	Health Survey 2022 (couples)	Husband: eats fruit every day
+e_sebze_sik	SEBZE_SALATA_YEMESIKLIK	same mapping as meyve_sik	Health Survey 2022 (couples)	Husband: frequency of eating vegetables or salad (ordered)
+e_sebze_hergun	SEBZE_SALATA_YEMESIKLIK	7 → 1; 3, 4, 5, 6 → 0	Health Survey 2022 (couples)	Husband: eats vegetables or salad every day
+e_meyve_porsiyon	MEYVE_PORSIYON	value as recorded; non-missing only for persons who eat fruit every day	Health Survey 2022 (couples)	Husband: portions of fruit per day
+e_sebze_porsiyon	SEBZE_SALATA_PORSIYON	value as recorded; non-missing only for persons who eat the item every day	Health Survey 2022 (couples)	Husband: portions of vegetables or salad per day
+e_sekerli_sik	LIMONATA_KOLA	same mapping as meyve_sik	Health Survey 2022 (couples)	Husband: frequency of drinking sugar-sweetened soft drinks (lemonade, cola) (ordered)
+e_meyvesuyu_sik	MEYVE_SEBZE_SUYU	same mapping as meyve_sik	Health Survey 2022 (couples)	Husband: frequency of drinking 100% fruit or vegetable juice (ordered)
+D	k_bki, e_bki	k_bki − e_bki	Health Survey 2022 (couples)	Within-couple BMI difference, wife minus husband (kg/m²)
+tip	k_obez, e_obez	1 neither spouse with obesity; 2 only the wife; 3 only the husband; 4 both	Health Survey 2022 (couples)	Couple type
+uyumsuz	tip	tip 2 or 3 → 1	Health Survey 2022 (couples)	Only one spouse with obesity (discordant couple)
+obez_es_kadin	tip	tip 2 → 1; tip 3 → 0; missing in other couples	Health Survey 2022 (couples)	Spouse with obesity is the wife (discordant couples)
+k_buyuk	k_bki, e_bki	k_bki > e_bki → 1	Health Survey 2022 (couples)	Wife: BMI higher than the husband's
+gelir_bant	HANE_GELIR_GRUP	value as recorded (1–20)	Health Survey 2022 (couples)	Household monthly net income band (2022 TL)
+gelir_orta	HANE_GELIR_GRUP	bands 1–20; midpoint (lower + upper) / 2, in the highest band (14813+) 1.25 times the lower limit	Health Survey 2022 (couples)	Midpoint of the income band (TL)
+olcek	YAS (all persons in the household)	1 for the first member aged 14 years or older, 0.5 for each other member aged 14 years or older, 0.3 for each member younger than 14 years; from the persons present in the file	Health Survey 2022 (couples)	Modified OECD equivalence scale
+gelir_es	gelir_orta, olcek	gelir_orta / olcek	Health Survey 2022 (couples)	Equivalized household income (monthly TL, 2022, band midpoint); the unit differs by survey, and only R is compared across surveys
+R	gelir_es, w	(weight of lower incomes + half the weight of the tied group) / total weight; missing if analiz = 0	Health Survey 2022 (couples)	Weighted fractional rank of equivalized income among the couples of the analysis sample, weighted by w
+q5	R	min(5, ⌊5R⌋ + 1); quintiles are not equal in size because income is banded	Health Survey 2022 (couples)	Income quintile
+q10	R	min(10, ⌊10R⌋ + 1)	Health Survey 2022 (couples)	Income decile
+hane_0_17	YAS	count of persons in the file	Health Survey 2022 (couples)	Number of household members younger than 18 years
+hane_buyukluk	hane	number of person rows in the file	Health Survey 2022 (couples)	Household size
+fert_bosluk	FERTNO	largest FERTNO in the household > number of person rows in the file → 1	Health Survey 2022 (couples)	Gap in the person sequence numbers of the household
+anket	none	constant: TSA 2022 (internal short name of Health Survey 2022)	Health Survey 2022 (adults)	Survey name
+hane	hane	value as recorded, written as text	Health Survey 2022 (adults)	Household identifier (text)
+fert	FERTNO	value as recorded	Health Survey 2022 (adults)	Person sequence number
+w	FERTFAKTOR	value as recorded	Health Survey 2022 (adults)	Person weight
+kadin	CINSIYET	2 → 1; 1 → 0	Health Survey 2022 (adults)	Woman
+yas	YAS	value as recorded	Health Survey 2022 (adults)	Age (years)
+bki	BOY, KILO	weight / (height/100)²; missing if not plausible	Health Survey 2022 (adults)	BMI (kg/m²)
+obez	bki	1: BMI ≥ 30; missing if BMI is missing	Health Survey 2022 (adults)	Obesity
+fazla	bki	1: BMI ≥ 25; missing if BMI is missing	Health Survey 2022 (adults)	Overweight (includes obesity)
+akla_yatkin	BOY, KILO	same rule as for couples	Health Survey 2022 (adults)	Plausible height and weight
+yas18	YAS	YAS ≥ 18 → 1	Health Survey 2022 (adults)	Aged 18 years or older
+R	gelir_es, w	same rank definition as for couples	Health Survey 2022 (adults)	Weighted fractional rank of equivalized income among adults aged 18 years or older with plausible height and weight, weighted by FERTFAKTOR
+grup	FERTNO_ES, MEDENI_DURUM	FERTNO_ES non-missing and not 99 → 1 spouse in household; otherwise MEDENI_DURUM 1 → 2 never married; 3, 4 → 3 divorced or widowed; 2 → 4 married, spouse not in household	Health Survey 2022 (adults)	Partnership status group
+ibbs1	IBBS1_SOZDE	text code with prefix S (S01–S12)	Health Survey 2022 (adults)	Pseudonymized NUTS-1 region code
+katman	IBBS1_SOZDE	text code with prefix S (S01–S12)	Health Survey 2022 (adults)	Bootstrap stratum
+gelir_es	HANE_GELIR_GRUP, YAS	same definition as for couples	Health Survey 2022 (adults)	Equivalized household income (monthly TL, 2022, band midpoint)
+egitim4	EGITIM	6, 1, 2 → 1 primary school or less; 31, 32, 33 → 2 lower secondary; 4 → 3 upper secondary; 511, 512, 52, 53 → 4 higher education; 99 → missing	Health Survey 2022 (adults)	Schooling, four levels
+calisiyor	CALISMA_DURUM	11, 12, 13 → 1; 21, 22, 231, 232, 24, 25, 26 → 0	Health Survey 2022 (adults)	Currently working
+hane_0_17	YAS	count of persons in the file	Health Survey 2022 (adults)	Number of household members younger than 18 years
+ebeveyn_hanede	FERTNO_ANNE, FERTNO_BABA	FERTNO_ANNE or FERTNO_BABA non-missing and not 99 → 1; otherwise 0	Health Survey 2022 (adults)	Own mother or father in the household (the spouse's parents are not counted)
+anket	none	constant: TSA 2022 (internal short name of Health Survey 2022)	Health Survey 2022 (sister–brother pairs)	Survey name
+hane	hane	value as recorded, written as text	Health Survey 2022 (sister–brother pairs)	Household identifier (text)
+kardes	hane, FERTNO	1, 2, ... in order of household and the person numbers of the sister and the brother	Health Survey 2022 (sister–brother pairs)	Sister–brother pair identifier
+kiz_fert	FERTNO	value as recorded	Health Survey 2022 (sister–brother pairs)	Person sequence number of the sister
+erkek_fert	FERTNO	value as recorded	Health Survey 2022 (sister–brother pairs)	Person sequence number of the brother
+w	FERTFAKTOR	mean FERTFAKTOR of the two siblings / number of sister–brother pairs with analiz = 1 in the household (same divisor as SILC 2025 and Child Survey 2022); missing if analiz = 0	Health Survey 2022 (sister–brother pairs)	Sister–brother pair weight
+katman	IBBS1_SOZDE	text code with prefix S (S01–S12)	Health Survey 2022 (sister–brother pairs)	Bootstrap stratum
+ibbs1	IBBS1_SOZDE	text code with prefix S (S01–S12)	Health Survey 2022 (sister–brother pairs)	Pseudonymized NUTS-1 region code
+ebeveyn_turu	FERTNO_ANNE, FERTNO_BABA	'anne' (mother): same FERTNO_ANNE (not 99); 'baba' (father): FERTNO_ANNE = 99 and same FERTNO_BABA (not 99); same coding as SILC 2025	Health Survey 2022 (sister–brother pairs)	Parent on whom the sibling link is based
+cift_sayisi	derived	count	Health Survey 2022 (sister–brother pairs)	Number of sister–brother pairs with analiz = 1 in the household (divisor of the weight)
+akla_yatkin	BOY, KILO	same rule as for couples	Health Survey 2022 (sister–brother pairs)	Height and weight plausible in both siblings
+gelir_dolu	HANE_GELIR_GRUP, YAS	non-missing → 1	Health Survey 2022 (sister–brother pairs)	Equivalized income could be computed
+analiz	flags	akla_yatkin × gelir_dolu	Health Survey 2022 (sister–brother pairs)	Analysis sample
+kiz_yas	YAS	value as recorded (18–34)	Health Survey 2022 (sister–brother pairs)	Age of the sister
+erkek_yas	YAS	value as recorded (18–34)	Health Survey 2022 (sister–brother pairs)	Age of the brother
+kiz_bki	BOY, KILO	missing if not plausible	Health Survey 2022 (sister–brother pairs)	BMI of the sister
+erkek_bki	BOY, KILO	missing if not plausible	Health Survey 2022 (sister–brother pairs)	BMI of the brother
+D	kiz_bki, erkek_bki	kiz_bki − erkek_bki	Health Survey 2022 (sister–brother pairs)	Within-pair BMI difference, sister minus brother (kg/m²)
+yas_farki	YAS	kiz_yas − erkek_yas	Health Survey 2022 (sister–brother pairs)	Age difference, sister minus brother
+ort_yas	YAS	(kiz_yas + erkek_yas) / 2	Health Survey 2022 (sister–brother pairs)	Mean age of the two siblings
+gelir_es	HANE_GELIR_GRUP, YAS	same definition as for couples	Health Survey 2022 (sister–brother pairs)	Equivalized household income (monthly TL, 2022, band midpoint)
+R	gelir_es, w	same rank definition as for couples	Health Survey 2022 (sister–brother pairs)	Weighted fractional rank of equivalized income among the analysis sister–brother pairs, weighted by w
+anket	constant: TYPA 2023 (internal short name of Older Persons Survey 2023)		Older Persons Survey 2023 (couples)	Survey name
+kapsam	ikisi_50		Older Persons Survey 2023 (couples)	Sample scope: 'ikisi de 50+' (both aged 50+) if ikisi_50 = 1, otherwise 'en az bir eşi 50 yaşından küçük' (at least one spouse younger than 50); all couples of the analysis sample are 'ikisi de 50+'
+hane	BIRIMNO (character)		Older Persons Survey 2023 (couples)	Household identifier
+cift	derived		Older Persons Survey 2023 (couples)	Couple sequence number (ordered by household and the wife's person number)
+k_fert	FERTNO		Older Persons Survey 2023 (couples)	Wife: person sequence number
+e_fert	FERTNO		Older Persons Survey 2023 (couples)	Husband: person sequence number
+w	household file FAKTOR_HANE (decimal comma converted to decimal point)		Older Persons Survey 2023 (couples)	Couple weight
+katman	household file IBBS_1		Older Persons Survey 2023 (couples)	Stratum for the household bootstrap stratified by region
+ibbs1	household file IBBS_1 (TR1–TRC)		Older Persons Survey 2023 (couples)	NUTS-1 region
+ikisi_50	household list YAS_YIL	unit: 0/1	Older Persons Survey 2023 (couples)	Both spouses aged 50+ by age in the household list
+iki_gorusme	presence of a record in the person file	unit: 0/1	Older Persons Survey 2023 (couples)	Both spouses have an individual interview for ages 50+
+yas18	household list YAS_YIL	unit: 0/1	Older Persons Survey 2023 (couples)	Both spouses aged 18 years or older
+akla_yatkin	height 120–220 cm, BMI 12–60 kg/m², weight (kg) < height (cm)	unit: 0/1	Older Persons Survey 2023 (couples)	Height and weight plausible in both spouses
+gelir_dolu	household file HANE_GELIR_AYLIK (H22)	unit: 0/1	Older Persons Survey 2023 (couples)	Household income non-missing and above 0, OECD scale computed
+analiz	derived	unit: 0/1	Older Persons Survey 2023 (couples)	Analysis sample: iki_gorusme × yas18 × akla_yatkin × gelir_dolu
+ikisi_kendisi	person file CEVAP_VEREN = 1, in both spouses	unit: 0/1	Older Persons Survey 2023 (couples)	Both spouses answered for themselves (non-missing in couples with both spouses interviewed)
+k_yas	household list YAS_YIL (identical to the person file, no mismatches)	unit: years	Older Persons Survey 2023 (couples)	Wife: age
+k_boy_cm	person file FERT_BOY (F32), raw value	unit: cm	Older Persons Survey 2023 (couples)	Wife: self-reported height
+k_kilo_kg	person file FERT_KILO (F33), raw value	unit: kg	Older Persons Survey 2023 (couples)	Wife: self-reported weight
+k_bki	weight / (height/100)²; plausibility: height 120–220, BMI 12–60, weight < height	unit: kg/m²	Older Persons Survey 2023 (couples)	Wife: BMI; missing if height and weight are not plausible
+k_obez	bki	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: BMI ≥ 30
+e_obez	bki	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: BMI ≥ 30
+k_fazla	bki	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: BMI ≥ 25
+e_fazla	bki	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: BMI ≥ 25
+k_zayif	bki	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: BMI < 18.5
+e_zayif	bki	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: BMI < 18.5
+k_egitim4	household list EGITIM_DURUM: 1, 2 → 1; 3 → 2; 4 → 3; 511, 512, 521, 522, 53 → 4		Older Persons Survey 2023 (couples)	Wife: schooling: 1 primary school or less, 2 lower secondary, 3 upper secondary, 4 higher education
+e_egitim4	household list EGITIM_DURUM: 1, 2 → 1; 3 → 2; 4 → 3; 511, 512, 521, 522, 53 → 4		Older Persons Survey 2023 (couples)	Husband: schooling: 1 primary school or less, 2 lower secondary, 3 upper secondary, 4 higher education
+k_calisiyor	person file YASLI_ISGUCU_FAAL_DURUM = 1 (21, 22, 23, 24, 25, 27, 98 → 0)	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: currently working at a job
+e_calisiyor	person file YASLI_ISGUCU_FAAL_DURUM = 1 (21, 22, 23, 24, 25, 27, 98 → 0)	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: currently working at a job
+k_efor3	calisiyor and person file AKTIFLIK_DURUM (F64; 1 → 2; 2, 3 → 3). In Older Persons Survey 2023 the question refers to a usual day rather than work		Older Persons Survey 2023 (couples)	Wife: 1 not working, 2 working and mostly sitting or standing during the day, 3 working and physically active during the day
+e_efor3	calisiyor and person file AKTIFLIK_DURUM (F64; 1 → 2; 2, 3 → 3). In Older Persons Survey 2023 the question refers to a usual day rather than work		Older Persons Survey 2023 (couples)	Husband: 1 not working, 2 working and mostly sitting or standing during the day, 3 working and physically active during the day
+k_boszaman_hic	person file FIZIKSEL_AKTIVITE_SIKLIK = 5 (32, 13, 33, 31 → 0)	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: never does physical activity, exercise, or sport
+e_boszaman_hic	person file FIZIKSEL_AKTIVITE_SIKLIK = 5 (32, 13, 33, 31 → 0)	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: never does physical activity, exercise, or sport
+k_tutun_gunluk	person file TUTUN_KULLANIM = 1 (2, 3, 4 → 0)	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: daily tobacco use
+e_tutun_gunluk	person file TUTUN_KULLANIM = 1 (2, 3, 4 → 0)	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: daily tobacco use
+k_kilo_yuvarlak	kilo_kg is a whole number and a multiple of 5	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: self-reported weight ends in 0 or 5
+e_kilo_yuvarlak	kilo_kg is a whole number and a multiple of 5	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: self-reported weight ends in 0 or 5
+k_boy_yuvarlak	boy_cm is a whole number and a multiple of 5	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: self-reported height ends in 0 or 5
+e_boy_yuvarlak	boy_cm is a whole number and a multiple of 5	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: self-reported height ends in 0 or 5
+k_kendisi	person file CEVAP_VEREN = 1 (other codes are proxy respondents → 0)	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: person information was obtained from the person themselves
+e_kendisi	person file CEVAP_VEREN = 1 (other codes are proxy respondents → 0)	unit: 0/1	Older Persons Survey 2023 (couples)	Husband: person information was obtained from the person themselves
+e_yas	household list YAS_YIL (identical to the person file, no mismatches)	unit: years	Older Persons Survey 2023 (couples)	Husband: age
+e_boy_cm	person file FERT_BOY (F32), raw value	unit: cm	Older Persons Survey 2023 (couples)	Husband: self-reported height
+e_kilo_kg	person file FERT_KILO (F33), raw value	unit: kg	Older Persons Survey 2023 (couples)	Husband: self-reported weight
+e_bki	weight / (height/100)²; plausibility: height 120–220, BMI 12–60, weight < height	unit: kg/m²	Older Persons Survey 2023 (couples)	Husband: BMI; missing if height and weight are not plausible
+D	k_bki − e_bki	unit: kg/m²	Older Persons Survey 2023 (couples)	Within-couple BMI difference, wife minus husband
+tip	k_obez, e_obez		Older Persons Survey 2023 (couples)	Couple type: 1 neither spouse with obesity, 2 only the wife, 3 only the husband, 4 both
+uyumsuz	tip 2 or 3	unit: 0/1	Older Persons Survey 2023 (couples)	Only one spouse with obesity
+obez_es_kadin	tip 2 → 1, tip 3 → 0	unit: 0/1	Older Persons Survey 2023 (couples)	Spouse with obesity is the wife (non-missing only in discordant couples)
+k_buyuk	k_bki > e_bki	unit: 0/1	Older Persons Survey 2023 (couples)	Wife: BMI higher than the husband's (equal values counted as 0)
+hane_gelir	household file HANE_GELIR_AYLIK (H22)	unit: TL per month	Older Persons Survey 2023 (couples)	Average monthly household income
+hane_buyukluk	number of rows in the household list	unit: persons	Older Persons Survey 2023 (couples)	Household size (number of members in the household list)
+oecd_olcek	household list YAS_YIL: 1 for the first member aged 14+, 0.5 for each other member aged 14+, 0.3 for each member younger than 14	unit: scale value	Older Persons Survey 2023 (couples)	Modified OECD equivalence scale
+gelir_es	hane_gelir / oecd_olcek	unit: TL per month	Older Persons Survey 2023 (couples)	Equivalized household income (monthly TL, 2023); the unit differs by survey, and only R is compared across surveys
+R	gelir_es, w	unit: 0–1	Older Persons Survey 2023 (couples)	Household income rank: weighted fractional rank within the analysis sample, weighted by w (0 lowest, 1 highest; tied units share the mean rank)
+q5	min(5, floor(5R) + 1)	unit: 1–5	Older Persons Survey 2023 (couples)	Income quintile (descriptive only)
+q10	min(10, floor(10R) + 1)	unit: 1–10	Older Persons Survey 2023 (couples)	Income decile (descriptive only)
+anket	constant: TYPA 2023 (internal short name of Older Persons Survey 2023)		Older Persons Survey 2023 (adults)	Survey name
+hane	BIRIMNO (character)		Older Persons Survey 2023 (adults)	Household identifier
+fert	FERTNO		Older Persons Survey 2023 (adults)	Person sequence number
+w	person file FAKTOR_FERT (decimal comma converted to decimal point)		Older Persons Survey 2023 (adults)	Person weight
+kadin	CINSIYET = 2	unit: 0/1	Older Persons Survey 2023 (adults)	Woman
+yas	YAS_YIL	unit: years	Older Persons Survey 2023 (adults)	Age
+bki	FERT_KILO / (FERT_BOY/100)²	unit: kg/m²	Older Persons Survey 2023 (adults)	BMI; missing if not plausible
+obez	bki	unit: 0/1	Older Persons Survey 2023 (adults)	BMI ≥ 30
+fazla	bki	unit: 0/1	Older Persons Survey 2023 (adults)	BMI ≥ 25
+akla_yatkin	height 120–220 cm, BMI 12–60 kg/m², weight (kg) < height (cm)	unit: 0/1	Older Persons Survey 2023 (adults)	Plausible height and weight
+yas18	YAS_YIL	unit: 0/1	Older Persons Survey 2023 (adults)	Aged 18 years or older (all 1 because the file covers ages 50+)
+R	equivalized household income (same definition as in ciftler_typa2023), FAKTOR_FERT	unit: 0–1	Older Persons Survey 2023 (adults)	Household income rank: weighted fractional rank among adults aged 18 years or older with plausible height and weight and a non-missing income, weighted by w
+grup	1 if household list FERTNO_ES points to a member of the household; otherwise person file MEDENI_DURUM 1 → 2, 3 and 4 → 3, 2 → 4, 99 → missing		Older Persons Survey 2023 (adults)	1 spouse in household, 2 never married, 3 widowed or divorced, 4 married, spouse not in household
+ibbs1	household file IBBS_1		Older Persons Survey 2023 (adults)	NUTS-1 region
+katman	household file IBBS_1		Older Persons Survey 2023 (adults)	Bootstrap stratum
+gelir_es	hane_gelir / oecd_olcek (same definition as in ciftler_typa2023)	unit: TL per month	Older Persons Survey 2023 (adults)	Equivalized household income; missing if income is 0 or missing
+anket			Child Survey 2022 (sister–brother pairs)	Survey name
+hane	household and person files: BIRIMNO		Child Survey 2022 (sister–brother pairs)	Household identifier
+cift		unit: integer	Child Survey 2022 (sister–brother pairs)	Pair sequence number within the household (ordered by the person number of the sister, then of the brother)
+w	household file: FAKTOR_HANE	unit: persons	Child Survey 2022 (sister–brother pairs)	Pair weight: FAKTOR_HANE divided by the number of analysis pairs in the household; missing in pairs outside the analysis
+faktor_hane	household file: FAKTOR_HANE	unit: persons	Child Survey 2022 (sister–brother pairs)	Household weight
+n_cift_hane		unit: integer	Child Survey 2022 (sister–brother pairs)	Number of analysis pairs in the household
+kiz_yas	persons aged 0–17: YAS_YIL	unit: years	Child Survey 2022 (sister–brother pairs)	Age of the sister (completed years)
+erkek_yas	persons aged 0–17: YAS_YIL	unit: years	Child Survey 2022 (sister–brother pairs)	Age of the brother (completed years)
+kiz_yas_ay	persons aged 0–17: YAS_YIL, YAS_AY	unit: months	Child Survey 2022 (sister–brother pairs)	Age of the sister (months) = 12 × YAS_YIL + YAS_AY
+erkek_yas_ay	persons aged 0–17: YAS_YIL, YAS_AY	unit: months	Child Survey 2022 (sister–brother pairs)	Age of the brother (months) = 12 × YAS_YIL + YAS_AY
+kiz_bki	persons aged 0–17: KILO, BOY	unit: kg/m²	Child Survey 2022 (sister–brother pairs)	BMI of the sister (kg/m²), from weight and height reported by the caregiver
+erkek_bki	persons aged 0–17: KILO, BOY	unit: kg/m²	Child Survey 2022 (sister–brother pairs)	BMI of the brother (kg/m²)
+kiz_bkiz	persons aged 0–17: CINSIYET, YAS_YIL, YAS_AY, KILO, BOY	unit: z-score units	Child Survey 2022 (sister–brother pairs)	BMI-for-age z-score of the sister (WHO growth reference)
+erkek_bkiz	persons aged 0–17: CINSIYET, YAS_YIL, YAS_AY, KILO, BOY	unit: z-score units	Child Survey 2022 (sister–brother pairs)	BMI-for-age z-score of the brother (WHO growth reference)
+kiz_z_kaynak			Child Survey 2022 (sister–brother pairs)	Reference for the sister's z-score: WHO 2006 (24–59 months, anthro) or WHO 2007 (60–215 months, anthroplus)
+erkek_z_kaynak			Child Survey 2022 (sister–brother pairs)	Reference for the brother's z-score
+D		unit: z-score units	Child Survey 2022 (sister–brother pairs)	Within-pair difference: kiz_bkiz minus erkek_bkiz (z-score units)
+yas_farki		unit: years	Child Survey 2022 (sister–brother pairs)	Age difference: (kiz_yas_ay minus erkek_yas_ay) / 12, years
+ort_yas		unit: years	Child Survey 2022 (sister–brother pairs)	Mean age: (kiz_yas_ay + erkek_yas_ay) / 24, years
+gelir_hane	household file: GELIR_HANE	unit: TL per month	Child Survey 2022 (sister–brother pairs)	Average monthly net household income (TL, last 12 months)
+hane_buyukluk	household file: HH_BUYUKLUK	unit: persons	Child Survey 2022 (sister–brother pairs)	Household size (household file)
+n_uye	person list	unit: persons	Child Survey 2022 (sister–brother pairs)	Number of members in the person list
+n_14ustu	person list: YAS_YIL	unit: persons	Child Survey 2022 (sister–brother pairs)	Number of members aged 14 years or older
+n_14alti	person list: YAS_YIL	unit: persons	Child Survey 2022 (sister–brother pairs)	Number of members younger than 14 years
+yas_eksik	person list: YAS_YIL	unit: persons	Child Survey 2022 (sister–brother pairs)	Number of members with missing age
+olcek	person list: YAS_YIL	unit: equivalent adults	Child Survey 2022 (sister–brother pairs)	Modified OECD equivalence scale (1 for the first member aged 14+, 0.5 for each other member aged 14+, 0.3 for each member younger than 14)
+gelir_es		unit: TL per month	Child Survey 2022 (sister–brother pairs)	Equivalized income: gelir_hane / olcek
+R		unit: 0–1	Child Survey 2022 (sister–brother pairs)	Household income rank: weighted fractional rank among the analysis pairs, weighted by w (0 lowest, 1 highest; tied units share the mean rank)
+q5		unit: 1–5	Child Survey 2022 (sister–brother pairs)	Income quintile (from R)
+q10		unit: 1–10	Child Survey 2022 (sister–brother pairs)	Income decile (from R)
+z_gecerli		unit: 0/1	Child Survey 2022 (sister–brother pairs)	z-score computable and |z| ≤ 5 in both siblings (1/0)
+gelir_dolu		unit: 0/1	Child Survey 2022 (sister–brother pairs)	Equivalized income computable and GELIR_HANE > 0 (1/0)
+analiz		unit: 0/1	Child Survey 2022 (sister–brother pairs)	Analysis sample: z_gecerli × gelir_dolu (1/0)
