@@ -1,0 +1,41 @@
+R: R Core Team (2026). _R: A Language and Environment for Statistical Computing_. R Foundation for Statistical
+Computing, Vienna, Austria. doi:10.32614/R.manuals <https://doi.org/10.32614/R.manuals>.
+<https://www.R-project.org/>.
+data.table 1.18.6.1: Barrett T, Dowle M, Srinivasan A, Gorecki J, Chirico M, Hocking T, Schwendinger B, Krylov I (2026).
+_data.table: Extension of `data.frame`_. doi:10.32614/CRAN.package.data.table
+<https://doi.org/10.32614/CRAN.package.data.table>. R package version 1.18.6.1,
+<https://CRAN.R-project.org/package=data.table>.
+arrow 26.0.0: Richardson N, Cook I, Crane N, Dunnington D, François R, Keane J, Mecum B, Moldovan-Grünfeld D, Ooms J,
+Wujciak-Jens J, Apache Arrow (2026). _arrow: Integration to 'Apache' 'Arrow'_.
+doi:10.32614/CRAN.package.arrow <https://doi.org/10.32614/CRAN.package.arrow>. R package version 26.0.0,
+<https://CRAN.R-project.org/package=arrow>.
+survey 4.5: Lumley T (2026). “survey: analysis of complex survey samples.” R package version 4.5.
+survey 4.5: Lumley T (2004). “Analysis of Complex Survey Samples.” _Journal of Statistical Software_, *9*(1), 1-19. R
+package verson 2.2.
+survey 4.5: Lumley T (2010). _Complex Surveys: A Guide to Analysis Using R: A Guide to Analysis Using R_. John Wiley
+and Sons.
+sandwich 3.1.3: Zeileis A, Köll S, Graham N (2020). “Various Versatile Variances: An Object-Oriented Implementation of
+Clustered Covariances in R.” _Journal of Statistical Software_, *95*(1), 1-36. doi:10.18637/jss.v095.i01
+<https://doi.org/10.18637/jss.v095.i01>.
+sandwich 3.1.3: Zeileis A (2004). “Econometric Computing with HC and HAC Covariance Matrix Estimators.” _Journal of
+Statistical Software_, *11*(10), 1-17. doi:10.18637/jss.v011.i10 <https://doi.org/10.18637/jss.v011.i10>.
+sandwich 3.1.3: Zeileis A (2006). “Object-Oriented Computation of Sandwich Estimators.” _Journal of Statistical Software_,
+*16*(9), 1-16. doi:10.18637/jss.v016.i09 <https://doi.org/10.18637/jss.v016.i09>.
+lmtest 0.9.40: Zeileis A, Hothorn T (2002). “Diagnostic Checking in Regression Relationships.” _R News_, *2*(3), 7-10.
+<https://CRAN.R-project.org/doc/Rnews/>.
+quantreg 6.1: Koenker R (2025). _quantreg: Quantile Regression_. doi:10.32614/CRAN.package.quantreg
+<https://doi.org/10.32614/CRAN.package.quantreg>. R package version 6.1,
+<https://CRAN.R-project.org/package=quantreg>.
+survival 3.8.6: Therneau T (2026). _A Package for Survival Analysis in R_. R package version 3.8-6,
+<https://CRAN.R-project.org/package=survival>.
+survival 3.8.6: Terry M. Therneau, Patricia M. Grambsch (2000). _Modeling Survival Data: Extending the Cox Model_.
+Springer, New York. ISBN 0-387-98784-3.
+anthro 1.1.0: Schumacher D (2026). _anthro: Computation of the WHO Child Growth Standards_.
+doi:10.32614/CRAN.package.anthro <https://doi.org/10.32614/CRAN.package.anthro>. R package version 1.1.0,
+<https://CRAN.R-project.org/package=anthro>.
+anthroplus 1.1.0: Schumacher D (2026). _anthroplus: Computation of the WHO 2007 References for School-Age Children and
+Adolescents (5 to 19 Years)_. doi:10.32614/CRAN.package.anthroplus
+<https://doi.org/10.32614/CRAN.package.anthroplus>. R package version 1.1.0,
+<https://CRAN.R-project.org/package=anthroplus>.
+jsonlite 2.0.0: Ooms J (2014). “The jsonlite Package: A Practical and Consistent Mapping Between JSON Data and R Objects.”
+_arXiv:1403.2805 [stat.CO]_. <https://arxiv.org/abs/1403.2805>.
