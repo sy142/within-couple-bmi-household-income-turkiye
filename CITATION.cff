@@ -3,6 +3,7 @@ message: "If you use this code or these outputs, please cite them as below."
 type: software
 title: "Body mass index of wives and husbands across household income in Türkiye: analysis code and aggregated outputs"
 version: "1.0.0"
+doi: 10.5281/zenodo.25634908
 date-released: "2026-12-24"
 license: MIT
 authors:
