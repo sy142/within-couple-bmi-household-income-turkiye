@@ -1,6 +1,6 @@
 # Body mass index of wives and husbands across household income in Türkiye: analysis code and aggregated outputs
 
-Version 1.0.0 (2026-12-24)
+Version 1.0.0 (2026-12-24), archived on Zenodo at https://doi.org/10.5281/zenodo.25634908
 
 Authors:
 
